@@ -19,8 +19,8 @@ RD is Black minus White, in percentage points. Pearson χ² is uncorrected, 1 df
 
 ## Mantel-Haenszel pooled RR (four bands)
 
-- MH RR = **0.812** (Greenland-Robins 95% CI **0.711–0.928**)
-- Wald z (ln RR) = -3.062, p = 0.0022
+- MH RR = **0.812** (Greenland-Robins 95% CI **0.738–0.894**)
+- Wald z (ln RR) = -4.261, p = 2.04e-05
 - CMH χ² (uncorrected) = **18.29**, p = **1.89e-05**
 - MH OR = 0.794
 - Breslow-Day χ²(3) = 3.55, p = 0.315
@@ -39,8 +39,8 @@ not a coding window. The 0–17 band is retained in the primary MH estimate;
 this sensitivity is a concordance check only. Adult bands show Audiology
 encounters from mid/late 2014.
 
-- MH RR = **0.810** (Greenland-Robins 95% CI **0.695–0.943**)
-- Wald z (ln RR) = -2.706, p = 0.00682
+- MH RR = **0.810** (Greenland-Robins 95% CI **0.725–0.904**)
+- Wald z (ln RR) = -3.742, p = 0.000182
 - CMH χ² (uncorrected) = **14.13**, p = **0.00017**
 - MH OR = 0.796
 - Breslow-Day χ²(2) = 3.53, p = 0.171
@@ -61,6 +61,14 @@ band counts to reconstruct unique-patient figures.
 ## Manuscript rounding
 
 RR and CI to three decimals; RD to two decimals (percentage points); percentages
-to two decimals; χ² to two decimals. Primary MH result: RR 0.812 (0.711–0.928),
-CMH p = 1.89e-5. Sensitivity: 0.810 (0.695–0.943), CMH p = 1.70e-4.
+to two decimals; χ² to two decimals. Primary MH result: RR 0.812 (0.738–0.894), CMH p = 1.89e-05. Sensitivity: 0.810 (0.725–0.904), CMH p = 0.00017.
+
+## Variance correction (2026-11-28)
+
+The Greenland-Robins confidence interval was recomputed after correcting
+Var(ln RR_MH). The MH RR point estimates, CMH p-values, Breslow-Day/Tarone
+tests, and per-stratum Katz intervals were already correct. Independent
+check: a hand-coded sum of the RGB variance terms reproduced the intervals,
+and statsmodels.stats.contingency_tables.StratifiedTable (v0.15) reproduced
+the MH RR point estimate and the CMH and Breslow-Day statistics.
 
