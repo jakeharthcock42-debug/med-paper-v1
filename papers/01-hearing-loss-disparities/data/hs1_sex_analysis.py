@@ -95,32 +95,39 @@ def pearson_chi2(a, n1, c, n0):
 
 
 def mh_rr_greenland_robins(rows):
-    """MH risk ratio and Greenland-Robins (1985) variance of ln(RR_MH).
+    """MH risk ratio and Greenland-Robins / Robins-Breslow-Greenland variance of ln(RR_MH).
 
     rows: sequence of (a, n1, c, n0) = (exposed events, exposed n,
-    unexposed events, unexposed n).
+    unexposed events, unexposed n). Here exposed = Black.
+
+    RR_MH = R/S, with R = Σ a n0 / N and S = Σ c n1 / N, N = n1 + n0.
+
+    Var(ln RR_MH) = Σ[(a + c) n1 n0 / N² − a c / N] / (R S)
+    (Greenland and Robins 1985; Robins, Breslow, and Greenland 1986; as
+    implemented, for example, in epiR). Independently verified 2026-11-28
+    against a hand-coded sum of those terms; the MH RR point estimate and
+    Cochran-Mantel-Haenszel and Breslow-Day statistics also match
+    statsmodels.stats.contingency_tables.StratifiedTable (0.15).
+
+    Corrected 2026-11-28: an earlier version used a three-term P/Q formula
+    with Pi = (n1 − a)/N and Qi = (n0 − c)/N, which overstated the variance
+    and produced confidence intervals that were too wide (and a Wald p
+    inconsistent with the CMH p). The RR point estimate was unaffected.
     """
-    R = S = sum_PR = sum_QS = sum_PS_QR = 0.0
+    R = S = var_num = 0.0
     for a, n1, c, n0 in rows:
         N = n1 + n0
-        Ri = a * n0 / N
-        Si = c * n1 / N
-        Pi = (n1 - a) / N
-        Qi = (n0 - c) / N
-        R += Ri
-        S += Si
-        sum_PR += Pi * Ri
-        sum_QS += Qi * Si
-        sum_PS_QR += Pi * Si + Qi * Ri
+        R += a * n0 / N
+        S += c * n1 / N
+        var_num += (a + c) * n1 * n0 / (N * N) - a * c / N
     rr = R / S
-    var = sum_PR / (R * R) + sum_QS / (S * S) + sum_PS_QR / (R * S)
+    var = var_num / (R * S)
     se = math.sqrt(var)
     lo = math.exp(math.log(rr) - Z95 * se)
     hi = math.exp(math.log(rr) + Z95 * se)
     z = math.log(rr) / se
     p_wald = 2 * float(norm.sf(abs(z)))
-    return {"rr": rr, "lo": lo, "hi": hi, "se_log": se, "R": R, "S": S, "z": z, "p_wald": p_wald}
-
+    return {"rr": rr, "lo": lo, "hi": hi, "se_log": se, "R": R, "S": S, "z": z, "p_wald": p_wald, "var": var}
 
 def cmh_chi2(rows, continuity=False):
     """Cochran-Mantel-Haenszel chi-square (1 df) for a 2x2xk set of tables."""
@@ -334,6 +341,16 @@ def results_markdown(d_sex, mh_sex, cmh_sex, bd_sex, d_race, mh_race, cmh_race, 
     a("RR and CI to three decimals; RD to two decimals (percentage points); percentages")
     a("to two decimals; χ² to two decimals. Sex-stratified Black vs White MH RR and")
     a("race-adjusted Female vs Male MH RR as printed above.")
+    a("")
+    a("## Variance correction (2026-11-28)")
+    a("")
+    a("The Greenland-Robins confidence interval was recomputed after correcting")
+    a("Var(ln RR_MH), the same bug as in r9_mh_analysis.py. The MH RR point")
+    a("estimates, CMH p-values, Breslow-Day/Tarone tests, and per-stratum Katz")
+    a("intervals were already correct. Independent check: a hand-coded sum of the")
+    a("RGB variance terms reproduced the intervals, and statsmodels StratifiedTable")
+    a("(v0.15) reproduced the MH RR point estimate and the CMH and Breslow-Day")
+    a("statistics.")
     a("")
     return "\n".join(lines) + "\n"
 
