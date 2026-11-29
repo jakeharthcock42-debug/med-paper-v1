@@ -192,7 +192,7 @@ Examples use only figures already recorded in `papers/01-hearing-loss-disparitie
 **Results**
 
 - Weak: “Black patients were significantly less likely to be seen in audiology (P < 0.05).”
-- Stronger: “1,730/15,612 (11.08%) had ≥1 Audiology encounter, less often among Black than White patients (630/6,176, 10.20% vs 996/8,597, 11.59%; RR 0.880, 95% CI 0.801–0.968; P = 0.008). The Mantel-Haenszel RR was 0.812 (95% CI 0.711–0.928) after age stratification.”
+- Stronger: “1,730/15,612 (11.08%) had ≥1 Audiology encounter, less often among Black than White patients (630/6,176, 10.20% vs 996/8,597, 11.59%; RR 0.880, 95% CI 0.801–0.968; P = 0.008). The Mantel-Haenszel RR was 0.812 (95% CI 0.738–0.894) after age stratification.”
 
 **Conclusions**
 
