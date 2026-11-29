@@ -30,8 +30,8 @@ RD is Black minus White, in percentage points. Pearson χ² is uncorrected, 1 df
 
 ## Mantel-Haenszel pooled RR, Black vs White (stratified by sex)
 
-- MH RR = **0.873** (Greenland-Robins 95% CI **0.765–0.997**)
-- Wald z (ln RR) = -2.010, p = 0.0445
+- MH RR = **0.873** (Greenland-Robins 95% CI **0.794–0.960**)
+- Wald z (ln RR) = -2.811, p = 0.00494
 - CMH χ² (uncorrected) = **7.93**, p = **0.00485**
 - MH OR = 0.859
 - Breslow-Day χ²(1) = 0.39, p = 0.532
@@ -52,8 +52,8 @@ Exposed = Female; reference = Male. RD is Female minus Male.
 
 ## Mantel-Haenszel pooled RR, Female vs Male (stratified by race)
 
-- MH RR = **1.085** (Greenland-Robins 95% CI **0.952–1.237**)
-- Wald z (ln RR) = 1.226, p = 0.22
+- MH RR = **1.085** (Greenland-Robins 95% CI **0.989–1.191**)
+- Wald z (ln RR) = 1.728, p = 0.084
 - CMH χ² (uncorrected) = **2.99**, p = **0.0838**
 - MH OR = 1.096
 - Breslow-Day χ²(1) = 0.39, p = 0.532
@@ -64,4 +64,14 @@ Exposed = Female; reference = Male. RD is Female minus Male.
 RR and CI to three decimals; RD to two decimals (percentage points); percentages
 to two decimals; χ² to two decimals. Sex-stratified Black vs White MH RR and
 race-adjusted Female vs Male MH RR as printed above.
+
+## Variance correction (2026-11-28)
+
+The Greenland-Robins confidence interval was recomputed after correcting
+Var(ln RR_MH), the same bug as in r9_mh_analysis.py. The MH RR point
+estimates, CMH p-values, Breslow-Day/Tarone tests, and per-stratum Katz
+intervals were already correct. Independent check: a hand-coded sum of the
+RGB variance terms reproduced the intervals, and statsmodels StratifiedTable
+(v0.15) reproduced the MH RR point estimate and the CMH and Breslow-Day
+statistics.
 
