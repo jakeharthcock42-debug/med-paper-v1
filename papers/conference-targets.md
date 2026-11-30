@@ -6,6 +6,21 @@
 
 Project abstract standard is ≤500 words including section labels. Several venues are tighter (see notes).
 
+## Confirmed target list (Jake, 2026-11-30)
+
+Jake confirmed these six on 2026-11-30. SGIM 2027 is dropped. Details for items 1-5 were checked by GUPPI on official pages on 2026-11-30; re-check before submitting.
+
+| # | Conference | Meeting | Abstract deadline | Key rules | Source |
+|---|---|---|---|---|---|
+| 1 | Mississippi Health Disparities Conference | Jun 9-10, 2027, Hattiesburg, MS | **Dec 11, 2026** (no time posted) | Poster, Pecha Kucha, lightning, or oral; word limit not posted | [MHD](https://www.mhdconnect.com/); [REDCap form](https://redcap.usm.edu/surveys/?s=MCWFAELDCY99N988) |
+| 2 | AAO-HNSF Annual Meeting | Sep 18-21, 2027, New Orleans, LA | Dec 16, 2026, 10:59 PM CT; no extension | 1,800 characters; 15-word title | [Guidelines](https://www.entnet.org/events/annual-meeting/call-for-science/call-for-science-submission-guidelines/) |
+| 3 | NRHA Annual Rural Health Conference | May 18-21, 2027, New Orleans, LA | Jan 15, 2027 | 500 words or fewer, Word file, no author identifiers, no references, tables count | [Call](https://www.ruralhealth.us/events/annual-rural-health-conference-call-for-presentations) |
+| 4 | UMMC Dept of Medicine Research Day | Spring 2027, Nelson Student Union, Jackson | [PENDING] not posted | Last posted: 250 words or fewer, Intro/Methods/Results/Conclusion, 25-word summary, faculty mentor co-author | [FAQ](https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Medicine/Research/Research-Day-FAQ.html); kmcguire@umc.edu |
+| 5 | MAFP Spring Fling Research Poster Contest | Apr 24-25, 2027, Flowood, MS | [PENDING] not posted (2026 was Mar 13) | MS med student; AAFP/MAFP membership | [Contest](https://msafp.org/annual-research-poster-contest/) |
+| 6 | AMA Research Challenge | Virtual, Oct 19-21, 2027 | Jul 15, 2027, 11:59 PM CT | 400 words or fewer, AMA template, AMA membership, no images or citations | [AMA](https://www.ama-assn.org/membership/events/ama-research-challenge); [rules PDF](https://www.ama-assn.org/system/files/2027-research-challenge-official-rules.pdf) |
+
+The research tables below are kept for reference only.
+
 ## Paper 01 recommendations
 
 1. **American Auditory Society 54th Annual Scientific & Technology Conference** — closest topical fit. Mentored research posters explicitly include medical students working in audiology or hearing science; up to 20 NIH-funded travel awards. Deadline is January 1, 2027, 11:59 p.m. ET (still open). Meeting is April 15–17, 2027, in Scottsdale, AZ.
