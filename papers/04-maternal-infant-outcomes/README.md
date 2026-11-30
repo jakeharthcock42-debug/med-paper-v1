@@ -58,8 +58,39 @@ Per Jake's 2026-11-27 decision, Papers 02–05 use public data only. The earlier
 - [ ] Optional manual: CDC WONDER natality (state level by race: preterm, prenatal care timing) and MSTAHRS county birth/infant death counts; suppress cells under 11.
 - [ ] Optional: replace AHRF preterm variable with CDC WONDER county-group data for validation.
 
+- [ ] Fill in [PENDING] sources in the Numbers and sources table (US infant-mortality rates 10.9 and 4.5, and the US overall preterm figure 10.41%, are not yet excerpted from the cited NCHS publications in `data-sources.md`).
+
 ## Files
 - `draft-v1.md` — abstract (revised 2026-11-28, 350 words), intro, methods, results tables, discussion, references
 - `results/p04_results.md` — CHR county Black–White analyses
 - `results/p04b_results.md` — AHRF obstetric access analyses
 - `results/p04_county_dataset.csv`, `results/p04_county_dataset_ahrf.csv` — county aggregates (82 rows)
+
+## Numbers and sources
+
+This table lists every data number in the latest draft (`draft-v1.md`). Section numbers, citation numbers, word counts, revision dates, and analysis conventions are omitted. The same statistic is given one row even when it recurs. Sources come only from this repository. Untraced sources are marked **[PENDING]**.
+
+| Number | Where it appears (draft file + section) | Source |
+|---|---|---|
+| Mississippi infant mortality 9.11 per 1,000 live births in 2022, the highest of any state (50 states and DC) | `draft-v1.md` Abstract (Background); Introduction; Results paragraph after Table 1 | NCHS, Infant Mortality in the United States, 2022, NVSR 73(5). https://www.cdc.gov/nchs/data/nvsr/nvsr73/nvsr73-05.pdf. `data-sources.md` §4k; paper README sources table. |
+| Mississippi IMR 2022, Black NH 12.1 vs White NH 7.2 per 1,000 | `draft-v1.md` Abstract (Background and Results); Introduction; Table 1 | Mississippi State Department of Health, Child Death Review of 2021 and 2022 deaths (Feb 2025). https://msdh.ms.gov/resources/media/21025.pdf (MSDH Vital Records; CDC WONDER). `data-sources.md` §4k. |
+| CHR years: LBW and teen births 2018–2024; infant mortality 2017–2023; AHRF obstetric hospitals, OB-GYN physicians, and preterm births 2021–2023; 82 counties | `draft-v1.md` Abstract (Methods); Methods (Sources) | CHR 2025 / 25 March 2026 supplement; HRSA AHRF 2024–2025. `data-sources.md` §4d and §4i. |
+| Statewide LBW 17.65% Black vs 8.65% White (2018–24), RR 2.04 | `draft-v1.md` Abstract (Results); Table 1 | CHR 2026 supplement. `results/p04_results.md`. |
+| Teen births per 1,000 (2018–24): Black 31.62 vs White 21.08, RR 1.50 | `draft-v1.md` Table 1 | CHR 2026 supplement. `results/p04_results.md`. |
+| Infant mortality rate ratio 1.68 (12.1 / 7.2); US Black 10.9 and US White 4.5 per 1,000 (2022) | `draft-v1.md` Table 1 (RR and US columns); abstract keeps the two Mississippi rates only | Mississippi 12.1 and 7.2: MSDH 2025 as above. Draft Table 1 source column also cites “CDC (NVSR)” for the row. US Black 10.9 and US White 4.5: **[PENDING]** (not excerpted in `data-sources.md` or the paper README, which record only the Mississippi NVSR/MSDH figures). |
+| Preterm birth, Mississippi 2022–2024: Black 18.5% vs White 12.7%, RR 1.46; US 2023: Black 14.65%, White 9.45% | `draft-v1.md` Abstract (Results) (MS race-specific only); Table 1 | March of Dimes PeriStats (NCHS final natality), Mississippi 2022–2024 average, retrieved 2026-11-27: https://www.marchofdimes.org/peristats/data?obj=1&reg=99&slev=4&sreg=28&stop=63&top=3. US figures: NCHS VSRR 35, Births: Provisional Data for 2023, https://www.cdc.gov/nchs/data/vsrr/vsrr035.pdf. `data-sources.md` §4k. |
+| Mississippi overall preterm 14.95% in 2023 vs US 10.41% | `draft-v1.md` Results paragraph after Table 1 | Mississippi 14.95%: NCHS VSRR 35, recorded in `data-sources.md` §4k. US overall 10.41%: **[PENDING]** (not excerpted in `data-sources.md`, which records US race-specific 14.65% and 9.45% from VSRR 35 but not a US overall 10.41% figure). |
+| County LBW, n = 77: White median 8.78%, Black median 17.9%; Black > White in 77 of 77; Wilcoxon p = 2.5e-14; gap of about 9 percentage points | `draft-v1.md` Abstract (Results) (17.9% vs 8.8%; 77 counties; about 9 points); Table 2; Discussion | CHR 2026 supplement, race-specific LBW where published. `results/p04_results.md`. |
+| County teen births, n = 71: White median 26.9, Black median 33.4 per 1,000; Black > White in 50; Wilcoxon p = 9.8e-5 | `draft-v1.md` Table 2 | CHR 2026 supplement. `results/p04_results.md`. |
+| County infant deaths per 1,000, n = 9: White median 6.37, Black median 11.5; Black > White in 9; Wilcoxon p = 0.004 | `draft-v1.md` Table 2 | CHR infant mortality, race-specific published counties only. `results/p04_results.md`. |
+| County LBW gap unrelated to segregation (rho −0.02), Black child poverty (−0.003), PCP supply (−0.03), or nonmetro status (0.18, p = 0.12); OLS R² = 0.04 (n = 74) | `draft-v1.md` Abstract (Results) (R²=0.04; not associated with poverty, segregation, PCP supply, or rurality); paragraph after Table 2 | CHR covariates; `results/p04_results.md`. |
+| No hospital with obstetric care: 55 of 82 counties (67%); 13,026 average annual births (37.5% of state); 76% nonmetro | `draft-v1.md` Abstract (Results); Table 3; Discussion (“two thirds”) | HRSA AHRF 2024–2025, short-term general hospitals with obstetric care (AHA survey 2023) and 3-year average births 2021–2023. `results/p04b_results.md`. |
+| No OB-GYN and no obstetric hospital: 42 of 82 (51%); 8,240 births (23.7%); 76% nonmetro | `draft-v1.md` Abstract (Results); Table 3 | AHRF 2023 OB-GYN MDs and obstetric hospitals; `results/p04b_results.md`. |
+| No OB-GYN, hospital, or NPI midwife: 38 of 82 (46%); 7,128 births (20.5%); 79% nonmetro | `draft-v1.md` Table 3 | AHRF plus APN midwives with NPI, 2023. `results/p04b_results.md`. |
+| Statewide 309 non-federal OB-GYN physicians, 33 hospitals with obstetric care in 27 counties, and 30 APN midwives with NPI | `draft-v1.md` paragraph after Table 3 | AHRF 2024–2025. `results/p04b_results.md`. |
+| Preterm % (n = 80): unadjusted medians 17.0 (OB hospital) vs 17.3 (none); OLS coef −0.08 (95% CI −0.93 to 0.77); WLS +0.26 (−0.54, 1.06) | `draft-v1.md` Abstract (Results) (OLS); Table 4 | AHRF preterm births 2021–2023 and obstetric-hospital indicator, adjusted as in the Table 4 header. `results/p04b_results.md`. |
+| LBW % (n = 81): unadjusted medians 12.5 vs 12.8; OLS +0.29 (−0.33 to 0.92); WLS +0.42 (−0.06, 0.89) | `draft-v1.md` Abstract (Results) (OLS); Table 4 | CHR LBW and AHRF obstetric-hospital indicator. `results/p04b_results.md`. |
+| Percent Black in adjusted models: preterm +0.82 pp per 10 pp (95% CI 0.46–1.18); LBW +0.93 (0.64–1.22) | `draft-v1.md` paragraph after Table 4 | `results/p04b_results.md`. |
+| Teen births lower in counties with an obstetric hospital (median 29.2 vs 33.1 per 1,000; p = 0.0135, unadjusted) | `draft-v1.md` paragraph after Table 4 | CHR teen births and AHRF obstetric-hospital indicator. `results/p04b_results.md`. |
+| AHRF preterm definition differs from the NCHS official state rate (16.9% birth-weighted vs 14.95%) | `draft-v1.md` Discussion (Limits) | `data-sources.md` §4i and `results/p04b_results.md` (AHRF 16.9% population/birth-weighted; NCHS VSRR 35 Mississippi 14.95% in 2023). |
+| Ethics note: AHRF births and preterm values are 3-year averages with minimum 13 per year | `draft-v1.md` Methods (Ethics) | Recorded in the draft Methods from the AHRF 3-year average birth/preterm variables (`data-sources.md` §4i). |
