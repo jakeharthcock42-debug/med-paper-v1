@@ -137,6 +137,7 @@ Limits change. Recheck the official page: word versus character count; whether s
 - [ ] Current official instructions followed exactly.
 - [ ] I know what counts toward the limit. The draft is under the venue cap and, for this project, ≤500 words including labels unless the venue is tighter.
 - [ ] The title or abstract names the design (STROBE). Routinely collected sources, region, and time frame are identified (RECORD).
+- [ ] Each STROBE conference-abstract item (guides/abstract-style-models.md §A) is marked present or missing.
 - [ ] Background states the gap; the objective or hypothesis is explicit.
 - [ ] Methods name the design, setting, selection, dates, measures, and analysis.
 - [ ] Results lead with N and report the primary contrast with denominators, effect size, and 95% CI, not a P value alone.
