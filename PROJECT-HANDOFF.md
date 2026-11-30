@@ -60,6 +60,8 @@ papers/
 
 ---
 
+**Numbers and sources (added 2026-11-30).** Each paper README under `papers/01`–`04` (and `papers/05`, kept for provenance) now has a `## Numbers and sources` table that maps every data number in the latest draft to a source already recorded in this repo, or marks the source `[PENDING]`. Draft files were not edited. Filling those `[PENDING]` sources is a next action on each README.
+
 ## 3. Paper 01 — Hearing Loss Disparities (Currently Active)
 
 ### Working Title
@@ -189,6 +191,7 @@ Because the warehouse is date-shifted, displayed calendar dates and windows may 
 **Highest priority:** Paper 01 **draft-v2 is done** (formal literature citations verified; JAMA-style abstract approved by Jake 2026-11-30, 425 words; follows [`guides/abstract-style-models.md`](guides/abstract-style-models.md)). Official RDW citation and human-protection boilerplate are recorded (section 5). Next: venue-specific cuts for the six confirmed venues in [`papers/conference-targets.md`](papers/conference-targets.md) (commit 4396055; SGIM dropped); soonest is Mississippi Health Disparities (Dec 11; word limit not posted). Co-authors and affiliation are [PENDING] (Jake will handle). Optional remaining UMMC pulls: R8, R7, age-stratified base counts. **Bookmarked, on hold (Jake 2026-11-27):** AAO-HNSF 1,800-character short version of Paper 01 (deadline Dec 16, 2026).
 
 Secondary priorities:
+- Each paper README now has a **Numbers and sources** table (added 2026-11-30). Filling `[PENDING]` sources is an open next action; drafts were not changed.
 - Keep `data-sources.md` and this handoff file updated.
 - Jake has not yet picked which of Papers 02–05 to start next (02, then 04, was recommended).
 - Papers 02–04 draft-v1 abstracts (public data only) were prose-revised 2026-11-28 so Background carries each Introduction’s “why it matters” story (451, 351, and 350 words; prior review fixes retained) and are ready for Jake's review (priority 02, 04; 03 has a novelty overlap; 05 is merged into 02 as a cancer pair; abstract limit is ≤500 words). See sections 3c and 3d and [`guides/abstract-review-2026-11-27.md`](guides/abstract-review-2026-11-27.md).
