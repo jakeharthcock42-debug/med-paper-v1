@@ -53,6 +53,7 @@
 - [x] **Abstract prose revised** 2026-11-28 (Jake asked that Background carry the Introduction’s “why it matters” story, without leaving the writing guide; 481 words). Prior review fixes retained. No new numbers.
 - [x] **Abstract approved** 2026-11-30 (Jake): JAMA-style headings in [`draft-v2.md`](draft-v2.md) (425 words including section labels; follows [`guides/abstract-style-models.md`](../../guides/abstract-style-models.md)). No new numbers. Co-authors and affiliation are [PENDING] (Jake will handle).
 - [x] **Abstract wording and §9 fixes** 2026-11-30 (Jake approved): five voice-pass wording edits; rural difference 0.63 points and Welch 95% CI 0.28 to 0.98 added to H-C1 / §4.1 Results lines (already sourced; not recalculated); “percentage points” and American Community Survey (ACS) spelled out in the abstract; participant selection made explicit. No numbers changed. Abstract is 452 words including section labels.
+- [ ] **Jake to review the four-heading abstract; then swap into draft-v2.md or use per venue** ([`abstract-four-heading.md`](abstract-four-heading.md); JAMA-style copy stored in [`abstract-jama-style.md`](abstract-jama-style.md)).
 - [ ] **Bookmarked, on hold (Jake 2026-11-27):** AAO-HNSF 1,800-character short version of Paper 01 (deadline Dec 16, 2026). Do not draft until Jake asks.
 - [ ] **Venue-specific cuts** for the six confirmed venues in [`../conference-targets.md`](../conference-targets.md) (commit 4396055). Soonest: Mississippi Health Disparities, Dec 11 (word limit not posted). Also needed: NRHA ≤500 words with no author identifiers; UMMC Research Day 250 words plus a 25-word summary; AMA 400 words (due Jul 15, 2027). Then `final.md` for the chosen venue.
 - [ ] **Optional remaining UMMC pulls:** R8 (diagnosis origin); R7 (confirm State/County usability); optional age-stratified unfiltered RDW base counts (same bands as R9, by FirstRace) for an age-adjusted H-S2 prevalence comparison; R6, R10, R11.
@@ -148,6 +149,8 @@ The JAMA-style abstract in [`draft-v2.md`](draft-v2.md) is approved. Venue-speci
 - [`rdw-exploration-plan.md`](rdw-exploration-plan.md) — original cohort/variable plan (cohort and suppression updated by the banner at its top)
 - `draft-v1.md` — prior working manuscript (superseded for review by draft-v2; numbers unchanged)
 - [`draft-v2.md`](draft-v2.md) — current manuscript: formal citations, JAMA-style abstract approved 2026-11-30 (425 words), Tables 1–5, Appendix A (hypothesis revision log)
+- [`abstract-jama-style.md`](abstract-jama-style.md) — JAMA-style abstract stored aside 2026-11-30 (452 words; copy of draft-v2.md at commit 0287f31)
+- [`abstract-four-heading.md`](abstract-four-heading.md) — four-heading conference abstract drafted 2026-11-30 for Jake's review (Background, Methods, Results, Conclusions; 432 words)
 - `final.md` — polished version for submission (create after a venue-specific cut, if needed, for the chosen confirmed venue)
 
 ## Numbers and sources
