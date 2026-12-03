@@ -1,6 +1,6 @@
-# 02 — Racial Disparities in Oral Cavity & Pharynx, Breast, and Colorectal Cancer in Mississippi (merged with former Paper 05)
+# 02 — Racial and Geographic Disparities in Oral, Pharynx, and Screenable Cancers in Mississippi (merged with former Paper 05)
 
-**Working title**: Racial Disparities in Oral Cavity and Pharynx, Breast, and Colorectal Cancer Incidence, Stage, and Mortality in Mississippi: a Public-Data Ecological Analysis  
+**Working title**: Racial and Geographic Disparities in Oral, Pharynx, and Screenable Cancers in Mississippi  
 **Status**: **Merged 2026-11-27 (Jake decision): former Paper 05 (screening gaps and cancer stage) folded into this paper as a cancer-disparities pair.** Public-data analysis complete; merged abstract written (draft-v1), revised against the writing-guide review, and prose-revised 2026-11-28 (451 words). Public-data-only by Jake's decision (2026-11-27); no UMMC pull is needed or planned.  
 **Abstract limit (project standard, Jake 2026-11-27): ≤500 words including section labels.**  
 **Natural fit**: ENT / head & neck oncology (oral cavity and pharynx) plus family/internal medicine (screening-amenable cancers); companion to Paper 01 (hearing loss).  
@@ -11,12 +11,12 @@
 In Mississippi, how do incidence, late-stage share, and mortality differ by race (Black vs White non-Hispanic) for oral cavity and pharynx cancer and for breast and colorectal cancer, and are county patterns related to rurality, primary care and dental supply, and screening?
 
 ## Specific aims (all answerable from public sources)
-**Part A — oral cavity and pharynx cancer (former Paper 02)**
+**Primary aim (Part A) — oral cavity and pharynx cancer (former Paper 02):** characterize Black vs White non-Hispanic incidence, late-stage share, and mortality, county variation, and county associations with dentist and primary care supply.
 1. Quantify Black vs White non-Hispanic differences in incidence, late-stage share, and mortality statewide (and male-only) and compare Mississippi with the US.
 2. Describe county variation in incidence (54 of 82 counties have a published rate) and test rural (RUCC 4–9) vs metro (RUCC 1–3) differences.
 3. Test county-level correlates of incidence and late-stage share: smoking, binge drinking, uninsurance, PCP and dentist supply (CHR and HRSA AHRF), dental HPSA status, dental visit and tooth loss (PLACES 2020), poverty, % Black.
 
-**Part B — breast and colorectal cancer (former Paper 05)**
+**Second aim (Part B) — breast and colorectal cancer (former Paper 05):** examine these screenable cancers, where Black mortality exceeds White mortality (breast rate ratio 1.43, colorectal 1.38; see `draft-v1.md` Table 5), and relate county screening and primary care supply to late-stage share.
 4. Compare Mississippi with the US and Black with White non-Hispanic residents for breast and colorectal incidence, mortality, and late-stage share (SCP); cervical cancer shown descriptively.
 5. Describe county screening (PLACES model-based; CHR Medicare mammography) by Delta (DRA) and rurality, and relate it to PCP supply.
 6. Test whether county screening and PCP supply are associated with county late-stage share (breast n = 69, colorectal n = 75 counties with published values). Null screening–stage results are reported as secondary findings and limitations.
