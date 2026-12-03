@@ -36,9 +36,6 @@ med-paper-v1/
 ├── scripts/public-data/                ← pipeline + analysis scripts for Papers 02–05
 └── papers/
     ├── 02-oral-pharynx-cancer-disparities/     ← README, draft-v1, results/ (public data first pass done)
-    ├── 03-primary-care-premature-mortality-gap/
-    ├── 04-maternal-infant-outcomes/
-    ├── 05-screening-gaps-cancer-stage/
     ├── 06-medicare-audiology-ent-county/       ← scaffolded 2026-12-03: README, empty draft-v1; not started
     └── 01-hearing-loss-disparities/
         ├── README.md                   ← status, aims, hypotheses, next actions
@@ -61,7 +58,13 @@ papers/
 
 ---
 
-**Numbers and sources (added 2026-11-30).** Each paper README under `papers/01`–`04` (and `papers/05`, kept for provenance) now has a `## Numbers and sources` table that maps every data number in the latest draft to a source already recorded in this repo, or marks the source `[PENDING]`. Draft files were not edited. Filling those `[PENDING]` sources is a next action on each README.
+**Numbers and sources (added 2026-11-30).** Each paper README under `papers/01`–`02` and `archive/03`–`05` (archived 2026-12-03) now has a `## Numbers and sources` table that maps every data number in the latest draft to a source already recorded in this repo, or marks the source `[PENDING]`. Draft files were not edited. Filling those `[PENDING]` sources is a next action on each README.
+
+## 2b. Structure update (2026-12-03, Jake: yes in chat)
+
+- **Active papers:** `papers/01-hearing-loss-disparities` and `papers/02-oral-pharynx-cancer-disparities`; the one-line status list is in [`ACTIVE-PAPERS.md`](ACTIVE-PAPERS.md). `papers/06-medicare-audiology-ent-county` is scaffolded but not yet active.
+- **Archive:** `archive/03-primary-care-premature-mortality-gap`, `archive/04-maternal-infant-outcomes`, and `archive/05-screening-gaps-cancer-stage` hold the inactive papers. Nothing was deleted; files were moved with contents unchanged except that relative links inside the moved Markdown files now point to the new location. The move was made through the GitHub connector (add then remove), so file history stays under the old paths.
+- Older sections below that mention `papers/03`, `papers/04`, or `papers/05` refer to the paths before this move.
 
 ## 3. Paper 01 — Hearing Loss Disparities (open; active paper switched to Paper 06 on 2026-12-03)
 

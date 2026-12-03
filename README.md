@@ -20,11 +20,15 @@ med-paper-v1/
     │   ├── draft-v1.md       # working draft
     │   └── final.md          # (when ready)
     ├── 02-oral-pharynx-cancer-disparities/   # README, draft-v1, results/
+    ├── 06-medicare-audiology-ent-county/     # scaffolded, not active
+    └── (future papers...)
+archive/                      # inactive papers (moved 2026-12-03)
     ├── 03-primary-care-premature-mortality-gap/
     ├── 04-maternal-infant-outcomes/
-    ├── 05-screening-gaps-cancer-stage/
-    └── (future papers...)
+    └── 05-screening-gaps-cancer-stage/
 ```
+
+See [`ACTIVE-PAPERS.md`](ACTIVE-PAPERS.md) for the current list of active papers.
 
 ## Active papers
 
@@ -32,9 +36,9 @@ med-paper-v1/
 |---|---------------|--------|--------|
 | 01 | Hearing loss disparities (UMMC + county context) | **draft-v2 done; JAMA-style abstract approved 2026-11-30 (425 words)** | [papers/01-hearing-loss-disparities](papers/01-hearing-loss-disparities) |
 | 02 | Oral cavity & pharynx, breast, and colorectal cancer disparities by race and rurality (merged with former 05) | **Public-data only; analysis complete; merged draft-v1 abstract, revised 2026-11-28 (451 words)** | [papers/02-oral-pharynx-cancer-disparities](papers/02-oral-pharynx-cancer-disparities) |
-| 03 | Primary care supply, poverty, Black–White gap in premature mortality | **Public-data only; analysis complete; draft-v1 abstract, revised 2026-11-28 (351 words); partial novelty overlap (Lee 2026)** | [papers/03-primary-care-premature-mortality-gap](papers/03-primary-care-premature-mortality-gap) |
-| 04 | Maternal/infant outcomes (LBW, teen births, infant mortality) | **Public-data only; analysis complete; draft-v1 abstract, revised 2026-11-28 (350 words)** | [papers/04-maternal-infant-outcomes](papers/04-maternal-infant-outcomes) |
-| 05 | Cancer screening gaps and stage (Delta/rural) | **Merged into 02 on 2026-11-27 (Jake decision); folder kept for provenance** | [papers/05-screening-gaps-cancer-stage](papers/05-screening-gaps-cancer-stage) |
+| 03 | Primary care supply, poverty, Black–White gap in premature mortality | **Archived 2026-12-03. Public-data only; analysis complete; draft-v1 abstract, revised 2026-11-28 (351 words); partial novelty overlap (Lee 2026)** | [papers/03-primary-care-premature-mortality-gap](archive/03-primary-care-premature-mortality-gap) |
+| 04 | Maternal/infant outcomes (LBW, teen births, infant mortality) | **Archived 2026-12-03. Public-data only; analysis complete; draft-v1 abstract, revised 2026-11-28 (350 words)** | [papers/04-maternal-infant-outcomes](archive/04-maternal-infant-outcomes) |
+| 05 | Cancer screening gaps and stage (Delta/rural) | **Archived 2026-12-03. Merged into 02 on 2026-11-27 (Jake decision); folder kept for provenance** | [papers/05-screening-gaps-cancer-stage](archive/05-screening-gaps-cancer-stage) |
 
 **Decision (2026-11-27):** Papers 02–05 use public data only (no UMMC/RDW pulls); Paper 01 continues with UMMC data. See `PROJECT-HANDOFF.md` section 3c.
 

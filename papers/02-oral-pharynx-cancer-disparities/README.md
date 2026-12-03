@@ -55,7 +55,7 @@ Primary tests: A1, A2, B1, B2 (state level). All county analyses are exploratory
 | County Health Rankings (2025 annual; 25 Mar 2026 supplement) | https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation | PCP 2022; dentists 2023; Medicare FFS mammography (women 65–74) and flu vaccination 2023 | Access and observed screening, race-specific where published |
 | Delta Regional Authority county list | https://dra.gov/wp-content/uploads/2022/04/Mississippi.pdf | 2016–2024 | Delta (DRA) indicator, 47 MS counties |
 
-Reproducibility: `scripts/public-data/` (`p02.py`, `p02b.py`, `p05.py`, `p05b.py`, `build_ahrf.py`, `build_places2020.py`, `build_master.py`, `scp_build.py`). Results: `results/` here (Part A) and `papers/05-screening-gaps-cancer-stage/results/` (Part B, kept for provenance; linked, not copied).
+Reproducibility: `scripts/public-data/` (`p02.py`, `p02b.py`, `p05.py`, `p05b.py`, `build_ahrf.py`, `build_places2020.py`, `build_master.py`, `scp_build.py`). Results: `results/` here (Part A) and `archive/05-screening-gaps-cancer-stage/results/` (Part B, kept for provenance; linked, not copied).
 
 ## Limits
 - SCP suppresses cells with fewer than 16 cases in 5 years. Oral cavity/pharynx, of 82 counties: incidence published for 54; mortality 11; late-stage 34; Black NH incidence 10; White NH 35. County race and mortality analyses are not feasible, so race stays at state level. Published counties are larger (median population 28,768 vs 9,951), less Black (median 34.5% vs 50.8%) and less poor (child poverty 25.7% vs 32.1%) than suppressed ones. Breast and colorectal late-stage % are published for 69 and 75 counties; cervical county data are too sparse (incidence for 12 counties).
@@ -87,7 +87,7 @@ Per Jake's 2026-11-27 decision, Papers 02–05 use public data only because UMMC
 - `results/abstract-ci-breast-incidence-rr.md` — approximate 95% CI for the breast incidence ratio 1.04, from published rate CIs
 - `results/p02_results.md`, `results/p02b_results.md` — oral cavity/pharynx state and county output (AHRF dentist supply, HPSA, PLACES 2020)
 - `results/p02_county_dataset.csv`, `results/p02b_county_dataset.csv` — county-level aggregates (82 rows)
-- `../05-screening-gaps-cancer-stage/results/p05_results.md`, `p05b_results.md` and county CSVs — Part B output (provenance)
+- `../../archive/05-screening-gaps-cancer-stage/results/p05_results.md`, `p05b_results.md` and county CSVs — Part B output (provenance)
 
 ## Numbers and sources
 
@@ -112,7 +112,7 @@ This table lists every data number in the latest draft (`draft-v1.md`). Section 
 | County correlates, incidence n = 54, % late stage n = 34. Dentists in private practice per 10k (AHRF 2023): rho incidence −0.329 (p = 0.015); rho late stage −0.514 (p = 0.002). Dentists per 100k (CHR): −0.263 (0.054); −0.488 (0.003). PCP per 100k (CHR): −0.160 (0.249); −0.454 (0.007) | `draft-v1.md` Abstract (Results) (rho −0.51, p=0.002 and rho −0.45, p=0.007); Table 3; Discussion (rho −0.51, n = 34) | AHRF 2023 dentist counts, CHR PCP/dentist rates, and SCP late-stage share for published counties. `results/p02_results.md`, `results/p02b_results.md`. |
 | Current smoking (PLACES 2023): rho incidence 0.026 (p = 0.851); rho late stage 0.199 (p = 0.260). Binge drinking: 0.116 (0.405). Dental visit past year (PLACES, BRFSS 2020): −0.042 (0.766); −0.090 (0.613). Dental HPSA code (AHRF 2025): 0.026 (0.851); −0.023 (0.899). % Black NH: −0.176 (0.204); −0.370 (0.031). Child poverty %: −0.103 (0.459); −0.042 (0.812) | `draft-v1.md` Table 3 | PLACES, AHRF, ACS/CHR covariates as in `results/p02_results.md` / `results/p02b_results.md`. |
 | Adjusted OLS for incidence (n = 54, R² = 0.14): dentists −0.53 per 10k (95% CI −1.10 to 0.04), p = 0.069 | `draft-v1.md` paragraph after Table 3 | `results/p02_results.md`. |
-| Colorectal, Mississippi vs US: incidence 45.7 (44.6–46.7) vs 36.9 (36.9–37.0); mortality 17.5 (16.9–18.1) vs 12.7 (12.7–12.8); % late stage 63.0 vs 60.2 | `draft-v1.md` Abstract (Results); Table 4 | State Cancer Profiles; `../05-screening-gaps-cancer-stage/results/p05_results.md`. |
+| Colorectal, Mississippi vs US: incidence 45.7 (44.6–46.7) vs 36.9 (36.9–37.0); mortality 17.5 (16.9–18.1) vs 12.7 (12.7–12.8); % late stage 63.0 vs 60.2 | `draft-v1.md` Abstract (Results); Table 4 | State Cancer Profiles; `../../archive/05-screening-gaps-cancer-stage/results/p05_results.md`. |
 | Breast, Mississippi vs US: incidence 125.9 (123.5–128.3) vs 133.0 (132.8–133.3); mortality 23.6 (22.6–24.6) vs 18.9 (18.8–19.0); % late stage 35.1 vs 30.7 | `draft-v1.md` Abstract (Results); Table 4 | State Cancer Profiles; `p05_results.md`. |
 | Cervix, Mississippi vs US: incidence 9.0 (8.4–9.7) vs 7.5 (7.4–7.6); mortality 3.6 (3.2–4.0) vs 2.1 (2.1–2.2); % late stage 55.7 vs 53.3 | `draft-v1.md` Table 4 | State Cancer Profiles; `p05_results.md`. |
 | Colorectal, Black NH vs White NH: incidence 51.2 (49.3–53.2) vs 44.0 (42.8–45.3), rate ratio 1.16 (no CI given in the table); mortality 21.8 (20.6–23.1) vs 15.8 (15.1–16.6), RR 1.38 (1.28–1.49) | `draft-v1.md` Abstract (Results) (mortality RR only); Table 5; Discussion (1.38) | State Cancer Profiles rates; mortality RR and CI from published CIs as in Methods / `p05_results.md`. Incidence RR 1.16 is the ratio of the published Black vs White rates in Table 5 (51.2 / 44.0). |
