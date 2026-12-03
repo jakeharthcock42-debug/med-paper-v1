@@ -102,6 +102,7 @@ Other codes explored earlier (single-select only):
 1. The Paper 01 JAMA-style abstract is approved. Prepare venue-specific cuts as needed for the six confirmed venues in [`papers/conference-targets.md`](papers/conference-targets.md) (commit 4396055; SGIM dropped). Soonest: Mississippi Health Disparities, Dec 11 (word limit not posted). Also needed: AAO-HNSF 1,800 characters (bookmarked, on hold until Jake asks); NRHA ≤500 words with no author identifiers; UMMC Research Day 250 words plus a 25-word summary; AMA 400 words. Then `final.md` for the chosen venue. Co-authors and affiliation are [PENDING] (Jake will handle).
 2. Optional UMMC pulls: R8 (diagnosis origin), R7 field name, and age-stratified unfiltered RDW base counts.
 3. [OPEN] Per-patient rerun with age at first H90.3 diagnosis (one band per patient), suggested via GUPPI 2026-11-28; Explorer AgeKey is age at encounter, so feasibility in Explorer is unconfirmed; awaiting Jake. Do not invent counts.
+4. [STORED 2026-12-03] `papers/01-hearing-loss-disparities/sent-abstract-dec1.md` holds the abstract Jake shared in chat on 2026-12-01 (reformatted, words unchanged from his PDF). It is a stored copy only, with no submitted status recorded; the JAMA-style and four-heading drafts stay as reference versions. abstract-voice and number-check were not run on it (Jake: do not change any words).
 
 ---
 
