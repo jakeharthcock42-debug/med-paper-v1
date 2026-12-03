@@ -2,7 +2,7 @@
 
 **Project context**: Supporting secondary data analysis for a medical student research paper/abstract on disparities of care across Mississippi counties (race, rural-urban, access). Target: local/regional conference abstract (e.g., MAFP, ACP MS chapter, UMMC Research Day).
 
-**Last updated**: 2026-11-28 (Paper 01 Greenland-Robins MH CIs corrected)  
+**Last updated**: 2026-12-03 (Paper 01 abstract done; active focus Papers 02 and 06; no new sources)  
 **Maintainer notes**: Focus on publicly available or low-barrier datasets. UMMC internal resources noted separately for potential enrichment.
 
 ---
@@ -260,3 +260,4 @@ Verified for `papers/01-hearing-loss-disparities/draft-v2.md`. Each peer-reviewe
 - 2026-11-27: Paper 05 merged into Paper 02 (Jake decision); no new sources. Sources for the merged paper (SCP, RUCC, AHRF, PLACES 2025 and 2023, CHR, DRA) are listed in `papers/02-oral-pharynx-cancer-disparities/README.md`. Abstract limit now ≤500 words incl. labels.
 - 2026-11-27: Paper 01 draft-v2 literature sources logged (12 PubMed-verified PMIDs; see section above). Official RDW citation and boilerplate were already recorded earlier the same day.
 - 2026-11-28: Paper 01 Greenland-Robins MH confidence intervals corrected (age-stratified MH RR remains 0.812, CI 0.711–0.928 → 0.738–0.894; sex-stratified MH RR remains 0.873, CI 0.765–0.997 → 0.794–0.960). Point estimates, CMH p, and Katz per-stratum CIs unchanged. See `papers/01-hearing-loss-disparities/data/r9_mh_results.md`.
+- 2026-12-03: Paper 01 abstract marked done (Jake); paper stays open for remaining items. Active focus is Papers 02 and 06. Paper 06's CMS source (entry 4m) is still unpulled and its release year, county granularity and suppression are [PENDING]. No new sources logged.
