@@ -39,6 +39,7 @@ med-paper-v1/
     ├── 03-primary-care-premature-mortality-gap/
     ├── 04-maternal-infant-outcomes/
     ├── 05-screening-gaps-cancer-stage/
+    ├── 06-medicare-audiology-ent-county/       ← scaffolded 2026-12-03: README, empty draft-v1; not started
     └── 01-hearing-loss-disparities/
         ├── README.md                   ← status, aims, hypotheses, next actions
         ├── draft-v1.md                 ← prior working manuscript
@@ -62,7 +63,7 @@ papers/
 
 **Numbers and sources (added 2026-11-30).** Each paper README under `papers/01`–`04` (and `papers/05`, kept for provenance) now has a `## Numbers and sources` table that maps every data number in the latest draft to a source already recorded in this repo, or marks the source `[PENDING]`. Draft files were not edited. Filling those `[PENDING]` sources is a next action on each README.
 
-## 3. Paper 01 — Hearing Loss Disparities (Currently Active)
+## 3. Paper 01 — Hearing Loss Disparities (open; active paper switched to Paper 06 on 2026-12-03)
 
 ### Working Title
 Racial Disparities in Audiology Visits Among Patients With Documented Hearing Loss: A Cross-Sectional Study
@@ -188,6 +189,8 @@ Because the warehouse is date-shifted, displayed calendar dates and windows may 
 ---
 
 ## 7. Current Priority (as of 2026-11-27)
+
+**Active paper (Jake, 2026-12-03): Paper 06, Medicare Audiology and ENT Services by County** ([`papers/06-medicare-audiology-ent-county/README.md`](papers/06-medicare-audiology-ent-county/README.md)); scaffolded, not started (next actions: find the CMS public file, confirm county granularity, define the analysis plan). Paper 01 stays open, waiting on the ICD-10-CM wording question and the abstract-format choice.
 
 **Highest priority:** Paper 01 **draft-v2 is done** (formal literature citations verified; JAMA-style abstract approved by Jake 2026-11-30, 425 words; follows [`guides/abstract-style-models.md`](guides/abstract-style-models.md)). Official RDW citation and human-protection boilerplate are recorded (section 5). Next: venue-specific cuts for the six confirmed venues in [`papers/conference-targets.md`](papers/conference-targets.md) (commit 4396055; SGIM dropped); soonest is Mississippi Health Disparities (Dec 11; word limit not posted). Co-authors and affiliation are [PENDING] (Jake will handle). Optional remaining UMMC pulls: R8, R7, age-stratified base counts. **Bookmarked, on hold (Jake 2026-11-27):** AAO-HNSF 1,800-character short version of Paper 01 (deadline Dec 16, 2026).
 

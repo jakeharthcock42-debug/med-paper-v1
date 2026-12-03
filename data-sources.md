@@ -149,6 +149,13 @@
 
 ---
 
+## Tier 1e — Added 2026-12-03 (Paper 06, public)
+
+### 4m. CMS Medicare Physician & Other Practitioners public data (formerly Medicare Provider Utilization and Payment Data) — [PENDING] not yet downloaded
+- **Use**: Paper 06 (Medicare audiology and ENT services by Mississippi county). Nothing has been pulled; no numbers recorded.
+- **Citation**: Centers for Medicare & Medicaid Services. Medicare Physician & Other Practitioners (provider summary by type of service). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners
+- **Open questions [PENDING]**: release year to use; whether the file reports county (versus provider ZIP or state only); how small counts are suppressed; whether a CMS geographic-variation file is a better county-level source. Confirm before analysis.
+
 ## UMMC-Internal Resources
 
 ### Patient Cohort Explorer / Research Data Warehouse (RDW) — ACCESS CONFIRMED
