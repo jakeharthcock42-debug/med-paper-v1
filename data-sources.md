@@ -156,6 +156,10 @@
 - **Citation**: Centers for Medicare & Medicaid Services. Medicare Physician & Other Practitioners (provider summary by type of service). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners
 - **Open questions [PENDING]**: release year to use; whether the file reports county (versus provider ZIP or state only); how small counts are suppressed; whether a CMS geographic-variation file is a better county-level source. Confirm before analysis.
 
+### Code reference — CMS ICD-10-CM code descriptions (added 2026-12-07, Paper 01 reframe)
+- **Source**: CMS, *ICD-10-CM Code Descriptions (Tabular Order)*, listed at https://www.cms.gov/medicare/coding-billing/icd-10-codes. Files checked 2026-12-07: FY2026 https://www.cms.gov/files/zip/2026-code-descriptions-tabular-order.zip, FY2027 https://www.cms.gov/files/zip/2027-code-descriptions-tabular-order.zip, April 1, 2027 update https://www.cms.gov/files/zip/april-1-2027-code-descriptions-tabular-order.zip.
+- **Used for**: verifying the Paper 01 reframe codes. H91.9 Unspecified hearing loss (header); valid child codes H91.90 unspecified ear, H91.91 right ear, H91.92 left ear, H91.93 bilateral. H93.1 Tinnitus (header); valid child codes H93.11 right ear, H93.12 left ear, H93.13 bilateral, H93.19 unspecified ear. Pulsatile tinnitus is a separate category, H93.A. Same codes and descriptors in all three files. See `papers/01-hearing-loss-disparities/README.md`, "Proposed reframe (Spankovich, Dec 2026)".
+
 ## UMMC-Internal Resources
 
 ### Patient Cohort Explorer / Research Data Warehouse (RDW) — ACCESS CONFIRMED
@@ -261,3 +265,4 @@ Verified for `papers/01-hearing-loss-disparities/draft-v2.md`. Each peer-reviewe
 - 2026-11-27: Paper 01 draft-v2 literature sources logged (12 PubMed-verified PMIDs; see section above). Official RDW citation and boilerplate were already recorded earlier the same day.
 - 2026-11-28: Paper 01 Greenland-Robins MH confidence intervals corrected (age-stratified MH RR remains 0.812, CI 0.711–0.928 → 0.738–0.894; sex-stratified MH RR remains 0.873, CI 0.765–0.997 → 0.794–0.960). Point estimates, CMH p, and Katz per-stratum CIs unchanged. See `papers/01-hearing-loss-disparities/data/r9_mh_results.md`.
 - 2026-12-03: Paper 01 abstract marked done (Jake); paper stays open for remaining items. Active focus is Papers 02 and 06. Paper 06's CMS source (entry 4m) is still unpulled and its release year, county granularity and suppression are [PENDING]. No new sources logged.
+- 2026-12-07: Logged CMS ICD-10-CM code files (code reference section above) used to verify H91.9x and H93.1x for the Paper 01 proposed reframe. No data numbers.
