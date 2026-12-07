@@ -39,7 +39,7 @@
 
 ## Proposed reframe (Spankovich, Dec 2026)
 
-**Status: proposal only (added 2026-12-07).** Nothing below changes the prior H90.3 analysis, its aims, hypotheses or numbers, or any draft file. Three reframe Explorer counts are recorded below: R-HL1 (H91.90), R-HL2 (H91.93) and R-HL3 (H91.91), all at the encounter level.
+**Status: proposal only (added 2026-12-07).** Nothing below changes the prior H90.3 analysis, its aims, hypotheses or numbers, or any draft file. Five reframe Explorer counts are recorded below: R-HL1 (H91.90), R-HL2 (H91.93), R-HL3 (H91.91), R-HL4 (H91.92) and R-TN1 (H93.11), all at the encounter level.
 
 **Why (Jake, typed 2026-12-07).** Jake wrote that Dr. Spankovich (audiology) explained that everyone with a diagnosis of H90.3 has had an audiology appointment, because it is required for the diagnosis, and that those encounters may have been done at an outside hospital (OSH) and missed by the Patient Cohort Explorer (PCE). Dr. Spankovich suggested an alternative: "look at unspecified hearing loss and tinnitus as a chief complaint and look at if there are differences among populations in the referral patterns."
 
@@ -90,11 +90,13 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 6. **Age bands overlap** (AgeKey = age at encounter), so age-band strata are not independent patients.
 7. **Date-shifting** limits any time-to-referral window.
 
+**Encounter date range panel (note added 2026-12-07):** the "Includes Encounters between" panel changes with each selection and appears to show the encounter date range of the current selection, not a fixed database window. Each reframe check records its range as read from its own photo; rows are not assumed to share a window. The database's overall window still **needs local verification**.
+
 ### Reframe check R-HL1 — H91.90, encounter level (Jake's Explorer screenshot, Dec 7 2026)
 - **Screen and box:** **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**. This is the encounter-level screen, not the Patient Filters screen named in the planned step 1.
 - **Current Selections:** `Enc_Dx_Code ORMode H91.90`.
 - **Header counts:** Patients **20,487** (1.24%); Encounters **30,025** (0.04%).
-- **Window:** 1/7/2013 to 9/30/2026 (same panel; the date was read from a lower-resolution photo, so it's assumed to match).
+- **Encounter date range (panel):** read as 1/1/2013 to 9/29/2026 (unclear in photo).
 - **Level:** entered at the **encounter level**. Encounter Filters are documented on screen as "advanced AND/OR/NOT searches at the encounter level" (Explorer guide pp. 5 and 7, quoted in [`../../data-use-rules.md`](../../data-use-rules.md) §14), so the diagnosis code and Department Specialty may be tied to the same encounter. That still **needs local verification** by a combined query.
 - Reframe query, not in any draft. Counts for different codes cannot be summed, because patients may carry more than one code.
 
@@ -102,15 +104,29 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Screen and box:** same as R-HL1: **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**.
 - **Current Selections:** `Enc_Dx_Code ORMode H91.93`.
 - **Header counts:** Patients **5,036** (0.30%); Encounters **8,910** (0.01%).
-- **Window:** 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026).
+- **Encounter date range (panel):** 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026).
 - Reframe query, not in any draft. Not summed with R-HL1, because patients may carry more than one code.
 
 ### Reframe check R-HL3 — H91.91, encounter level (Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT)
 - **Screen and box:** same as R-HL1: **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**.
 - **Current Selections:** `Enc_Dx_Code ORMode H91.91`.
 - **Header counts:** Patients **1,654** (0.10%); Encounters **2,614** (0.00%).
-- **Window:** 1/7/2013 to 9/30/2026.
+- **Encounter date range (panel):** about 1/3/2013 to 9/30/2026 (approx., low-res photo).
 - Reframe query, not in any draft. Not summed with R-HL1 or R-HL2, because patients may carry more than one code.
+
+### Reframe check R-HL4 — H91.92, encounter level (Jake's Explorer screenshot, Dec 7 2026, 5:20 PM CT)
+- **Screen and box:** same as R-HL1: **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**.
+- **Current Selections:** `Enc_Dx_Code ORMode H91.92`.
+- **Header counts:** Patients **1,868** (0.11%); Encounters **2,833** (0.00%).
+- **Encounter date range (panel):** about 1/11/2013 to 9/29/2026 (approx., low-res photo).
+- Reframe query, not in any draft. Not summed with the other code counts, because patients may carry more than one code.
+
+### Reframe check R-TN1 — H93.11, encounter level (Jake's Explorer screenshot, Dec 7 2026, 5:21 PM CT)
+- **Screen and box:** same as R-HL1: **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**.
+- **Current Selections:** `Enc_Dx_Code ORMode H93.11`.
+- **Header counts:** Patients **1,709** (0.10%); Encounters **3,002** (0.00%).
+- **Encounter date range (panel):** about 1/12/2013 to 9/30/2026 (approx., low-res photo).
+- Reframe query, not in any draft. Not summed with the other code counts, because patients may carry more than one code.
 
 ### Explorer checks (in order)
 1. **Step 1 (first check):** count patients with H91.90 in **Pt Diagnosis Codes (OR)**, all other boxes cleared, and report the header **Patients** number exactly. Steps are in Next actions below.
@@ -124,8 +140,10 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - [x] **Reframe step 1 — DONE as R-HL1** (Jake's Explorer screenshot, Dec 7 2026; entered at the encounter level on Encounter Filters, Current Selections `Enc_Dx_Code ORMode H91.90`): Patients **20,487**; Encounters **30,025**. The numbered steps above were the original plan (Patient Filters); Jake used the Encounter Filters screen instead.
 - [x] **Reframe check R-HL2 — H91.93 (Unspecified hearing loss, bilateral) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:14 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H91.93`): Patients **5,036**; Encounters **8,910**.
 - [x] **Reframe check R-HL3 — H91.91 (Unspecified hearing loss, right ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H91.91`): Patients **1,654**; Encounters **2,614**.
-- [ ] **NEXT: reframe check R-HL4 — H91.92 (Unspecified hearing loss, left ear) in the same Encounter Filters box, Enc Diagnosis Codes (OR).** Same method as R-HL1/R-HL2; report the exact header Patients and Encounters numbers.
-- [ ] **Then, one code at a time, same box:** the tinnitus codes H93.11, H93.12, H93.13, H93.19. Counts across codes cannot be summed, because patients may carry more than one code.
+- [x] **Reframe check R-HL4 — H91.92 (Unspecified hearing loss, left ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:20 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H91.92`): Patients **1,868**; Encounters **2,833**.
+- [x] **Reframe check R-TN1 — H93.11 (Tinnitus, right ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:21 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H93.11`): Patients **1,709**; Encounters **3,002**.
+- [ ] **NEXT: reframe check R-TN2 — H93.12 (Tinnitus, left ear) in the same Encounter Filters box, Enc Diagnosis Codes (OR).** Same method as R-HL1/R-HL2; report the exact header Patients and Encounters numbers.
+- [ ] **Then, one code at a time, same box:** the tinnitus codes H93.13, H93.19. Counts across codes cannot be summed, because patients may carry more than one code.
 - [ ] **Then, at the encounter level:** combine each code with Department Specialty = **Audiology**, then Department Specialty = **Otolaryngology**, and report Patients and Encounters. Whether the code and Department Specialty are tied to the same encounter in this combination needs local verification from the combined query itself.
 - [x] **DONE — superseded by R-HL1, run at the encounter level (Jake's Explorer screenshot, Dec 7 2026).** Originally: **FIRST: Explorer check, reframe step 1 (added 2026-12-07).** Jake runs this himself and pastes the exact header **Patients** number (or a screenshot). Aggregates only; a count under 11 is recorded as "<11 (suppressed)".
   1. Open the Patient Cohort Explorer and clear every filter box, so no earlier selection (for example H90.3 or a Race value) is still active. Check that **Current Selections** is empty.
@@ -329,9 +347,13 @@ This table lists every data number in the latest draft (`draft-v2.md`). Section 
 | H-C4: rho (PCP supply vs PLACES age-adjusted) = −0.470, p = 8.5e-6 | `draft-v2.md` §2.2 H-C4; §4.1 | PLACES 2025; CHR 2025 PCP (AMA 2021). `county-analysis.md`. |
 | H-C5: rho (uninsured vs PLACES age-adjusted) = 0.490, p = 3.0e-6; ACS direct rho = 0.178, p = 0.109 | `draft-v2.md` §2.2 H-C5; §4.1 | PLACES 2025; CHR 2025 uninsured (SAHIE 2022); ACS direct comparison in `county-analysis.md`. |
 | Holm-corrected p for the five primary Spearman tests (H-C1 to H-C5): 2.4e-5, 0.0066, 0.88, 2.5e-5, 1.5e-5 | `draft-v2.md` §2.2 (paragraph after the ecological table) | Computed from the five PLACES age-adjusted Spearman p values. `county-analysis.md`. |
-| H91.90 (encounter level): Patients 20,487 (1.24%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL1 | Jake's Explorer screenshot, Dec 7 2026: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.90`; window 1/7/2013 to 9/30/2026 (same panel; the date was read from a lower-resolution photo, so it's assumed to match). |
-| H91.90 (encounter level): Encounters 30,025 (0.04%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL1 | Jake's Explorer screenshot, Dec 7 2026: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.90`; window 1/7/2013 to 9/30/2026 (same panel; the date was read from a lower-resolution photo, so it's assumed to match). |
-| H91.93 (encounter level): Patients 5,036 (0.30%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL2 | Jake's Explorer screenshot, Dec 7 2026, 5:14 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.93`; window 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026). |
-| H91.93 (encounter level): Encounters 8,910 (0.01%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL2 | Jake's Explorer screenshot, Dec 7 2026, 5:14 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.93`; window 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026). |
-| H91.91 (encounter level): Patients 1,654 (0.10%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL3 | Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.91`; window 1/7/2013 to 9/30/2026. |
-| H91.91 (encounter level): Encounters 2,614 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL3 | Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.91`; window 1/7/2013 to 9/30/2026. |
+| H91.90 (encounter level): Patients 20,487 (1.24%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL1 | Jake's Explorer screenshot, Dec 7 2026: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.90`; encounter date range panel read as 1/1/2013 to 9/29/2026 (unclear in photo). |
+| H91.90 (encounter level): Encounters 30,025 (0.04%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL1 | Jake's Explorer screenshot, Dec 7 2026: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.90`; encounter date range panel read as 1/1/2013 to 9/29/2026 (unclear in photo). |
+| H91.93 (encounter level): Patients 5,036 (0.30%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL2 | Jake's Explorer screenshot, Dec 7 2026, 5:14 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.93`; encounter date range panel 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026). |
+| H91.93 (encounter level): Encounters 8,910 (0.01%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL2 | Jake's Explorer screenshot, Dec 7 2026, 5:14 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.93`; encounter date range panel 1/7/2013 to 9/30/2026 (confirmed by Jake's close-up photo, Dec 7 2026). |
+| H91.91 (encounter level): Patients 1,654 (0.10%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL3 | Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.91`; encounter date range panel about 1/3/2013 to 9/30/2026 (approx., low-res photo). |
+| H91.91 (encounter level): Encounters 2,614 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL3 | Jake's Explorer screenshot, Dec 7 2026, 5:19 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.91`; encounter date range panel about 1/3/2013 to 9/30/2026 (approx., low-res photo). |
+| H91.92 (encounter level): Patients 1,868 (0.11%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL4 | Jake's Explorer screenshot, Dec 7 2026, 5:20 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.92`; encounter date range panel about 1/11/2013 to 9/29/2026 (approx., low-res photo). |
+| H91.92 (encounter level): Encounters 2,833 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-HL4 | Jake's Explorer screenshot, Dec 7 2026, 5:20 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H91.92`; encounter date range panel about 1/11/2013 to 9/29/2026 (approx., low-res photo). |
+| H93.11 (encounter level): Patients 1,709 (0.10%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN1 | Jake's Explorer screenshot, Dec 7 2026, 5:21 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.11`; encounter date range panel about 1/12/2013 to 9/30/2026 (approx., low-res photo). |
+| H93.11 (encounter level): Encounters 3,002 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN1 | Jake's Explorer screenshot, Dec 7 2026, 5:21 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.11`; encounter date range panel about 1/12/2013 to 9/30/2026 (approx., low-res photo). |
