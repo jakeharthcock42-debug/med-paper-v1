@@ -39,7 +39,7 @@
 
 ## Proposed reframe (Spankovich, Dec 2026)
 
-**Status: proposal only (added 2026-12-07).** Nothing below changes the prior H90.3 analysis, its aims, hypotheses or numbers, or any draft file. Seven reframe Explorer counts are recorded below: R-HL1 (H91.90), R-HL2 (H91.93), R-HL3 (H91.91), R-HL4 (H91.92), R-TN1 (H93.11), R-TN2 (H93.12) and R-TN3 (H93.13), all at the encounter level.
+**Status: proposal only (added 2026-12-07).** Nothing below changes the prior H90.3 analysis, its aims, hypotheses or numbers, or any draft file. Eight reframe Explorer counts are recorded below, one for each code: R-HL1 (H91.90), R-HL2 (H91.93), R-HL3 (H91.91), R-HL4 (H91.92), R-TN1 (H93.11), R-TN2 (H93.12), R-TN3 (H93.13) and R-TN4 (H93.19), all at the encounter level.
 
 **Why (Jake, typed 2026-12-07).** Jake wrote that Dr. Spankovich (audiology) explained that everyone with a diagnosis of H90.3 has had an audiology appointment, because it is required for the diagnosis, and that those encounters may have been done at an outside hospital (OSH) and missed by the Patient Cohort Explorer (PCE). Dr. Spankovich suggested an alternative: "look at unspecified hearing loss and tinnitus as a chief complaint and look at if there are differences among populations in the referral patterns."
 
@@ -142,6 +142,13 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Encounter date range (panel):** about 1/5/2013 to 9/28/2026 (approx., low-res photo).
 - Reframe query, not in any draft. Not summed with the other code counts, because patients may carry more than one code.
 
+### Reframe check R-TN4 — H93.19, encounter level (Jake's Explorer screenshot, Dec 7 2026, 5:26 PM CT)
+- **Screen and box:** same as R-HL1: **Encounter Filters** (Diagnosis tab), box **Enc Diagnosis Codes (OR)**.
+- **Current Selections:** `Enc_Dx_Code ORMode H93.19`.
+- **Header counts:** Patients **2,375** (0.14%); Encounters **3,578** (0.00%).
+- **Encounter date range (panel):** about 1/3/2013 to 9/29/2026 (approx.).
+- Reframe query, not in any draft. Not summed with the other code counts, because patients may carry more than one code.
+
 ### Explorer checks (in order)
 1. **Step 1 (first check):** count patients with H91.90 in **Pt Diagnosis Codes (OR)**, all other boxes cleared, and report the header **Patients** number exactly. Steps are in Next actions below.
 2. Then, one code at a time: H91.91, H91.92, H91.93; then H93.11, H93.12, H93.13, H93.19.
@@ -158,8 +165,9 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - [x] **Reframe check R-TN1 — H93.11 (Tinnitus, right ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:21 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H93.11`): Patients **1,709**; Encounters **3,002**.
 - [x] **Reframe check R-TN2 — H93.12 (Tinnitus, left ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:22 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H93.12`): Patients **1,771**; Encounters **3,249**.
 - [x] **Reframe check R-TN3 — H93.13 (Tinnitus, bilateral) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:24 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H93.13`): Patients **5,663**; Encounters **11,283**.
-- [ ] **NEXT: reframe check R-TN4 — H93.19 (Tinnitus, unspecified ear) in the same Encounter Filters box, Enc Diagnosis Codes (OR).** Same method as R-HL1/R-HL2; report the exact header Patients and Encounters numbers.
-- [ ] **Then, at the encounter level:** combine each code with Department Specialty = **Audiology**, then Department Specialty = **Otolaryngology**, and report Patients and Encounters. Whether the code and Department Specialty are tied to the same encounter in this combination needs local verification from the combined query itself.
+- [x] **Reframe check R-TN4 — H93.19 (Tinnitus, unspecified ear) — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:26 PM CT; same Encounter Filters box, Current Selections `Enc_Dx_Code ORMode H93.19`): Patients **2,375**; Encounters **3,578**. All eight codes are now done.
+- [ ] **NEXT: R-D1 — H91.90 + Department Specialty = Audiology, encounter level.** In **Enc Diagnosis Codes (OR)**, select H91.90 and confirm Current Selections shows `Enc_Dx_Code ORMode H91.90`. Then go to **Data Filters → Admissions & Visits** and set **Department Specialty = Audiology**. Report the exact header Patients and Encounters numbers.
+  - **Note:** the Encounter Filters screen says the result is an encounter population, so a department selection after an encounter-level diagnosis likely gives the department where the code was recorded (a check on whether the code came from Audiology or ENT itself). It is likely not a later referral, and that needs local verification. Measuring referral may need patient-level Patient Filters with the diagnosis plus Department Specialty on any encounter.
 - [x] **DONE — superseded by R-HL1, run at the encounter level (Jake's Explorer screenshot, Dec 7 2026).** Originally: **FIRST: Explorer check, reframe step 1 (added 2026-12-07).** Jake runs this himself and pastes the exact header **Patients** number (or a screenshot). Aggregates only; a count under 11 is recorded as "<11 (suppressed)".
   1. Open the Patient Cohort Explorer and clear every filter box, so no earlier selection (for example H90.3 or a Race value) is still active. Check that **Current Selections** is empty.
   2. Go to the **Patient Filters** screen and open the **Diagnosis** tab.
@@ -376,3 +384,5 @@ This table lists every data number in the latest draft (`draft-v2.md`). Section 
 | H93.12 (encounter level): Encounters 3,249 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN2 | Jake's Explorer screenshot, Dec 7 2026, 5:22 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.12`; encounter date range panel 1/17/2013 to 9/27/2026 (legible). |
 | H93.13 (encounter level): Patients 5,663 (0.34%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN3 | Jake's Explorer screenshot, Dec 7 2026, 5:24 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.13`; encounter date range panel about 1/5/2013 to 9/28/2026 (approx., low-res photo). |
 | H93.13 (encounter level): Encounters 11,283 (0.02%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN3 | Jake's Explorer screenshot, Dec 7 2026, 5:24 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.13`; encounter date range panel about 1/5/2013 to 9/28/2026 (approx., low-res photo). |
+| H93.19 (encounter level): Patients 2,375 (0.14%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN4 | Jake's Explorer screenshot, Dec 7 2026, 5:26 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.19`; encounter date range panel about 1/3/2013 to 9/29/2026 (approx.). |
+| H93.19 (encounter level): Encounters 3,578 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-TN4 | Jake's Explorer screenshot, Dec 7 2026, 5:26 PM CT: Encounter Filters, Enc Diagnosis Codes (OR); Current Selections `Enc_Dx_Code ORMode H93.19`; encounter date range panel about 1/3/2013 to 9/29/2026 (approx.). |
