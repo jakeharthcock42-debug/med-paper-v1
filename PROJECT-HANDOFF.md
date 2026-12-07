@@ -149,6 +149,13 @@ Each paper folder now has `README.md` (re-scoped aims, hypotheses with results, 
 - Checks run: abstract-voice (unslop plus `guides/author-style.md` and `guides/abstract-style-models.md`), abstract-number-check (one false alarm: the unit "10,000", which the body writes as "10k"), and the §9 checklist in `guides/abstract-writing-guide.md`. Open §9 items are listed in the Paper 02 README Next actions: venue not chosen (instructions and limit unknown; the abstract is about 3,189 characters, over AAO-HNSF's 1,800), no case counts or CIs for some Results contrasts, and no mentor or co-author read-aloud. Also still [PENDING]: IRB/RDW confirmation, the Mississippi smoking and rural-share citation in the Introduction, and the PubMed title-search log.
 - Next: Jake reviews the redrafted abstract, chooses a venue, and decides on AI-use disclosure (ICMJE, JAMA Network, COPE and WAME expect AI tools used to draft or edit text to be disclosed per venue policy). Jake submits; agents do not.
 
+## 3f. Paper 01 proposed reframe (Spankovich, Dec 2026; added 2026-12-07)
+
+- Jake (typed 2026-12-07) reported that Dr. Spankovich said everyone with an H90.3 diagnosis has had an audiology appointment (required for the diagnosis), that those encounters may have happened at an outside hospital and been missed by PCE, and suggested looking at unspecified hearing loss and tinnitus as a chief complaint and at differences among populations in referral patterns.
+- The plan is in [`papers/01-hearing-loss-disparities/README.md`](papers/01-hearing-loss-disparities/README.md), section "Proposed reframe (Spankovich, Dec 2026)": starting group = H91.90–H91.93 / H93.11–H93.19 codes (CMS ICD-10-CM files, FY2026/FY2027); outcome = UMMC Audiology/Otolaryngology encounter (Department Specialty); comparison groups = race (Black vs White, as in the prior analysis), sex, age band, insurance. Scope is "documented at UMMC"; without event ordering the estimate is co-occurrence. Chief complaint and referral-order fields: needs local verification.
+- Jake clarified on 2026-12-07 that his hold-off on Black vs White applies to new paper ideas only, not to this reframe.
+- First next step: Explorer check, reframe step 1 (patients with H91.90), run by Jake. The prior H90.3 analysis and all drafts are unchanged. No new numbers.
+
 ---
 
 ## 4. Key Technical Constraints Discovered
