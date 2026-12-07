@@ -37,7 +37,75 @@
 
 **Retired as hypotheses; retained as a descriptive finding.** H-U3 and H-U4 were retired after observing near-universal Otolaryngology contact (15,103/15,612, 96.74%; Black 6,062/6,176, 98.15%; White 8,229/8,597, 95.72%). H90.3 is diagnosed almost entirely within Otolaryngology, supporting ENT as the diagnostic setting and audiology as the care-gap measure. See the Hypothesis revision log in [`draft-v1.md`](draft-v1.md) §2.2 (records that the ENT outcome was dropped as a hypothesis after observing near-universal contact, to avoid the appearance of HARKing).
 
+## Proposed reframe (Spankovich, Dec 2026)
+
+**Status: proposal only (added 2026-12-07).** Nothing below changes the prior H90.3 analysis, its aims, hypotheses or numbers, or any draft file. No Explorer counts for the reframe exist yet.
+
+**Why (Jake, typed 2026-12-07).** Jake wrote that Dr. Spankovich (audiology) explained that everyone with a diagnosis of H90.3 has had an audiology appointment, because it is required for the diagnosis, and that those encounters may have been done at an outside hospital (OSH) and missed by the Patient Cohort Explorer (PCE). Dr. Spankovich suggested an alternative: "look at unspecified hearing loss and tinnitus as a chief complaint and look at if there are differences among populations in the referral patterns."
+
+### What PCE documents from Jake's real queries (for planning)
+- **Diagnosis codes:** entered in **Pt Diagnosis Codes (OR)** on the Patient Filters screen (tabs: Diagnosis / Procedures / Medications / Labs). Current Selections showed `Pt_Dx_Code ORMode H90.3` (R0, 2026-11-26).
+- **One selection per filter box:** a second value in the same box replaces the first; different boxes combine (AND) (`rdw-data-requests.md` rule 1; `PROJECT-HANDOFF.md` §4).
+- **Patient vs encounter level:** per the Explorer guide, Patient Filters return patients where each criterion occurred "regardless of encounter or time"; Encounter Filters and Data Filters require all criteria on the same encounter (`data-use-rules.md` §14).
+- **Department Specialty:** Data Filters → Admissions & Visits → Encounter Search → **Department Specialty** (Current Selections **DepartmentSpecialty**); values used: **Audiology**, **Otolaryngology** (R4, R5).
+- **Race:** Data Filters → Patient Demographics → Race (Current Selections **FirstRace**). **Sex:** Patient Demographics. **Age:** "Enter Age, then Press Enter" (Current Selections **AgeKey**), which is **age at encounter**, so a patient can fall into more than one band (R9).
+- **Insurance / payer:** **Primary Financial Class** on the Admissions & Visits tab is listed in the guide (pp. 16–17) and planned as R10, but it has not been used in a recorded query. **Needs local verification.**
+- **Chief complaint / reason for visit:** **not documented** anywhere in this repo. **Needs local verification.**
+- **Referral orders:** **not documented** anywhere in this repo. **Needs local verification.**
+- **Dates:** the RDW is date-shifted; displayed calendar dates may not be true calendar dates.
+
+### ICD-10-CM codes (verified 2026-12-07 against the CMS ICD-10-CM code and order files)
+Source: CMS, *ICD-10-CM Code Descriptions (Tabular Order)*, listed on https://www.cms.gov/medicare/coding-billing/icd-10-codes — FY2026 file https://www.cms.gov/files/zip/2026-code-descriptions-tabular-order.zip, FY2027 file https://www.cms.gov/files/zip/2027-code-descriptions-tabular-order.zip, and the April 1, 2027 update https://www.cms.gov/files/zip/april-1-2027-code-descriptions-tabular-order.zip. All three list the same codes and descriptors below. The order-file flag marks H91.9 and H93.1 as headers (not valid for submission); their child codes are valid.
+
+| Code | Descriptor (CMS) | Order-file flag |
+|---|---|---|
+| H91.9 | Unspecified hearing loss | 0 (header) |
+| H91.90 | Unspecified hearing loss, unspecified ear | 1 (valid) |
+| H91.91 | Unspecified hearing loss, right ear | 1 (valid) |
+| H91.92 | Unspecified hearing loss, left ear | 1 (valid) |
+| H91.93 | Unspecified hearing loss, bilateral | 1 (valid) |
+| H93.1 | Tinnitus | 0 (header) |
+| H93.11 | Tinnitus, right ear | 1 (valid) |
+| H93.12 | Tinnitus, left ear | 1 (valid) |
+| H93.13 | Tinnitus, bilateral | 1 (valid) |
+| H93.19 | Tinnitus, unspecified ear | 1 (valid) |
+| H93.A | Pulsatile tinnitus (separate category: H93.A1 right, H93.A2 left, H93.A3 bilateral, H93.A9 unspecified ear) | 0 (header) |
+
+Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid child codes is **needs local verification**. The one-selection-per-box rule means the four laterality codes cannot be combined in one box; each is counted separately unless PCE offers a documented OR search across boxes.
+
+### Measurable question (proposed)
+- **Unit:** patient.
+- **Starting group:** UMMC patients with ≥1 recorded diagnosis code for unspecified hearing loss (H91.90–H91.93) or tinnitus (H93.11–H93.19), counted one code at a time. If PCE has a chief complaint / reason-for-visit field (needs local verification), that field would match Dr. Spankovich's wording more closely; a diagnosis code is not the same thing as a chief complaint.
+- **Outcome:** ≥1 Audiology-department encounter and/or ≥1 Otolaryngology-department encounter documented at UMMC (Department Specialty, as used in R4/R5). A referral *order* would be the closer match to "referral patterns", but no referral-order field is documented in PCE (needs local verification).
+- **Comparison groups:** race (Black vs White, the same contrast as the prior H90.3 analysis; Jake clarified on 2026-12-07 that the hold-off on Black vs White applies to new paper ideas, not to this reframe), sex, age band (AgeKey, age at encounter), and insurance (Primary Financial Class; needs local verification).
+- **Estimate:** proportion with ≥1 UMMC Audiology (and/or Otolaryngology) encounter, by group, each with a 95% CI, plus the absolute difference between groups with a 95% CI. Goal: associational/descriptive, not causal.
+- **Narrower than the clinical question:** unless PCE can put the complaint and the specialty encounter in order, the estimate is the share of patients with both the code and a UMMC specialty encounter recorded at any time (co-occurrence), not the share referred *after* the complaint. It also covers care documented at UMMC only.
+
+### Validity threats
+1. **Outside care is invisible.** Audiology or ENT visits, and the workup behind a diagnosis, may have happened at an outside hospital. "No UMMC audiology/ENT encounter" is not evidence that no referral or visit happened. State the scope as "documented at UMMC".
+2. **Event order.** PCE patient-level filters match criteria "regardless of encounter or time", so the diagnosis and the specialty encounter may be on different encounters in either order. The estimate is co-occurrence unless PCE can sequence events. **Needs local verification.**
+3. **Circularity.** Patients first seen in Audiology or Otolaryngology may receive the H91.9x/H93.1x code there, which would make "seen by audiology/ENT" high by construction (the same problem as R5/R8 for H90.3). Suggested fix: restrict the starting group to codes recorded at encounters in primary care, ED or internal medicine departments, if Department Specialty offers those values and Encounter Filters can tie the code and the department to the same encounter. Department values other than Audiology and Otolaryngology, and same-encounter pairing, are **needs local verification**.
+4. **One selection per filter box.** Four unspecified-hearing-loss codes and four tinnitus codes cannot be combined in one box. Separate counts cannot be added because patients may carry more than one code.
+5. **Diagnosis code ≠ chief complaint.** Unless a chief complaint field exists, the starting group is "coded unspecified hearing loss / tinnitus at UMMC", which may include incidental or follow-up coding.
+6. **Age bands overlap** (AgeKey = age at encounter), so age-band strata are not independent patients.
+7. **Date-shifting** limits any time-to-referral window.
+
+### Explorer checks (in order)
+1. **Step 1 (first check):** count patients with H91.90 in **Pt Diagnosis Codes (OR)**, all other boxes cleared, and report the header **Patients** number exactly. Steps are in Next actions below.
+2. Then, one code at a time: H91.91, H91.92, H91.93; then H93.11, H93.12, H93.13, H93.19.
+3. Look for a chief complaint / reason-for-visit field and a referral-order field; report the exact box names seen. Do not guess.
+4. Within the chosen starting code, add Department Specialty = Audiology, then Otolaryngology, and report Patients (co-occurrence, documented at UMMC).
+5. Check whether Encounter Filters can pair the diagnosis code with the department of the same encounter (primary care, ED, internal medicine) for the circularity check.
+6. Only then: by comparison group (race, sex, age band, insurance), one value per box at a time. Cells under 11 are recorded as "<11 (suppressed)".
+
 ## Next actions
+- [ ] **FIRST: Explorer check, reframe step 1 (added 2026-12-07).** Jake runs this himself and pastes the exact header **Patients** number (or a screenshot). Aggregates only; a count under 11 is recorded as "<11 (suppressed)".
+  1. Open the Patient Cohort Explorer and clear every filter box, so no earlier selection (for example H90.3 or a Race value) is still active. Check that **Current Selections** is empty.
+  2. Go to the **Patient Filters** screen and open the **Diagnosis** tab.
+  3. In the **Pt Diagnosis Codes (OR)** box, select only **H91.90** (Unspecified hearing loss, unspecified ear). Enter it the same way H90.3 was entered for R0. Select only this one code: a second value in the same box replaces the first.
+  4. Confirm that **Current Selections** shows only this code (for H90.3 it showed `Pt_Dx_Code ORMode H90.3`).
+  5. Read the **Patients** number in the header label and report it exactly, with no rounding. Add the **Encounters** number and the data window shown on screen if they are easy to read. If H91.90 is not in the list, or a header H91.9 appears instead, send the exact entries you see and do not substitute another code.
+- [ ] **Reframe follow-ups (added 2026-12-07):** see "Proposed reframe (Spankovich, Dec 2026)" above for the later Explorer checks (other H91.9x/H93.1x codes, chief complaint and referral-order fields, Audiology/Otolaryngology co-occurrence, circularity check, comparison groups).
 - [ ] **Open items after abstract done (2026-12-03, Jake):** venue-specific cuts for the confirmed venues (see [`../conference-targets.md`](../conference-targets.md)); `final.md` for the chosen venue; co-authors and affiliation [PENDING] (Jake); the ICD-10-CM wording and 2013 start-date question; Jake's choice between the four-heading and JAMA-style abstract versions; optional UMMC pulls R7, R8 and age-stratified base counts. The Dec 1 chat abstract stays stored as [`sent-abstract-dec1.md`](sent-abstract-dec1.md) (no submitted status).
 - [x] **Dec 1 chat version stored (2026-12-03, Jake: yes):** the reformatted abstract Jake shared in chat on 2026-12-01 (Times New Roman 12 pt, text unchanged from his PDF) is in the repo as [`sent-abstract-dec1.md`](sent-abstract-dec1.md), a stored copy only. No submitted status is recorded for it. abstract-voice and number-check were not run, because Jake said not to change any words. [`draft-v2.md`](draft-v2.md) (JAMA-style) and [`abstract-four-heading.md`](abstract-four-heading.md) remain as reference versions.
 - [x] **Step 1**: H90.3 Patients = **15,612** (0.94% of RDW); Encounters = **4,244,868** (5.79%); window 1/1/2013–9/30/2026 (screenshot, 2026-11-26; Pt Diagnosis Codes (OR) = H90.3 only). The 0.94% figure is now confirmed as 15,612 / 1,658,574 (R3, 2026-11-27).
