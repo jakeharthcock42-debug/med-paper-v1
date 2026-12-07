@@ -47,7 +47,7 @@
 - **Diagnosis codes:** entered in **Pt Diagnosis Codes (OR)** on the Patient Filters screen (tabs: Diagnosis / Procedures / Medications / Labs). Current Selections showed `Pt_Dx_Code ORMode H90.3` (R0, 2026-11-26).
 - **One selection per filter box:** a second value in the same box replaces the first; different boxes combine (AND) (`rdw-data-requests.md` rule 1; `PROJECT-HANDOFF.md` §4).
 - **Patient vs encounter level:** per the Explorer guide, Patient Filters return patients where each criterion occurred "regardless of encounter or time"; Encounter Filters and Data Filters require all criteria on the same encounter (`data-use-rules.md` §14).
-- **Department Specialty:** Data Filters → Admissions & Visits → Encounter Search → **Department Specialty** (Current Selections **DepartmentSpecialty**); values used: **Audiology**, **Otolaryngology** (R4, R5).
+- **Department Specialty:** Data Filters → Admissions & Visits → Encounter Search → **Department Specialty** (Current Selections **DepartmentSpecialty**); values used: **Audiology**, **Otolaryngology** (R4, R5). Navigation: Department Specialty is on the **Data Filters** screen (**Admissions & Visits** tab), reached via **Patient Filters → Proceed to Encounter Filters → Proceed to Data Filters**.
 - **Race:** Data Filters → Patient Demographics → Race (Current Selections **FirstRace**). **Sex:** Patient Demographics. **Age:** "Enter Age, then Press Enter" (Current Selections **AgeKey**), which is **age at encounter**, so a patient can fall into more than one band (R9).
 - **Insurance / payer:** **Primary Financial Class** on the Admissions & Visits tab is listed in the guide (pp. 16–17) and planned as R10, but it has not been used in a recorded query. **Needs local verification.**
 - **Chief complaint / reason for visit:** **not documented** anywhere in this repo. **Needs local verification.**
@@ -182,6 +182,16 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Note:** the patient count (20,487) matches the encounter-level H91.90 count (R-HL1). The encounter count is all encounters of those patients, which confirms that the patient-level filter returns every encounter of the selected patients for downstream filters. This is the base for the referral measure.
 - Reframe query, not in any draft.
 
+### Reframe check R-P2 — H91.90 (patient level) + Department Specialty = Audiology (Jake's PCE screenshot, Dec 7 2026)
+
+- **Screen and box:** **Patient Filters**, box **Pt Diagnosis Codes (OR)** = H91.90; then **Data Filters → Admissions & Visits → Department Specialty** = Audiology.
+- **Navigation:** Department Specialty is on the **Data Filters** screen (**Admissions & Visits** tab), reached via **Patient Filters → Proceed to Encounter Filters → Proceed to Data Filters**.
+- **Header counts:** Patients **1,075** (0.06%); Encounters **2,293** (0.00%).
+- **Encounter date range (panel):** 6/26/2014 to 9/30/2026.
+- **Derived:** 1,075 / 20,487 = **5.2%** of H91.90 patients had any UMMC Audiology encounter (co-occurrence, not sequence).
+- **Note (flag for discussion):** the earliest Audiology encounter shown is mid-2014 (R-D1 also started 8/26/2014), so Audiology may not be captured in PCE before about mid-2014. The study window may need to start at 2014-07 or later.
+- Reframe query, not in any draft.
+
 ### Explorer checks (in order)
 1. **Step 1 (first check):** count patients with H91.90 in **Pt Diagnosis Codes (OR)**, all other boxes cleared, and report the header **Patients** number exactly. Steps are in Next actions below.
 2. Then, one code at a time: H91.91, H91.92, H91.93; then H93.11, H93.12, H93.13, H93.19.
@@ -202,8 +212,8 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - [x] **R-D1 — H91.90 + Department Specialty = Audiology — DONE** (Jake's Explorer screenshot, Dec 7 2026, 5:30 PM CT; Data Filters → Admissions & Visits; Current Selections `DepartmentSpecialty Audiology` and `Enc_Dx_Code ORMode H91.90`): Patients **<11 (suppressed)**; Encounters **<11 (suppressed)**. No Appointment Status filter applied (confirmed by Jake, Dec 7). The Office Visit Search 'Completed' line is a count, not a filter.
 - [x] **R-D2 — H91.90 + Department Specialty = Otolaryngology, encounter level — DONE** (Jake's PCE screenshot, Dec 7 2026; Enc Diagnosis Codes (OR) H91.90 + Department Specialty = Otolaryngology; no other filters): Patients **9,645** (0.58%); Encounters **11,189** (0.02%). Derived: 9,645 / 20,487 = 47.1% of H91.90 patients; 11,189 / 30,025 = 37.3% of H91.90 encounters. See "Reframe check R-D2" above.
 - [x] **Inspect the Patient Filters screen — DONE as R-P1** (Jake's PCE screenshot, Dec 7 2026; Patient Filters > Pt Diagnosis Codes (OR) = H91.90, patient level; no other filters): Patients **20,487** (1.24%); Encounters **4,110,352** (5.61%).
-- [ ] **NEXT: R-P2** — Pt Diagnosis Codes (OR) = H91.90 (Patient Filters) plus Department Specialty = Audiology (patients with H91.90 ever and any UMMC Audiology encounter).
-- [ ] **Then: R-P3** — the same with Department Specialty = Otolaryngology (patients with H91.90 ever and any UMMC Otolaryngology encounter).
+- [x] **R-P2 — DONE** (Jake's PCE screenshot, Dec 7 2026; Pt Diagnosis Codes (OR) = H91.90 + Data Filters → Admissions & Visits → Department Specialty = Audiology): Patients **1,075** (0.06%); Encounters **2,293** (0.00%). Derived: 1,075 / 20,487 = 5.2% of H91.90 patients had any UMMC Audiology encounter (co-occurrence, not sequence).
+- [ ] **NEXT: R-P3** — the same with Department Specialty = Otolaryngology (patients with H91.90 ever and any UMMC Otolaryngology encounter).
 - [ ] **Then:** repeat the department check (Audiology, then Otolaryngology) for the other codes as needed.
 - [ ] **Then:** design the patient-level referral measure, starting from non-ENT, non-Audiology index encounters (needs local verification).
   - **Note:** the Encounter Filters screen says the result is an encounter population, so a department selection after an encounter-level diagnosis likely gives the department where the code was recorded (a check on whether the code came from Audiology or ENT itself). It is likely not a later referral, and that needs local verification. Measuring referral may need patient-level Patient Filters with the diagnosis plus Department Specialty on any encounter.
@@ -432,3 +442,6 @@ This table lists every data number in the latest draft (`draft-v2.md`). Section 
 | 9,645 / 20,487 = 47.1% of H91.90 patients have H91.90 at an Otolaryngology encounter | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-D2 (derived) | Derived from R-D2 (Jake's PCE query, Dec 7 2026) and R-HL1 (H91.90 patients 20,487). |
 | 11,189 / 30,025 = 37.3% of H91.90 encounters are Otolaryngology encounters with H91.90 | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-D2 (derived) | Derived from R-D2 (Jake's PCE query, Dec 7 2026) and R-HL1 (H91.90 encounters 30,025). |
 | H91.90 (patient level, Patient Filters > Pt Diagnosis Codes (OR)): Patients 20,487 (1.24%); Encounters 4,110,352 (5.61%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-P1 | Jake's PCE query, Dec 7 2026 (screenshot): patient level; no other filters; encounter date range panel 1/1/2013 to 9/30/2026. |
+| H91.90 (patient level) + Department Specialty = Audiology: Patients 1,075 (0.06%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-P2 | Jake's PCE query, Dec 7 2026 (screenshot): Patient Filters Pt Diagnosis Codes (OR) = H91.90 + Data Filters → Admissions & Visits → Department Specialty = Audiology. Encounter date range panel 6/26/2014 to 9/30/2026. |
+| H91.90 (patient level) + Department Specialty = Audiology: Encounters 2,293 (0.00%) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-P2 | Jake's PCE query, Dec 7 2026 (screenshot): Patient Filters Pt Diagnosis Codes (OR) = H91.90 + Data Filters → Admissions & Visits → Department Specialty = Audiology. Encounter date range panel 6/26/2014 to 9/30/2026. |
+| 1,075 / 20,487 = 5.2% of H91.90 patients had any UMMC Audiology encounter (co-occurrence, not sequence) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-P2 (derived) | Derived from R-P2 (Jake's PCE query, Dec 7 2026) and R-P1 (H91.90 patients 20,487). |
