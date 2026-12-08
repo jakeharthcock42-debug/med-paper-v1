@@ -373,7 +373,7 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Caveat:** age is age at encounter, so patients can appear in more than one band. The bands are not mutually exclusive, so a standard chi-square on these bands is not valid as-is. These are crude figures. The age gradient may confound the race result (the White cohort skews older).
 - Reframe query, not in any draft.
 
-### Reframe check R-B4 — insurance (Primary Financial Class), denominators (Jake's PCE screenshots, Dec 7 2026)
+### Reframe check R-B4 — insurance (Primary Financial Class), denominators and numerators (Jake's PCE screenshots, Dec 7 2026)
 
 - **Cohort:** R-P6 (8-code study cohort), with no Department Specialty or age filter.
 - **Field:** Primary Financial Class, under Data Filters → Admissions & Visits → Encounter Search. It is encounter-level, so the payer is the one recorded at the encounter.
@@ -418,6 +418,75 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
   - Self-Pay stays a non-informative default value.
 - Reframe query, not in any draft.
 
+### R-S1 — 95% CIs and tests, race and sex (crude)
+
+- **Added 2026-12-07** after Jake typed "proceed".
+- **Inputs (logged patient counts only):** Race (R-B1): Black 9,702/12,547; White 12,449/18,218; All other races 1,442/1,887 (derived by subtraction). Sex (R-B2): Female 12,483/16,582; Male 11,109/16,069. Unknown sex is suppressed and excluded.
+- **Methods:** Wilson 95% CI for each proportion. Risk difference with a Newcombe (Wilson-score hybrid) 95% CI. Prevalence ratio with a log-method 95% CI. Pearson chi-square without continuity correction for the 2×2 tables (Black vs White; Female vs Male) and for the 3-group race table (Black / White / All other, 3×2). Computed in Python with scipy 1.18.1 (`scipy.stats.chi2_contingency`) and statsmodels 0.15.0 (`proportion_confint`, `confint_proportions_2indep`), and cross-checked against hand-coded formulas.
+- **All results below are crude and unadjusted.**
+
+| Group | With Audiology/ENT / cohort | % | Wilson 95% CI |
+|---|---|---|---|
+| Black or African American | 9,702 / 12,547 | 77.3% | 76.6%–78.0% |
+| White or Caucasian | 12,449 / 18,218 | 68.3% | 67.7%–69.0% |
+| All other races (derived) | 1,442 / 1,887 | 76.4% | 74.4%–78.3% |
+| Female | 12,483 / 16,582 | 75.3% | 74.6%–75.9% |
+| Male | 11,109 / 16,069 | 69.1% | 68.4%–69.8% |
+
+| Comparison (crude) | Risk difference (95% CI, Newcombe) | Prevalence ratio (95% CI, log) | Pearson chi-square |
+|---|---|---|---|
+| Black − White | +8.99 pp (+7.99 to +9.98) | 1.132 (1.116–1.147) | chi² = 297.98, df = 1, p < 0.001 |
+| Female − Male | +6.15 pp (+5.18 to +7.12) | 1.089 (1.074–1.104) | chi² = 153.83, df = 1, p < 0.001 |
+| Race, 3 groups (Black / White / All other) | — | — | chi² = 316.96, df = 2, p < 0.001 |
+
+- **Notes:** race and sex may be confounded by age (R-B3: the primary outcome was 81.7% at 0–17, 61.6% at 18–64, and 55.4% at 65+; the age-at-encounter charts suggest the White cohort is older). Age and insurance are not tested because their groups overlap (a patient can fall in more than one age band or payer group).
+- Derived (script) from R-B1/R-B2.
+
+<details>
+<summary>R-S1 script (Python)</summary>
+
+```python
+# R-S1: crude (unadjusted) 95% CIs and chi-square tests, race and sex.
+# Inputs: logged patient counts only (R-B1 race, R-B2 sex). Unknown sex suppressed, excluded.
+from scipy.stats import chi2_contingency
+from statsmodels.stats.proportion import proportion_confint, confint_proportions_2indep
+
+def pct(x): return f"{100*x:.1f}%"
+def fp(p):  return "<0.001" if p < 0.001 else f"{p:.3f}"
+
+race = {"Black or African American": (9702, 12547),
+        "White or Caucasian": (12449, 18218),
+        "All other races (derived)": (1442, 1887)}
+sex = {"Female": (12483, 16582), "Male": (11109, 16069)}
+
+print("== Proportions, Wilson 95% CI ==")
+for name, (x, n) in list(race.items()) + list(sex.items()):
+    lo, hi = proportion_confint(x, n, alpha=0.05, method="wilson")
+    print(f"{name}: {x:,}/{n:,} = {pct(x/n)} (Wilson 95% CI {pct(lo)}–{pct(hi)})")
+
+def compare(l1, l2, d):
+    x1, n1 = d[l1]; x2, n2 = d[l2]
+    p1, p2 = x1/n1, x2/n2
+    dlo, dhi = confint_proportions_2indep(x1, n1, x2, n2, method="newcomb", compare="diff")
+    pr = p1/p2
+    rlo, rhi = confint_proportions_2indep(x1, n1, x2, n2, method="log", compare="ratio")
+    chi2, p, dof, _ = chi2_contingency([[x1, n1-x1], [x2, n2-x2]], correction=False)
+    print(f"== {l1} vs {l2} ==")
+    print(f"Risk difference {l1} − {l2}: {100*(p1-p2):+.2f} pp (Newcombe 95% CI {100*dlo:+.2f} to {100*dhi:+.2f})")
+    print(f"Prevalence ratio {l1}/{l2}: {pr:.3f} (log-method 95% CI {rlo:.3f}–{rhi:.3f})")
+    print(f"Pearson chi-square (2x2): chi2 = {chi2:.2f}, df = {dof}, p = {fp(p)} (raw p = {p:.3g})")
+
+compare("Black or African American", "White or Caucasian", race)
+compare("Female", "Male", sex)
+
+tab = [[x, n-x] for x, n in race.values()]
+chi2, p, dof, _ = chi2_contingency(tab, correction=False)
+print("== Race, 3 groups (Black / White / All other) ==")
+print(f"Pearson chi-square (3x2): chi2 = {chi2:.2f}, df = {dof}, p = {fp(p)} (raw p = {p:.3g})")
+```
+
+</details>
+
 ### Explorer checks (in order)
 1. **Step 1 (first check):** count patients with H91.90 in **Pt Diagnosis Codes (OR)**, all other boxes cleared, and report the header **Patients** number exactly. Steps are in Next actions below.
 2. Then, one code at a time: H91.91, H91.92, H91.93; then H93.11, H93.12, H93.13, H93.19. (Done as separate checks. Combined selections are now possible; see Next actions.)
@@ -450,10 +519,11 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - [x] **R-B2 — DONE (race × sex numerator [PENDING])** (Jake's PCE screenshots, Dec 7 2026; primary outcome by Sex, R-P6 cohort): denominators Female **16,582** patients (1.00%), **4,047,994** encounters (5.52%); Male **16,069** patients (0.97%), **3,024,931** encounters (4.13%). Numerators (Audiology OR Otolaryngology) Female **12,483** (0.75%), **221,273** encounters (0.30%); Male **11,109** (0.67%), **201,750** encounters (0.28%). Derived: Female 12,483 / 16,582 = 75.3%; Male 11,109 / 16,069 = 69.1%. Unknown sex residuals <11 (suppressed). Race × sex cross-tab, denominator only: Female + Black or African American **7,152** patients (0.43%), **2,085,166** encounters (2.85%); numerator [PENDING].
 - [x] **R-B3 — DONE** (Jake's PCE screenshots, Dec 7 2026; primary outcome by age at encounter, R-P6 cohort; MinAge/MaxAge, Current Selections AgeKey): numerators (Audiology OR Otolaryngology) 0–17 **6,799** patients (0.41%), **160,152** encounters (0.22%); 18–64 **10,550** (0.64%), **144,743** (0.20%); 65+ **8,014** (0.48%), **118,128** (0.16%). Denominators (no Department Specialty) 0–17 **8,325** (0.50%), **1,408,646** (1.92%); 18–64 **17,129** (1.03%), **2,994,164** (4.09%); 65+ **14,477** (0.87%), **2,670,112** (3.64%). Derived: 0–17 81.7%; 18–64 61.6%; 65+ 55.4%; numerator band sum 25,363 (overlap 1,770); denominator band sum 39,931 (overlap 7,279). Superseded, excluded: 17–64 denominator 17,589 patients (1.06%), 3,043,481 encounters (4.15%).
 - [x] **R-B4 — DONE** (Jake's PCE screenshots, Dec 7 2026; insurance, Primary Financial Class, R-P6 cohort, no Department Specialty or age filter): denominators Medicaid **10,986** patients (0.66%), **830,359** encounters (1.13%); Medicare + Medicare Advantage **15,114** (0.91%), **1,519,548** (2.07%); Private **18,349** (1.11%), **858,065** (1.17%); Self-Pay **32,585** (1.96%), **3,778,315** (5.16%); Other **3,424** (0.21%), **86,639** (0.12%). Derived: encounter sum 7,072,926 = R-P6; patient sum 80,458 vs 32,652 (heavy overlap); Self-Pay 32,585 / 32,652 = 99.8% of patients. Numerators (Department Specialty Audiology + Otolaryngology AND financial class on the same encounter): Medicaid **6,849** (0.41%), **82,438** encounters (0.11%); Medicare + MA **8,704** (0.52%), **75,545** (0.10%); Private **9,739** (0.59%), **77,385** (0.11%); Self-Pay **20,839** (1.26%), **181,380** (0.25%); Other **1,145** (0.07%), **6,276** (0.01%; screenshot date range 1/9/2013–9/30/2026). Derived: Medicaid 62.3%; Medicare + MA 57.6%; Private 53.1%; Self-Pay 64.0%; Other 33.4%; numerator encounter sum 423,024 = R-P7. Descriptive only.
+- [x] **R-S1 — DONE** (2026-12-07, crude, unadjusted; derived by script from R-B1/R-B2): Wilson 95% CIs Black 77.3% (76.6%–78.0%), White 68.3% (67.7%–69.0%), All other races 76.4% (74.4%–78.3%), Female 75.3% (74.6%–75.9%), Male 69.1% (68.4%–69.8%). Black − White RD +8.99 pp (Newcombe 95% CI +7.99 to +9.98); PR 1.132 (log 95% CI 1.116–1.147); chi² = 297.98, df = 1, p < 0.001. Female − Male RD +6.15 pp (Newcombe 95% CI +5.18 to +7.12); PR 1.089 (log 95% CI 1.074–1.104); chi² = 153.83, df = 1, p < 0.001. Race 3-group chi² = 316.96, df = 2, p < 0.001.
 - [ ] **NEXT (updated 2026-12-07 after the official PCE training documents):** (replaces the earlier planned R-P4 race breakdown on H91.90 + ENT alone, the repeat of the department check for other codes, and the "design the patient-level referral measure" item)
   - (a) Rebuild the cohort as one deduplicated patient-level selection (Patient Filters → Pt Diagnosis Codes (OR)), using Ctrl+click or a wildcard: `H91.9*` (H91.90–H91.93) **done as R-P4** (25,552 patients); separately `H93.1*` (H93.11–H93.19) **done as R-P5** (9,624 patients); then the combined `H91.9*` OR `H93.1*` cohort **done as R-P6** (study cohort, 32,652 patients; derived overlap with both codes 2,524; derived upper bound 35,176). **(a) done.** Check Current Selections to confirm which codes were selected (R-P6 showed `Pt_Dx_Code ORMode 8 of 131336`). Counts from separate queries cannot be summed, because patients overlap.
   - (b) Outcome: first, the **primary outcome**, Audiology OR Otolaryngology (select both with Ctrl+click in Data Filters → Admissions & Visits → Department Specialty, so each patient counts once) **done as R-P7** (23,593 patients; 72.3% of the study cohort); then the secondary outcomes, Audiology alone **done as R-P8** (1,716 patients; 5.3% of the study cohort), then Otolaryngology alone **done as R-P9** (23,561 patients; 72.2% of the study cohort). **(b) done (R-P7 to R-P9).** (Order updated 2026-12-07 per the combined-outcome decision.) Add these on Data Filters to the 8-code cohort (R-P6).
-  - (c) **NEXT:** Breakdowns by race, sex, age band, and insurance, one value at a time. Patient Demographics field labels identified (R-B1). Race breakdown (primary outcome by FirstRace, numerators and denominators) **done as R-B1**; sex breakdown **done as R-B2** (race × sex numerator [PENDING]); age breakdown **done as R-B3**; insurance (Primary Financial Class, encounter-level) breakdown **done as R-B4** (denominators and numerators; descriptive only). **(c) all four breakdowns done** (race R-B1, sex R-B2, age R-B3, insurance R-B4). **NEXT: 95% CIs and chi-square tests for race and sex** (non-overlapping groups), then deciding with Jake which finding the abstract leads with. **Self-Pay caveat:** Self-Pay covers 99.8% of cohort patients and looks like a default or catch-all value, not uninsured status, so it is not usable as a payer group as-is. **Age caveat:** PCE age is age at encounter. In the denominator a patient can appear in more than one band; the numerator band reflects age at the Audiology/ENT encounter; band sums above the total show the overlap. Each subgroup needs both a cohort denominator (no Department Specialty) and an outcome numerator (with the Department Specialty selection). Cells under 11 must be recorded as "<11 (suppressed)".
+  - (c) **NEXT:** Breakdowns by race, sex, age band, and insurance, one value at a time. Patient Demographics field labels identified (R-B1). Race breakdown (primary outcome by FirstRace, numerators and denominators) **done as R-B1**; sex breakdown **done as R-B2** (race × sex numerator [PENDING]); age breakdown **done as R-B3**; insurance (Primary Financial Class, encounter-level) breakdown **done as R-B4** (denominators and numerators; descriptive only). **(c) all four breakdowns done** (race R-B1, sex R-B2, age R-B3, insurance R-B4). 95% CIs and chi-square tests for race and sex **done as R-S1** (crude, unadjusted). **NEXT: Jake chooses the abstract's lead finding**, and whether to try age-stratified race (race × age band) in PCE. **Self-Pay caveat:** Self-Pay covers 99.8% of cohort patients and looks like a default or catch-all value, not uninsured status, so it is not usable as a payer group as-is. **Age caveat:** PCE age is age at encounter. In the denominator a patient can appear in more than one band; the numerator band reflects age at the Audiology/ENT encounter; band sums above the total show the overlap. Each subgroup needs both a cohort denominator (no Department Specialty) and an outcome numerator (with the Department Specialty selection). Cells under 11 must be recorded as "<11 (suppressed)".
   - (d) **Later:** Find the chief complaint field (seen in Field Name Search, Dec 7 2026) and check its values for hearing loss and tinnitus.
   - (e) **Later (optional):** a REDCap honest-broker data request for referral orders and visit sequencing (PCE has no referral field).
   - **Note:** the Encounter Filters screen says the result is an encounter population, so a department selection after an encounter-level diagnosis likely gives the department where the code was recorded (a check on whether the code came from Audiology or ENT itself). It is likely not a later referral, and that needs local verification. Measuring referral may need patient-level Patient Filters with the diagnosis plus Department Specialty on any encounter. That patient-level approach was used in R-P1 to R-P3 and is confirmed by the official PCE documentation (see above).
@@ -845,3 +915,15 @@ This table lists every data number in the latest draft (`draft-v2.md`). Section 
 | Insurance, Self-Pay: 20,839 / 32,585 = 64.0% (derived) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-B4 (derived) | Derived from the R-B4 Self-Pay numerator and denominator. |
 | Insurance, Other: 1,145 / 3,424 = 33.4% (derived) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-B4 (derived) | Derived from the R-B4 Other numerator and denominator. |
 | Insurance numerator encounter sum = 82,438 + 75,545 + 77,385 + 181,380 + 6,276 = 423,024, equal to R-P7 encounters (derived) | reframe query, not in draft; README "Proposed reframe (Spankovich, Dec 2026)", R-B4 (derived) | Derived from the R-B4 numerator encounter counts and R-P7 (423,024 encounters). |
+| R-S1 Wilson 95% CI, Black or African American 9,702/12,547 = 77.3%: 76.6%–78.0% (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Wilson 95% CI, White or Caucasian 12,449/18,218 = 68.3%: 67.7%–69.0% (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Wilson 95% CI, All other races 1,442/1,887 = 76.4%: 74.4%–78.3% (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Wilson 95% CI, Female 12,483/16,582 = 75.3%: 74.6%–75.9% (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Wilson 95% CI, Male 11,109/16,069 = 69.1%: 68.4%–69.8% (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Black − White risk difference: +8.99 pp (Newcombe 95% CI +7.99 to +9.98) (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Black/White prevalence ratio: 1.132 (log-method 95% CI 1.116–1.147) (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Black vs White Pearson chi-square: chi² = 297.98, df = 1, p < 0.001 (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Female − Male risk difference: +6.15 pp (Newcombe 95% CI +5.18 to +7.12) (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Female/Male prevalence ratio: 1.089 (log-method 95% CI 1.074–1.104) (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 Female vs Male Pearson chi-square: chi² = 153.83, df = 1, p < 0.001 (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
+| R-S1 race 3-group (Black / White / All other) Pearson chi-square: chi² = 316.96, df = 2, p < 0.001 (crude, unadjusted) | derived analysis, not in draft; README "R-S1 — 95% CIs and tests, race and sex (crude)" | derived (script) from R-B1/R-B2. |
