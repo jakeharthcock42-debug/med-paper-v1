@@ -78,9 +78,9 @@ Among UMMC patients with ICD-10 H90.3, are Black patients less likely than White
 - **Primary code:** ICD-10 **H90.3** (Sensorineural hearing loss, bilateral)
 - **N:** **15,612 patients**, 4,244,868 encounters, window 1/1/2013–9/30/2026 (R0, screenshot 2026-11-26)
 - **Why only one code?** 
- The Patient Cohort Explorer interface only allows **one selection per filter box**. It is not possible to multi-select codes within the same box (Diagnosis Codes OR, Diagnosis Name OR, etc.). H90.3 was chosen because it is the largest clean, clinically coherent single code.
+ H90.3 was chosen because it is the largest clean, clinically coherent single code. Earlier versions of this note said the Patient Cohort Explorer interface allows only one selection per filter box. **Corrected 2026-12-07:** the official UMMC CIA PCE training documents show that multi-select with Ctrl+click works in one box, with OR logic, and that `*` wildcards work.
 
-Other codes explored earlier (single-select only):
+Other codes explored earlier (recorded one code at a time):
 - H90.5 ≈ 6,856
 - H90.3 ≈ 15,612
 - H90.0 ≈ 4,029
@@ -152,7 +152,7 @@ Each paper folder now has `README.md` (re-scoped aims, hypotheses with results, 
 ## 3f. Paper 01 proposed reframe (Spankovich, Dec 2026; added 2026-12-07)
 
 - Jake (typed 2026-12-07) reported that Dr. Spankovich said everyone with an H90.3 diagnosis has had an audiology appointment (required for the diagnosis), that those encounters may have happened at an outside hospital and been missed by PCE, and suggested looking at unspecified hearing loss and tinnitus as a chief complaint and at differences among populations in referral patterns.
-- The plan is in [`papers/01-hearing-loss-disparities/README.md`](papers/01-hearing-loss-disparities/README.md), section "Proposed reframe (Spankovich, Dec 2026)": starting group = H91.90–H91.93 / H93.11–H93.19 codes (CMS ICD-10-CM files, FY2026/FY2027); outcome = UMMC Audiology/Otolaryngology encounter (Department Specialty); comparison groups = race (Black vs White, as in the prior analysis), sex, age band, insurance. Scope is "documented at UMMC"; without event ordering the estimate is co-occurrence. Chief complaint and referral-order fields: needs local verification.
+- The plan is in [`papers/01-hearing-loss-disparities/README.md`](papers/01-hearing-loss-disparities/README.md), section "Proposed reframe (Spankovich, Dec 2026)": starting group = H91.90–H91.93 / H93.11–H93.19 codes (CMS ICD-10-CM files, FY2026/FY2027); outcome = UMMC Audiology/Otolaryngology encounter (Department Specialty); comparison groups = race (Black vs White, as in the prior analysis), sex, age band, insurance. Scope is "documented at UMMC"; without event ordering the estimate is co-occurrence. Chief complaint and referral-order fields: Jake's Field Name Search check (Dec 7 2026) found a chief complaint field but no referral field. Official PCE docs (Dec 2026): dates are shifted per patient with the same shift for all of one patient's dates, and data outside PCE's scope can be requested through a REDCap honest-broker request.
 - Jake clarified on 2026-12-07 that his hold-off on Black vs White applies to new paper ideas only, not to this reframe.
 - First next step: Explorer check, reframe step 1 (patients with H91.90), run by Jake. The prior H90.3 analysis and all drafts are unchanged. No new numbers.
 
@@ -161,10 +161,9 @@ Each paper folder now has `README.md` (re-scoped aims, hypotheses with results, 
 ## 4. Key Technical Constraints Discovered
 
 **Patient Cohort Explorer (Qlik-based) limitations:**
-- Only **one item can be selected at a time** in each filter box.
-- Previous selections in the same box are replaced, not added.
-- User can combine selections *across different boxes*, but not multiple values inside one box.
-- This forced the pragmatic decision to proceed with a single high-yield code (H90.3) rather than the full H90 range.
+- **Corrected 2026-12-07 (official UMMC CIA PCE training documents, shared by Jake):** multiple selections in one filter box work (hold Ctrl and click; click-and-drag for sequential items; or type a search and press Enter to select all matches). Multiple selections in one field use Boolean OR. `*` wildcards also work (for example `H91.9*`). The earlier note that only one item could be selected per box, and that a new value replaced the old one, is superseded.
+- Different boxes still combine (AND).
+- The earlier single-code decision (H90.3 rather than the full H90 range) rested on the superseded one-selection note. The recorded H90.3 analysis is unchanged.
 - Cell suppression: record nothing under 11 for UMMC data ("<11 (suppressed)"); see status above.
 
 When guiding Jake through the tool, give very concrete, sequential click-by-click instructions and ask him to report exact numbers or screenshots after each major step.
@@ -183,7 +182,7 @@ University of Mississippi Medical Center, Center for Informatics and Analytics (
 
 > The data warehouse from which the information for this study is derived has been de-identified and date-shifted so that it does not include any protected health information (PHI). Pursuant to 45 CFR 46, use of this database does not meet the definition of human subjects’ research and does not require IRB review.
 
-Because the warehouse is date-shifted, displayed calendar dates and windows may not correspond to true calendar dates. Do not claim that within-patient intervals are preserved unless a source states that.
+Because the warehouse is date-shifted, displayed calendar dates and windows may not correspond to true calendar dates. The official PCE date-shifting one-pager (shared by Jake 2026-12-07) states that the same random shift applies to all of one patient's dates, so within-patient intervals and order are preserved; any data refresh re-applies the shift. For data outside PCE's scope (for example referral orders), the PCE user guide points to a REDCap data request, which gets a priority number from an Honest Broker/Analyst.
 - CDC PLACES (county-level model-based hearing disability estimates; 2025 release pulled)
 - County Health Rankings & Roadmaps
 - American Community Survey disability tables (ACS 5-year 2020–2024 bulk files pulled; Census API needs a key)
