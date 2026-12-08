@@ -94,10 +94,18 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 ### Measurable question (proposed)
 - **Unit:** patient.
 - **Starting group:** UMMC patients with ≥1 recorded diagnosis code for unspecified hearing loss (H91.90–H91.93) or tinnitus (H93.11–H93.19), counted one code at a time in the checks so far; the codes can be combined in one patient-level selection with Ctrl+click or a wildcard (`H91.9*`, `H93.1*`; official PCE docs, Dec 2026). If PCE has a chief complaint / reason-for-visit field (needs local verification), that field would match Dr. Spankovich's wording more closely; a diagnosis code is not the same thing as a chief complaint.
-- **Outcome:** ≥1 Audiology-department encounter and/or ≥1 Otolaryngology-department encounter documented at UMMC (Department Specialty, as used in R4/R5). A referral *order* would be the closer match to "referral patterns", but no referral-order field is documented in PCE (needs local verification).
+- **Primary outcome (decision 2026-12-07; see "Decision (2026-12-07)" below):** documented UMMC Audiology **or** Otolaryngology contact: ≥1 encounter in Department Specialty = Audiology or Otolaryngology, documented at UMMC (Department Specialty, as used in R4/R5). The two Department Specialty values are selected together with Ctrl+click on the Data Filters screen (Admissions & Visits tab; OR logic), so each patient counts once, whether they had Audiology, Otolaryngology, or both. A referral *order* would be the closer match to "referral patterns", but PCE has no referral field (Jake's Field Name Search check, Dec 7 2026), so the paper says "documented at UMMC", not "referred".
+- **Secondary outcomes (decision 2026-12-07):** Audiology alone (≥1 UMMC Audiology-department encounter) and Otolaryngology (ENT) alone (≥1 UMMC Otolaryngology-department encounter).
 - **Comparison groups:** race (Black vs White, the same contrast as the prior H90.3 analysis; Jake clarified on 2026-12-07 that the hold-off on Black vs White applies to new paper ideas, not to this reframe), sex, age band (AgeKey, age at encounter), and insurance (Primary Financial Class; needs local verification).
-- **Estimate:** proportion with ≥1 UMMC Audiology (and/or Otolaryngology) encounter, by group, each with a 95% CI, plus the absolute difference between groups with a 95% CI. Goal: associational/descriptive, not causal.
+- **Estimate:** proportion with documented UMMC Audiology or Otolaryngology contact (primary outcome), and with Audiology alone and ENT alone (secondary outcomes), by group, each with a 95% CI, plus the absolute difference between groups with a 95% CI. Goal: associational/descriptive, not causal.
 - **Narrower than the clinical question:** unless PCE can put the complaint and the specialty encounter in order, the estimate is the share of patients with both the code and a UMMC specialty encounter recorded at any time (co-occurrence), not the share referred *after* the complaint. It also covers care documented at UMMC only.
+
+### Decision (2026-12-07): combined Audiology-or-ENT primary outcome
+
+- **Decision (Jake, typed 2026-12-07):** "I think the combined primary is closest to what dr. spankovich was describing." The reframe's primary outcome is documented UMMC Audiology **or** Otolaryngology contact, selected together with Ctrl+click in Department Specialty on the Data Filters screen so each patient counts once. Audiology alone and ENT alone are secondary outcomes.
+- **Why:** co-author Jacob observed that Audiology visits appear to be logged under the Otolaryngology department. The recorded checks fit that: R-P2 (patient-level H91.90 + Department Specialty = Audiology) found 1,075 patients, 5.2% of 20,487; R-P3 (H91.90 + Otolaryngology) found 14,792 patients, 72.2%; and R-D1 (encounter-level H91.90 + Audiology) came back <11 (suppressed). Audiology alone would miss most hearing-specialty contact, while a combined Audiology-or-ENT measure captures it. Jake judged the combined measure closest to Dr. Spankovich's framing (unspecified hearing loss and tinnitus, and differences among populations in referral patterns).
+- **Caveat:** the measure counts documented visits at UMMC, not referral orders. PCE has no referral field (Jake's Field Name Search check, Dec 7 2026), so the paper says "documented at UMMC", not "referred". It is also co-occurrence, not sequence: it does not show whether the specialty encounter came after the diagnosis.
+- The prior H90.3 analysis (primary H-U2, Audiology outcome) and all draft files are unchanged. No new numbers.
 
 ### Validity threats
 1. **Outside care is invisible.** Audiology or ENT visits, and the workup behind a diagnosis, may have happened at an outside hospital. "No UMMC audiology/ENT encounter" is not evidence that no referral or visit happened. State the scope as "documented at UMMC".
@@ -205,6 +213,7 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Encounter date range (panel):** 6/26/2014 to 9/30/2026.
 - **Derived:** 1,075 / 20,487 = **5.2%** of H91.90 patients had any UMMC Audiology encounter (co-occurrence, not sequence).
 - **Note (flag for discussion):** the earliest Audiology encounter shown is mid-2014 (R-D1 also started 8/26/2014), so Audiology may not be captured in PCE before about mid-2014. The study window may need to start at 2014-07 or later.
+- **Note (2026-12-07, combined-outcome decision):** only 5.2% of H91.90 patients have any UMMC Audiology encounter, while R-P3 found 72.2% with any UMMC ENT encounter, and R-D1 (encounter-level H91.90 + Audiology) is <11 (suppressed). This fits co-author Jacob's observation that Audiology visits appear to be logged under Otolaryngology. Audiology alone is therefore a secondary outcome; the primary outcome is documented UMMC Audiology or Otolaryngology contact (see "Decision (2026-12-07)").
 - Reframe query, not in any draft.
 
 ### Reframe check R-P3 — H91.90 (patient level) + Department Specialty = Otolaryngology (Jake's PCE screenshot, Dec 7 2026)
@@ -213,7 +222,7 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - **Header counts:** Patients **14,792** (0.89%); Encounters **298,606** (0.41%).
 - **Encounter date range (panel):** 1/1/2013 to 9/30/2026.
 - **Derived:** 14,792 / 20,487 = **72.2%** of H91.90 patients had any UMMC ENT encounter (co-occurrence, not sequence).
-- **Interpretation:** compare with R-D2 (47.1% of H91.90 patients had H91.90 coded at an ENT encounter). Much of the ENT contact is likely the diagnosing visit, so ENT is a weak referral outcome without sequencing, and Audiology (R-P2, 5.2%) is the cleaner referral signal.
+- **Interpretation:** compare with R-D2 (47.1% of H91.90 patients had H91.90 coded at an ENT encounter). Much of the ENT contact is likely the diagnosing visit, so ENT contact includes visits for non-referral reasons. **Updated 2026-12-07 to match the combined-outcome decision:** Audiology encounters appear to be logged under Otolaryngology (Jacob's observation; R-P2 5.2% vs R-P3 72.2%; R-D1 <11 (suppressed)). The primary outcome is documented UMMC Audiology or Otolaryngology contact (combined), with Audiology alone and ENT alone as secondary outcomes (see "Decision (2026-12-07)").
 - Reframe query, not in any draft.
 
 ### Explorer checks (in order)
@@ -240,7 +249,7 @@ Whether PCE's diagnosis box accepts a header such as H91.9 or only the valid chi
 - [x] **R-P3 — DONE** (Jake's PCE screenshot, Dec 7 2026; Pt Diagnosis Codes (OR) = H91.90 + Data Filters Department Specialty = Otolaryngology): Patients **14,792** (0.89%); Encounters **298,606** (0.41%). Derived: 14,792 / 20,487 = 72.2% had any UMMC ENT encounter.
 - [ ] **NEXT (updated 2026-12-07 after the official PCE training documents):** (replaces the earlier planned R-P4 race breakdown on H91.90 + ENT alone, the repeat of the department check for other codes, and the "design the patient-level referral measure" item)
   - (a) Rebuild the cohort as one deduplicated patient-level selection (Patient Filters → Pt Diagnosis Codes (OR)), using Ctrl+click or a wildcard: `H91.9*` (H91.90–H91.93), separately `H93.1*` (H93.11–H93.19), then both combined. Check Current Selections to confirm which codes were selected. Counts from separate queries cannot be summed, because patients overlap.
-  - (b) Outcome: Data Filters → Department Specialty = Audiology; then Otolaryngology; then Audiology OR Otolaryngology (multi-selected).
+  - (b) Outcome: first, the **primary outcome**, Audiology OR Otolaryngology (select both with Ctrl+click in Data Filters → Admissions & Visits → Department Specialty, so each patient counts once); then the secondary outcomes, Audiology alone and Otolaryngology alone. (Order updated 2026-12-07 per the combined-outcome decision.)
   - (c) Breakdowns by race, sex, age band, and insurance, one value at a time.
   - (d) Find the chief complaint field (seen in Field Name Search, Dec 7 2026) and check its values for hearing loss and tinnitus.
   - (e) Optional: a REDCap honest-broker data request for referral orders and visit sequencing (PCE has no referral field).
