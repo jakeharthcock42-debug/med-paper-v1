@@ -156,6 +156,7 @@ Each paper folder now has `README.md` (re-scoped aims, hypotheses with results, 
 - Jake clarified on 2026-12-07 that his hold-off on Black vs White applies to new paper ideas only, not to this reframe.
 - First next step: Explorer check, reframe step 1 (patients with H91.90), run by Jake. The prior H90.3 analysis and all drafts are unchanged. No new numbers.
 - **Decision (2026-12-07, lead finding; Jake typed, 10:05 PM CT: "lets go with your suggestions"):** the abstract leads with the race finding (Black vs White, R-B1/R-S1), with sex (R-B2) and age (R-B3) as supporting results and insurance (R-B4) descriptive only; age-stratified race in PCE (Black and White × 0–17, 18–64, 65+, denominator and numerator, 12 counts) is planned as R-B5, all counts [PENDING]; **R-B5 is ON HOLD** (Jake typed 2026-12-07, 10:07 PM CT: "Actually, let's hold off on running race within each age band for now."), no counts collected; next step is the abstract redraft leading with the crude race finding, with sex and age as supporting results and the possible age effect stated as a limitation, waiting on Jake's go-ahead to rewrite the draft prose.
+- **Update (Jake typed "go", 2026-12-07, 10:09 PM CT):** the reframed abstract is written as `papers/01-hearing-loss-disparities/draft-v3.md` (new file; v1 and v2 unchanged; voice and number checks run); next step is Jake's review.
 
 ---
 
