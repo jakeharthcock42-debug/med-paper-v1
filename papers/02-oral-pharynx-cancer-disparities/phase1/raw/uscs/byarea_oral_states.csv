@@ -1,0 +1,1276 @@
+AREA,AGE_ADJUSTED_CI_LOWER,AGE_ADJUSTED_CI_UPPER,AGE_ADJUSTED_RATE,COUNT,EVENT_TYPE,POPULATION,RACE,SEX,SITE,YEAR
+Alabama,6.1,8.0,7.0,231,Incidence,2570575,All Races,Female,Oral Cavity and Pharynx,2019
+Alabama,1.2,2.0,1.5,56,Mortality,2536133,All Races,Female,Oral Cavity and Pharynx,2019
+Alabama,6.4,7.3,6.8,1171,Incidence,12996493,All Races,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,5.9,7.8,6.8,227,Incidence,2586278,All Races,Female,Oral Cavity and Pharynx,2020
+Alabama,1.0,1.9,1.4,49,Mortality,2586278,All Races,Female,Oral Cavity and Pharynx,2020
+Alabama,1.4,1.8,1.6,297,Mortality,13080447,All Races,Female,Oral Cavity and Pharynx,2020-2024
+Alabama,6.0,7.8,6.9,237,Incidence,2596194,All Races,Female,Oral Cavity and Pharynx,2021
+Alabama,1.4,2.3,1.8,64,Mortality,2596194,All Races,Female,Oral Cavity and Pharynx,2021
+Alabama,6.2,8.1,7.1,248,Incidence,2610328,All Races,Female,Oral Cavity and Pharynx,2022
+Alabama,1.6,2.5,2.0,73,Mortality,2610328,All Races,Female,Oral Cavity and Pharynx,2022
+Alabama,5.7,7.5,6.5,228,Incidence,2633118,All Races,Female,Oral Cavity and Pharynx,2023
+Alabama,1.0,1.8,1.3,51,Mortality,2633118,All Races,Female,Oral Cavity and Pharynx,2023
+Alabama,1.2,2.0,1.6,60,Mortality,2654529,All Races,Female,Oral Cavity and Pharynx,2024
+Alabama,17.2,20.5,18.8,555,Incidence,2433469,All Races,Male,Oral Cavity and Pharynx,2019
+Alabama,4.2,5.8,4.9,150,Mortality,2371832,All Races,Male,Oral Cavity and Pharynx,2019
+Alabama,17.6,19.0,18.3,2807,Incidence,12283695,All Races,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,16.4,19.6,17.9,547,Incidence,2446816,All Races,Male,Oral Cavity and Pharynx,2020
+Alabama,4.1,5.8,4.9,148,Mortality,2446816,All Races,Male,Oral Cavity and Pharynx,2020
+Alabama,4.4,5.1,4.7,734,Mortality,12353396,All Races,Male,Oral Cavity and Pharynx,2020-2024
+Alabama,17.2,20.4,18.7,571,Incidence,2453002,All Races,Male,Oral Cavity and Pharynx,2021
+Alabama,3.8,5.4,4.6,144,Mortality,2453002,All Races,Male,Oral Cavity and Pharynx,2021
+Alabama,16.6,19.7,18.1,564,Incidence,2465853,All Races,Male,Oral Cavity and Pharynx,2022
+Alabama,4.1,5.7,4.8,153,Mortality,2465853,All Races,Male,Oral Cavity and Pharynx,2022
+Alabama,16.6,19.7,18.1,570,Incidence,2484555,All Races,Male,Oral Cavity and Pharynx,2023
+Alabama,3.8,5.3,4.5,140,Mortality,2484555,All Races,Male,Oral Cavity and Pharynx,2023
+Alabama,4.0,5.7,4.8,149,Mortality,2503170,All Races,Male,Oral Cavity and Pharynx,2024
+Alabama,11.6,13.4,12.4,786,Incidence,5004044,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,2.7,3.6,3.1,206,Mortality,4907965,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,11.8,12.6,12.2,3978,Incidence,25280188,All Races,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,11.1,12.9,12.0,774,Incidence,5033094,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,2.6,3.5,3.0,197,Mortality,5033094,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,2.9,3.2,3.0,1031,Mortality,25433843,All Races,Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,11.5,13.3,12.4,808,Incidence,5049196,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,2.7,3.5,3.1,208,Mortality,5049196,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,11.3,13.1,12.2,812,Incidence,5076181,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,2.9,3.8,3.3,226,Mortality,5076181,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,11.1,12.9,12.0,798,Incidence,5117673,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,2.4,3.2,2.8,191,Mortality,5117673,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,2.6,3.5,3.0,209,Mortality,5157699,All Races,Male and Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,33.2524194600,~,~,Mortality,13804,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,31.7498183400,~,~,Mortality,13984,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Alabama,0.0000000000,6.7695886500,~,~,Mortality,70786,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,34.0710358800,~,~,Mortality,14043,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,36.3616217300,~,~,Mortality,14103,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,35.8481624700,~,~,Mortality,14263,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,36.6187199500,~,~,Mortality,14393,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,33.2136459200,~,~,Mortality,13363,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,32.1017132500,~,~,Mortality,13540,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Alabama,0.0202668000,7.5158081000,~,~,Mortality,68819,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,34.0916434700,~,~,Mortality,13633,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,33.6504759200,~,~,Mortality,13756,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Alabama,0.0988193400,37.5425812100,~,~,Mortality,13872,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,33.3070277000,~,~,Mortality,14018,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,16.5605850800,~,~,Mortality,27167,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,15.9107782700,~,~,Mortality,27524,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Alabama,0.0102274600,3.8073924500,~,~,Mortality,139605,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,17.0109850400,~,~,Mortality,27676,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,17.3747894800,~,~,Mortality,27859,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Alabama,0.0500865200,19.3408613600,~,~,Mortality,28135,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,17.3246091400,~,~,Mortality,28411,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,10.5206177600,~,~,Mortality,38830,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2019
+Alabama,0.1047047500,19.5774191900,~,~,Mortality,39798,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020
+Alabama,0.3075892300,4.7602892800,~,~,Mortality,210947,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,10.1763253900,~,~,Mortality,40550,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2021
+Alabama,0.0449515500,12.5617853900,~,~,Mortality,41716,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2022
+Alabama,0.0634072500,14.1318132100,~,~,Mortality,43411,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,9.0642273700,~,~,Mortality,45472,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,13.9706575600,~,~,Mortality,33917,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2019
+Alabama,0.0643130700,17.2521526200,~,~,Mortality,35087,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020
+Alabama,0.8434552000,6.4693605000,~,~,Mortality,188569,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,12.5976456300,~,~,Mortality,35872,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2021
+Alabama,0.7688761300,23.3334645500,~,~,Mortality,37191,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,11.2269821200,~,~,Mortality,38965,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2023
+Alabama,0.4647971400,16.3047305200,~,~,Mortality,41454,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,5.8855087700,~,~,Mortality,72747,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Alabama,0.3793404700,13.5770867000,~,~,Mortality,74885,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Alabama,0.8880895300,4.3177520600,~,~,Mortality,399516,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,5.5410505300,~,~,Mortality,76422,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Alabama,0.7285469300,11.0722025200,~,~,Mortality,78907,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Alabama,0.0390365600,8.1205689300,~,~,Mortality,82376,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Alabama,0.2228660800,7.6188517100,~,~,Mortality,86926,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Alabama,0.3731464400,1.8704830800,~,~,Mortality,697168,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Alabama,0.7034514200,2.5400656400,~,~,Mortality,710264,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Alabama,0.8,1.4,1.1,46,Mortality,3575244,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.1826833700,1.4603917100,~,~,Mortality,711804,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Alabama,0.6283913000,2.3596760800,~,~,Mortality,713975,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Alabama,0.2965015200,1.6426238700,~,~,Mortality,717608,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Alabama,0.6098666700,2.3243057300,~,~,Mortality,721593,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Alabama,3.2,7.3,5.0,29,Mortality,603170,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Alabama,3.0,7.1,4.7,29,Mortality,620358,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Alabama,3.3,4.8,4.0,128,Mortality,3112007,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Alabama,1.2230580800,3.8767716400,~,~,Mortality,620391,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Alabama,3.5,7.4,5.2,33,Mortality,621975,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Alabama,2.8,6.4,4.3,27,Mortality,623390,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Alabama,2.2,5.4,3.6,24,Mortality,625893,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Alabama,1.8,3.6,2.6,37,Mortality,1300338,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Alabama,1.9,3.8,2.7,41,Mortality,1330622,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Alabama,2.0,2.7,2.3,174,Mortality,6687251,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.8,2.1,1.3,20,Mortality,1332195,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Alabama,2.1,4.0,2.9,44,Mortality,1335950,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Alabama,1.5,3.2,2.2,34,Mortality,1340998,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Alabama,1.5,3.2,2.2,35,Mortality,1347486,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,5.6729435300,~,~,Mortality,104628,Hispanic,Female,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,4.6930093100,~,~,Mortality,125794,Hispanic,Female,Oral Cavity and Pharynx,2020
+Alabama,0.0086456300,1.5903723000,~,~,Mortality,682126,Hispanic,Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0463091200,8.5178487500,~,~,Mortality,129721,Hispanic,Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,4.1562508300,~,~,Mortality,135112,Hispanic,Female,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,3.8966690000,~,~,Mortality,141953,Hispanic,Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,3.6449715100,~,~,Mortality,149546,Hispanic,Female,Oral Cavity and Pharynx,2024
+Alabama,0.0330370500,8.3321104200,~,~,Mortality,116161,Hispanic,Male,Oral Cavity and Pharynx,2019
+Alabama,0.4181222700,13.9966119000,~,~,Mortality,139331,Hispanic,Male,Oral Cavity and Pharynx,2020
+Alabama,0.1641366800,2.6819300300,~,~,Mortality,746492,Hispanic,Male,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,4.8362196900,~,~,Mortality,142611,Hispanic,Male,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,4.4749014900,~,~,Mortality,147967,Hispanic,Male,Oral Cavity and Pharynx,2022
+Alabama,0.0263271500,5.9711487000,~,~,Mortality,154682,Hispanic,Male,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,3.8221323100,~,~,Mortality,161901,Hispanic,Male,Oral Cavity and Pharynx,2024
+Alabama,0.0176304300,4.1234661500,~,~,Mortality,220789,Hispanic,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,0.2177754900,6.8020815100,~,~,Mortality,265125,Hispanic,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,0.1623833600,1.5704824400,~,~,Mortality,1428618,Hispanic,Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0234652700,4.3308995100,~,~,Mortality,272332,Hispanic,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,2.1234428000,~,~,Mortality,283079,Hispanic,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,0.0138508600,2.9978687500,~,~,Mortality,296635,Hispanic,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,1.8454190000,~,~,Mortality,311447,Hispanic,Male and Female,Oral Cavity and Pharynx,2024
+Alabama,~,~,~,~,Incidence,120578,Hispanic of any race,Female,Oral Cavity and Pharynx,2019
+Alabama,~,~,~,~,Incidence,653158,Hispanic of any race,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,125794,Hispanic of any race,Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,129721,Hispanic of any race,Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,135112,Hispanic of any race,Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,141953,Hispanic of any race,Female,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,134649,Hispanic of any race,Male,Oral Cavity and Pharynx,2019
+Alabama,2.6,7.4,4.6,+,Incidence,719240,Hispanic of any race,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,139331,Hispanic of any race,Male,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,142611,Hispanic of any race,Male,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,147967,Hispanic of any race,Male,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,154682,Hispanic of any race,Male,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,255227,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,2.9,6.2,4.3,33,Incidence,1372398,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,265125,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,272332,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,283079,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,296635,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,360.0585399800,~,~,Mortality,1270,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,346.7169369100,~,~,Mortality,1279,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020
+Alabama,0.0000000000,65.3940051200,~,~,Mortality,6749,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,348.7760006000,~,~,Mortality,1286,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,340.9928291600,~,~,Mortality,1324,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,314.5121312400,~,~,Mortality,1413,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,306.1493481100,~,~,Mortality,1447,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,347.8336773700,~,~,Mortality,1225,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,334.5275889400,~,~,Mortality,1261,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020
+Alabama,0.0000000000,58.6147858300,~,~,Mortality,6778,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,330.4982101700,~,~,Mortality,1267,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,302.7787521800,~,~,Mortality,1342,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,276.4052350700,~,~,Mortality,1439,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,265.9209513100,~,~,Mortality,1469,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2024
+Alabama,0.0000000000,173.9617698800,~,~,Mortality,2495,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2019
+Alabama,0.0000000000,166.5116627300,~,~,Mortality,2540,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020
+Alabama,0.0000000000,30.2476804300,~,~,Mortality,13527,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,0.0000000000,164.2467421800,~,~,Mortality,2553,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2021
+Alabama,0.0000000000,155.0211082700,~,~,Mortality,2666,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2022
+Alabama,0.0000000000,143.8912114500,~,~,Mortality,2852,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2023
+Alabama,0.0000000000,138.7215946700,~,~,Mortality,2916,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2024
+Alabama,~,~,~,~,Incidence,15061,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019
+Alabama,~,~,~,~,Incidence,77321,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,15395,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,15492,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,15603,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,15770,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,14595,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019
+Alabama,~,~,~,~,Incidence,74622,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,14783,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,14938,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,15058,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,15248,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,29656,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,~,~,~,~,Incidence,151943,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,30178,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,30430,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,30661,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,31018,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,43497,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019
+Alabama,~,~,~,~,Incidence,227787,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,44188,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,45107,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,46487,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,48508,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,38618,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019
+Alabama,9.1,20.9,14.1,+,Incidence,203518,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,39235,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,40157,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,41737,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,43771,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2023
+Alabama,~,~,~,~,Incidence,82115,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,6.2,12.3,8.8,37,Incidence,431305,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,~,~,~,~,Incidence,83423,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,~,~,~,~,Incidence,85264,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,~,~,~,~,Incidence,88224,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,~,~,~,~,Incidence,92279,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,3.4,6.6,4.8,39,Incidence,720591,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019
+Alabama,4.1,5.5,4.8,203,Incidence,3635731,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,2.7,5.7,4.0,34,Incidence,724752,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2020
+Alabama,4.3,7.8,5.8,51,Incidence,726838,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2021
+Alabama,3.3,6.5,4.7,42,Incidence,729614,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2022
+Alabama,3.0,6.1,4.4,37,Incidence,733936,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2023
+Alabama,9.4,15.3,12.1,77,Incidence,631582,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019
+Alabama,10.6,13.1,11.8,391,Incidence,3178097,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,10.0,16.2,12.8,81,Incidence,634494,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2020
+Alabama,9.1,14.6,11.6,80,Incidence,635167,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2021
+Alabama,7.8,13.0,10.1,70,Incidence,637377,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2022
+Alabama,9.8,15.5,12.4,83,Incidence,639477,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2023
+Alabama,6.6,9.7,8.0,116,Incidence,1352173,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,7.2,8.5,7.8,594,Incidence,6813828,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,6.3,9.4,7.7,115,Incidence,1359246,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,7.0,10.1,8.4,131,Incidence,1362005,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,5.8,8.6,7.1,112,Incidence,1366991,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,6.5,9.4,7.8,120,Incidence,1373413,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,6.7,9.2,7.9,185,Incidence,1670848,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019
+Alabama,7.1,8.1,7.6,924,Incidence,8402496,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019-2023
+Alabama,6.7,9.1,7.8,185,Incidence,1676149,Non-Hispanic White,Female,Oral Cavity and Pharynx,2020
+Alabama,6.1,8.4,7.1,174,Incidence,1679036,Non-Hispanic White,Female,Oral Cavity and Pharynx,2021
+Alabama,6.9,9.4,8.1,199,Incidence,1683512,Non-Hispanic White,Female,Oral Cavity and Pharynx,2022
+Alabama,6.1,8.3,7.1,181,Incidence,1692951,Non-Hispanic White,Female,Oral Cavity and Pharynx,2023
+Alabama,18.5,22.5,20.4,454,Incidence,1614025,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019
+Alabama,19.5,21.3,20.4,2316,Incidence,8108218,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019-2023
+Alabama,18.0,21.9,19.9,451,Incidence,1618973,Non-Hispanic White,Male,Oral Cavity and Pharynx,2020
+Alabama,19.1,23.1,21.0,473,Incidence,1620129,Non-Hispanic White,Male,Oral Cavity and Pharynx,2021
+Alabama,18.7,22.6,20.5,472,Incidence,1623714,Non-Hispanic White,Male,Oral Cavity and Pharynx,2022
+Alabama,18.3,22.2,20.1,466,Incidence,1631377,Non-Hispanic White,Male,Oral Cavity and Pharynx,2023
+Alabama,12.7,14.9,13.8,639,Incidence,3284873,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019
+Alabama,13.2,14.2,13.7,3240,Incidence,16510714,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019-2023
+Alabama,12.5,14.7,13.6,636,Incidence,3295122,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2020
+Alabama,12.7,14.9,13.7,647,Incidence,3299165,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2021
+Alabama,12.9,15.1,13.9,671,Incidence,3307226,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2022
+Alabama,12.3,14.5,13.4,647,Incidence,3324328,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2023
+Alabama,1.3,2.4,1.8,48,Mortality,1639710,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Alabama,0.9,1.9,1.4,36,Mortality,1652937,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Alabama,1.6,2.1,1.8,247,Mortality,8306619,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Alabama,1.7,3.0,2.3,58,Mortality,1655005,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Alabama,1.7,3.0,2.3,61,Mortality,1658621,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Alabama,1.1,2.1,1.6,43,Mortality,1667041,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Alabama,1.3,2.3,1.7,49,Mortality,1673015,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Alabama,4.3,6.2,5.2,119,Mortality,1564976,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Alabama,4.2,6.2,5.1,116,Mortality,1596663,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Alabama,4.7,5.6,5.1,595,Mortality,8011264,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Alabama,4.5,6.5,5.4,128,Mortality,1597107,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Alabama,4.1,6.0,4.9,118,Mortality,1599821,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Alabama,3.9,5.7,4.7,111,Mortality,1606629,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Alabama,4.4,6.4,5.3,122,Mortality,1611044,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Alabama,2.9,4.0,3.4,167,Mortality,3204686,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Alabama,2.7,3.7,3.2,152,Mortality,3249600,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Alabama,3.1,3.6,3.4,842,Mortality,16317883,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Alabama,3.2,4.4,3.8,186,Mortality,3252112,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Alabama,3.0,4.1,3.6,179,Mortality,3258442,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Alabama,2.5,3.6,3.0,154,Mortality,3273670,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Alabama,2.9,4.0,3.4,171,Mortality,3284059,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,6.2,8.8,7.4,140,Incidence,1520608,All Races,Female,Oral Cavity and Pharynx,2019
+Arkansas,1.1,2.2,1.6,32,Mortality,1538076,All Races,Female,Oral Cavity and Pharynx,2019
+Arkansas,6.5,7.6,7.0,713,Incidence,7675278,All Races,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,5.4,7.7,6.4,132,Incidence,1525686,All Races,Female,Oral Cavity and Pharynx,2020
+Arkansas,1.0,2.2,1.5,32,Mortality,1525686,All Races,Female,Oral Cavity and Pharynx,2020
+Arkansas,1.4,2.0,1.7,180,Mortality,7718491,All Races,Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,6.0,8.5,7.1,144,Incidence,1531838,All Races,Female,Oral Cavity and Pharynx,2021
+Arkansas,1.4,2.7,2.0,40,Mortality,1531838,All Races,Female,Oral Cavity and Pharynx,2021
+Arkansas,5.9,8.3,7.0,144,Incidence,1542921,All Races,Female,Oral Cavity and Pharynx,2022
+Arkansas,1.4,2.7,1.9,41,Mortality,1542921,All Races,Female,Oral Cavity and Pharynx,2022
+Arkansas,6.0,8.4,7.2,153,Incidence,1554225,All Races,Female,Oral Cavity and Pharynx,2023
+Arkansas,1.1,2.3,1.6,36,Mortality,1554225,All Races,Female,Oral Cavity and Pharynx,2023
+Arkansas,1.0,2.1,1.4,31,Mortality,1563821,All Races,Female,Oral Cavity and Pharynx,2024
+Arkansas,21.5,26.3,23.8,424,Incidence,1483438,All Races,Male,Oral Cavity and Pharynx,2019
+Arkansas,3.2,5.2,4.1,78,Mortality,1482909,All Races,Male,Oral Cavity and Pharynx,2019
+Arkansas,21.0,22.9,21.9,2014,Incidence,7487351,All Races,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,18.5,22.8,20.5,380,Incidence,1488860,All Races,Male,Oral Cavity and Pharynx,2020
+Arkansas,3.3,5.3,4.2,79,Mortality,1488860,All Races,Male,Oral Cavity and Pharynx,2020
+Arkansas,4.5,5.4,4.9,459,Mortality,7528446,All Races,Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,18.9,23.3,21.0,383,Incidence,1495032,All Races,Male,Oral Cavity and Pharynx,2021
+Arkansas,4.1,6.3,5.1,92,Mortality,1495032,All Races,Male,Oral Cavity and Pharynx,2021
+Arkansas,20.7,25.3,22.9,421,Incidence,1504783,All Races,Male,Oral Cavity and Pharynx,2022
+Arkansas,4.1,6.2,5.1,96,Mortality,1504783,All Races,Male,Oral Cavity and Pharynx,2022
+Arkansas,19.4,23.8,21.5,406,Incidence,1515238,All Races,Male,Oral Cavity and Pharynx,2023
+Arkansas,4.3,6.4,5.3,100,Mortality,1515238,All Races,Male,Oral Cavity and Pharynx,2023
+Arkansas,4.0,6.2,5.0,92,Mortality,1524533,All Races,Male,Oral Cavity and Pharynx,2024
+Arkansas,13.9,16.5,15.2,564,Incidence,3004046,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,2.3,3.3,2.8,110,Mortality,3020985,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,13.6,14.7,14.1,2727,Incidence,15162629,All Races,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,12.0,14.4,13.2,512,Incidence,3014546,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,2.3,3.4,2.8,111,Mortality,3014546,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,3.0,3.5,3.2,639,Mortality,15246937,All Races,Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,12.5,15.0,13.7,527,Incidence,3026870,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,2.8,4.1,3.4,132,Mortality,3026870,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,13.4,15.9,14.6,565,Incidence,3047704,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,2.8,4.0,3.4,137,Mortality,3047704,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,12.8,15.2,14.0,559,Incidence,3069463,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,2.8,4.0,3.3,136,Mortality,3069463,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,2.6,3.7,3.1,123,Mortality,3088354,All Races,Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,33.4030201100,~,~,Mortality,11747,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,33.4339912600,~,~,Mortality,11749,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Arkansas,0.0566978300,11.1073950100,~,~,Mortality,60699,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.2914635000,56.9984457400,~,~,Mortality,11980,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Arkansas,0.0000000000,31.6539298900,~,~,Mortality,12172,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,31.4777716900,~,~,Mortality,12306,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,31.2067265100,~,~,Mortality,12492,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,33.9322065300,~,~,Mortality,11308,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,33.5896479500,~,~,Mortality,11431,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Arkansas,0.0267740600,7.8850343300,~,~,Mortality,59456,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,32.6817752800,~,~,Mortality,11695,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Arkansas,0.1342847500,39.2015263200,~,~,Mortality,11927,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,31.2267814700,~,~,Mortality,12074,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,30.4440298500,~,~,Mortality,12329,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,16.7674664400,~,~,Mortality,23055,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,16.7010354200,~,~,Mortality,23180,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,0.1563394300,6.1765928700,~,~,Mortality,120155,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.1469720200,28.6379703400,~,~,Mortality,23675,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,0.0635050900,19.2994413400,~,~,Mortality,24099,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,15.6399125400,~,~,Mortality,24380,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,15.3642598400,~,~,Mortality,24821,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0953194700,22.9154904500,~,~,Mortality,25575,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0798529600,21.0026960300,~,~,Mortality,26031,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020
+Arkansas,0.0155410000,3.9265788200,~,~,Mortality,139231,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,15.2850127900,~,~,Mortality,26739,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2021
+Arkansas,0.0000000000,14.6524317300,~,~,Mortality,27668,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,14.0120776200,~,~,Mortality,28809,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,13.3524491300,~,~,Mortality,29984,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,21.4757859400,~,~,Mortality,23981,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,20.5201735700,~,~,Mortality,24926,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020
+Arkansas,0.9857382600,11.0562934000,~,~,Mortality,134034,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.1091169200,26.6609705700,~,~,Mortality,25737,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2021
+Arkansas,0.9402932900,30.8278793100,~,~,Mortality,26748,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,17.3764166100,~,~,Mortality,27757,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2023
+Arkansas,0.1887705800,33.9599230900,~,~,Mortality,28866,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2024
+Arkansas,0.0522470900,12.6331623200,~,~,Mortality,49556,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0442030400,11.5730731100,~,~,Mortality,50957,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,0.6086901700,4.9119569400,~,~,Mortality,273265,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0443723500,11.2502456800,~,~,Mortality,52476,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,0.4106446200,13.4107681200,~,~,Mortality,54416,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,7.6005895600,~,~,Mortality,56566,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0727116300,13.6187586400,~,~,Mortality,58850,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,0.5596903200,4.3284323300,~,~,Mortality,245303,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Arkansas,0.1949489900,3.1004444600,~,~,Mortality,244067,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Arkansas,1.1,2.6,1.7,23,Mortality,1223857,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.9376437400,5.7827425800,~,~,Mortality,243947,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Arkansas,1.1605172800,5.8670838200,~,~,Mortality,244401,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Arkansas,0.2586985000,3.8418116700,~,~,Mortality,245253,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Arkansas,0.1664465200,2.7358158200,~,~,Mortality,246189,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Arkansas,2.1945921000,9.7118639300,~,~,Mortality,221714,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Arkansas,3.1907540300,11.4459659600,~,~,Mortality,222586,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Arkansas,4.1,7.3,5.5,58,Mortality,1114355,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,3.0666961500,11.9600465600,~,~,Mortality,222479,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Arkansas,1.2296677300,5.9804231300,~,~,Mortality,222578,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Arkansas,2.9360352700,10.9917369200,~,~,Mortality,223003,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Arkansas,2.9813384300,10.2178446000,~,~,Mortality,223709,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Arkansas,1.6710610800,5.3375957900,~,~,Mortality,467017,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,1.8,5.4,3.2,16,Mortality,466653,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,2.6,4.2,3.3,81,Mortality,2338212,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,2.4,6.7,4.1,18,Mortality,466426,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,1.6,4.9,2.9,16,Mortality,466979,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,1.7887326900,5.5409590800,~,~,Mortality,468256,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,1.7,5.0,3.0,16,Mortality,469898,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0899381800,15.1211116700,~,~,Mortality,113164,Hispanic,Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0241122200,6.9220810400,~,~,Mortality,123295,Hispanic,Female,Oral Cavity and Pharynx,2020
+Arkansas,0.0046529000,1.2369553000,~,~,Mortality,661495,Hispanic,Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,5.1915556700,~,~,Mortality,127042,Hispanic,Female,Oral Cavity and Pharynx,2021
+Arkansas,0.0000000000,4.7908134000,~,~,Mortality,132360,Hispanic,Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,4.4629673000,~,~,Mortality,136984,Hispanic,Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,4.1751759300,~,~,Mortality,141814,Hispanic,Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0629412700,12.0340876400,~,~,Mortality,123375,Hispanic,Male,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,6.1214874300,~,~,Mortality,134678,Hispanic,Male,Oral Cavity and Pharynx,2020
+Arkansas,0.5503108900,4.1814664800,~,~,Mortality,719602,Hispanic,Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0921919700,15.1636848700,~,~,Mortality,138366,Hispanic,Male,Oral Cavity and Pharynx,2021
+Arkansas,0.3374251500,10.7023607400,~,~,Mortality,143972,Hispanic,Male,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,4.8065318300,~,~,Mortality,148825,Hispanic,Male,Oral Cavity and Pharynx,2023
+Arkansas,0.5104318000,8.1348943200,~,~,Mortality,153761,Hispanic,Male,Oral Cavity and Pharynx,2024
+Arkansas,0.3531364100,9.7648315900,~,~,Mortality,236539,Hispanic,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0109028300,3.4511300600,~,~,Mortality,257973,Hispanic,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,0.3453937900,2.1522043300,~,~,Mortality,1381097,Hispanic,Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0430639300,7.1081553300,~,~,Mortality,265408,Hispanic,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,0.1763937200,5.3901216100,~,~,Mortality,276332,Hispanic,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,2.2949042600,~,~,Mortality,285809,Hispanic,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.2672648100,4.1441107400,~,~,Mortality,295575,Hispanic,Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,~,~,~,~,Incidence,119183,Hispanic of any race,Female,Oral Cavity and Pharynx,2019
+Arkansas,~,~,~,~,Incidence,638864,Hispanic of any race,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,123295,Hispanic of any race,Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,127042,Hispanic of any race,Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,132360,Hispanic of any race,Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,136984,Hispanic of any race,Female,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,130713,Hispanic of any race,Male,Oral Cavity and Pharynx,2019
+Arkansas,7.2,14.6,10.5,+,Incidence,696554,Hispanic of any race,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,134678,Hispanic of any race,Male,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,138366,Hispanic of any race,Male,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,143972,Hispanic of any race,Male,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,148825,Hispanic of any race,Male,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,249896,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,5.3,9.7,7.3,57,Incidence,1335418,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,257973,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,265408,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,276332,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,285809,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,261.4584663200,~,~,Mortality,5164,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,313.7680197300,~,~,Mortality,5372,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020
+Arkansas,0.0000000000,31.8778061500,~,~,Mortality,30247,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,308.2044195600,~,~,Mortality,5611,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2021
+Arkansas,0.0000000000,184.0142391400,~,~,Mortality,5999,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2022
+Arkansas,0.0000000000,130.5499435000,~,~,Mortality,6406,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2023
+Arkansas,0.0000000000,111.6947018200,~,~,Mortality,6859,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,249.0055740000,~,~,Mortality,5872,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,215.6482830000,~,~,Mortality,6203,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020
+Arkansas,5.6457925700,82.7451383000,~,~,Mortality,34981,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,201.9708484100,~,~,Mortality,6494,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2021
+Arkansas,5.1762673200,359.7792390800,~,~,Mortality,6988,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2022
+Arkansas,0.6891918900,195.7034311300,~,~,Mortality,7414,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2023
+Arkansas,0.5456604100,172.4241613900,~,~,Mortality,7882,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2024
+Arkansas,0.0000000000,117.8196212300,~,~,Mortality,11036,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,0.0000000000,106.4668606200,~,~,Mortality,11575,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,2.8502656000,35.4115730000,~,~,Mortality,65228,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,0.0000000000,102.2554537700,~,~,Mortality,12105,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,2.4646040400,143.3045565500,~,~,Mortality,12987,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,0.3090079500,86.7417527000,~,~,Mortality,13820,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.3089244700,78.9832740700,~,~,Mortality,14741,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2024
+Arkansas,~,~,~,~,Incidence,12875,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019
+Arkansas,~,~,~,~,Incidence,66602,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,13048,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,13329,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,13573,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,13777,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,12492,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019
+Arkansas,~,~,~,~,Incidence,65006,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,12701,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,13010,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,13300,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,13503,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,25367,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,6.4,17.3,10.8,19,Incidence,131608,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,25749,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,26339,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,26873,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,27280,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,32432,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019
+Arkansas,~,~,~,~,Incidence,174041,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,33477,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,34559,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,35955,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,37618,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,31629,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019
+Arkansas,7.9,24.2,14.6,+,Incidence,172422,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,33091,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,34281,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,35918,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,37503,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,64061,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,5.5,13.3,8.8,24,Incidence,346463,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,66568,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,68840,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,71873,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,75121,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,~,~,~,~,Incidence,251982,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019
+Arkansas,3.8,6.4,5.0,67,Incidence,1266119,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,~,~,~,~,Incidence,252729,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2020
+Arkansas,~,~,~,~,Incidence,252905,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2021
+Arkansas,~,~,~,~,Incidence,253683,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2022
+Arkansas,~,~,~,~,Incidence,254820,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2023
+Arkansas,10.5,22.3,15.6,+,Incidence,230883,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019
+Arkansas,14.9,20.2,17.4,188,Incidence,1158709,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,10.7,22.5,15.8,+,Incidence,231406,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2020
+Arkansas,14.0,27.0,19.7,+,Incidence,231593,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2021
+Arkansas,16.0,29.8,22.2,+,Incidence,232054,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2022
+Arkansas,9.0,19.7,13.6,+,Incidence,232773,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2023
+Arkansas,6.2,12.1,8.8,41,Incidence,482865,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,9.2,11.9,10.5,255,Incidence,2424828,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,7.3,13.5,10.1,49,Incidence,484135,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,8.9,15.6,11.9,57,Incidence,484498,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,9.5,16.2,12.5,63,Incidence,485737,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,6.4,12.0,8.9,45,Incidence,487593,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,6.6,9.7,8.1,125,Incidence,1104136,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019
+Arkansas,6.8,8.1,7.4,611,Incidence,5529652,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,5.2,7.7,6.3,107,Incidence,1103137,Non-Hispanic White,Female,Oral Cavity and Pharynx,2020
+Arkansas,6.4,9.3,7.7,127,Incidence,1104003,Non-Hispanic White,Female,Oral Cavity and Pharynx,2021
+Arkansas,6.1,8.9,7.4,123,Incidence,1107350,Non-Hispanic White,Female,Oral Cavity and Pharynx,2022
+Arkansas,6.2,9.1,7.5,129,Incidence,1111026,Non-Hispanic White,Female,Oral Cavity and Pharynx,2023
+Arkansas,22.7,28.1,25.3,370,Incidence,1077721,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019
+Arkansas,22.2,24.5,23.3,1743,Incidence,5394660,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019-2023
+Arkansas,19.9,25.0,22.3,338,Incidence,1076984,Non-Hispanic White,Male,Oral Cavity and Pharynx,2020
+Arkansas,19.1,24.1,21.4,320,Incidence,1077782,Non-Hispanic White,Male,Oral Cavity and Pharynx,2021
+Arkansas,21.4,26.7,24.0,355,Incidence,1079539,Non-Hispanic White,Male,Oral Cavity and Pharynx,2022
+Arkansas,21.1,26.3,23.6,360,Incidence,1082634,Non-Hispanic White,Male,Oral Cavity and Pharynx,2023
+Arkansas,14.8,17.9,16.3,495,Incidence,2181857,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,14.4,15.7,15.1,2354,Incidence,10924312,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019-2023
+Arkansas,12.7,15.5,14.1,445,Incidence,2180121,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,12.9,15.7,14.3,447,Incidence,2181785,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,13.9,16.9,15.3,478,Incidence,2186889,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,13.9,16.8,15.3,489,Incidence,2193660,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,0.9,2.2,1.4,25,Mortality,1106768,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Arkansas,1.0,2.3,1.5,27,Mortality,1084207,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Arkansas,1.5,2.1,1.8,154,Mortality,5437765,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,1.3,2.7,1.9,33,Mortality,1084485,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Arkansas,1.4,2.9,2.0,33,Mortality,1087249,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Arkansas,1.2,2.6,1.8,33,Mortality,1090317,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Arkansas,1.1,2.5,1.7,28,Mortality,1091507,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Arkansas,3.3,5.5,4.3,68,Mortality,1067144,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Arkansas,3.3,5.6,4.3,66,Mortality,1058743,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Arkansas,4.6,5.7,5.1,386,Mortality,5304117,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Arkansas,4.1,6.6,5.3,78,Mortality,1059023,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Arkansas,4.3,6.8,5.4,81,Mortality,1060194,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Arkansas,4.5,7.0,5.6,87,Mortality,1062639,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Arkansas,4.0,6.4,5.1,74,Mortality,1063518,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Arkansas,2.2,3.4,2.8,93,Mortality,2173912,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Arkansas,2.3,3.6,2.9,93,Mortality,2142950,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Arkansas,3.1,3.7,3.4,540,Mortality,10741882,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Arkansas,2.8,4.2,3.5,111,Mortality,2143508,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Arkansas,2.9,4.4,3.6,114,Mortality,2147443,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Arkansas,3.0,4.3,3.6,120,Mortality,2152956,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Arkansas,2.6,4.0,3.3,102,Mortality,2155025,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,5.1,7.0,6.0,175,Incidence,2377858,All Races,Female,Oral Cavity and Pharynx,2019
+Louisiana,0.9,1.8,1.3,40,Mortality,2385969,All Races,Female,Oral Cavity and Pharynx,2019
+Louisiana,6.4,7.3,6.8,1011,Incidence,11803730,All Races,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,6.2,8.3,7.2,209,Incidence,2372251,All Races,Female,Oral Cavity and Pharynx,2020
+Louisiana,1.2,2.1,1.6,49,Mortality,2372251,All Races,Female,Oral Cavity and Pharynx,2020
+Louisiana,1.5,1.9,1.7,253,Mortality,11776542,All Races,Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,5.6,7.6,6.5,194,Incidence,2361780,All Races,Female,Oral Cavity and Pharynx,2021
+Louisiana,1.0,1.9,1.4,40,Mortality,2361780,All Races,Female,Oral Cavity and Pharynx,2021
+Louisiana,6.1,8.2,7.1,210,Incidence,2346975,All Races,Female,Oral Cavity and Pharynx,2022
+Louisiana,1.6,2.8,2.1,64,Mortality,2346975,All Races,Female,Oral Cavity and Pharynx,2022
+Louisiana,6.4,8.5,7.4,223,Incidence,2344866,All Races,Female,Oral Cavity and Pharynx,2023
+Louisiana,1.1,2.1,1.5,48,Mortality,2344866,All Races,Female,Oral Cavity and Pharynx,2023
+Louisiana,1.2,2.2,1.7,52,Mortality,2350670,All Races,Female,Oral Cavity and Pharynx,2024
+Louisiana,19.8,23.5,21.6,580,Incidence,2286526,All Races,Male,Oral Cavity and Pharynx,2019
+Louisiana,4.3,6.1,5.1,132,Mortality,2272316,All Races,Male,Oral Cavity and Pharynx,2019
+Louisiana,20.5,22.1,21.3,2852,Incidence,11322684,All Races,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,17.8,21.3,19.5,528,Incidence,2280050,All Races,Male,Oral Cavity and Pharynx,2020
+Louisiana,3.7,5.5,4.6,122,Mortality,2280050,All Races,Male,Oral Cavity and Pharynx,2020
+Louisiana,5.0,5.9,5.4,735,Mortality,11283228,All Races,Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,19.8,23.5,21.6,575,Incidence,2266191,All Races,Male,Oral Cavity and Pharynx,2021
+Louisiana,5.4,7.5,6.4,168,Mortality,2266191,All Races,Male,Oral Cavity and Pharynx,2021
+Louisiana,21.2,25.1,23.1,614,Incidence,2246712,All Races,Male,Oral Cavity and Pharynx,2022
+Louisiana,5.3,7.3,6.3,168,Mortality,2246712,All Races,Male,Oral Cavity and Pharynx,2022
+Louisiana,18.8,22.4,20.5,555,Incidence,2243205,All Races,Male,Oral Cavity and Pharynx,2023
+Louisiana,4.3,6.1,5.1,139,Mortality,2243205,All Races,Male,Oral Cavity and Pharynx,2023
+Louisiana,4.1,5.8,4.9,138,Mortality,2247070,All Races,Male,Oral Cavity and Pharynx,2024
+Louisiana,12.3,14.3,13.2,755,Incidence,4664384,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,2.5,3.5,3.0,172,Mortality,4658285,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,13.1,14.0,13.6,3863,Incidence,23126414,All Races,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,12.0,14.0,13.0,737,Incidence,4652301,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,2.5,3.4,2.9,171,Mortality,4652301,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,3.2,3.6,3.4,988,Mortality,23059770,All Races,Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,12.6,14.6,13.6,769,Incidence,4627971,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,3.2,4.2,3.6,208,Mortality,4627971,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,13.5,15.6,14.5,824,Incidence,4593687,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,3.5,4.6,4.0,232,Mortality,4593687,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,12.5,14.5,13.5,778,Incidence,4588071,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,2.7,3.7,3.2,187,Mortality,4588071,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,2.7,3.7,3.2,190,Mortality,4597740,All Races,Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0000000000,25.4627343700,~,~,Mortality,15187,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,25.6542160400,~,~,Mortality,14972,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Louisiana,0.0249747900,6.7006210000,~,~,Mortality,74933,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,25.8740924700,~,~,Mortality,15006,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,25.8321759800,~,~,Mortality,14949,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,26.0192838700,~,~,Mortality,14962,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Louisiana,0.1298160400,34.1854030200,~,~,Mortality,15044,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0000000000,26.5154046500,~,~,Mortality,14766,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,26.5576776100,~,~,Mortality,14611,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Louisiana,0.0257240000,6.8681217200,~,~,Mortality,73164,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,26.4992821800,~,~,Mortality,14687,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,26.8216501700,~,~,Mortality,14593,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,26.2591145100,~,~,Mortality,14614,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Louisiana,0.1188167600,33.3991845100,~,~,Mortality,14659,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Louisiana,0.0000000000,12.9537944800,~,~,Mortality,29953,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,13.0151773400,~,~,Mortality,29583,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,0.1191298000,4.1021432900,~,~,Mortality,148097,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,13.0568513300,~,~,Mortality,29693,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,13.1259359200,~,~,Mortality,29542,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,13.0489102900,~,~,Mortality,29576,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.5812034700,20.3525400200,~,~,Mortality,29703,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0884032600,17.0177994500,~,~,Mortality,42248,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,9.4989534000,~,~,Mortality,42236,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020
+Louisiana,0.0083060100,2.3194422800,~,~,Mortality,219477,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,9.3856501900,~,~,Mortality,42379,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,9.1416527600,~,~,Mortality,43535,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0402169500,11.3340639700,~,~,Mortality,44831,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,8.7309511100,~,~,Mortality,46496,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2024
+Louisiana,0.5146325800,17.3935317500,~,~,Mortality,41049,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2019
+Louisiana,0.7185162700,23.2042782000,~,~,Mortality,41343,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020
+Louisiana,2.6143837700,9.8957720100,~,~,Mortality,210588,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0516966500,13.4798914900,~,~,Mortality,41243,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2021
+Louisiana,3.5436032700,26.6653612500,~,~,Mortality,41613,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2022
+Louisiana,1.3898672600,22.4090961100,~,~,Mortality,42561,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,9.2725638500,~,~,Mortality,43828,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2024
+Louisiana,0.7334187900,11.9988781600,~,~,Mortality,83297,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,0.3459911600,10.8802239700,~,~,Mortality,83579,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,1.3498178700,4.7699806500,~,~,Mortality,430065,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0254145800,6.4946955000,~,~,Mortality,83622,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,1.6550928200,12.5046996300,~,~,Mortality,85148,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,1.0851957900,11.3157133500,~,~,Mortality,87392,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,4.4608814400,~,~,Mortality,90324,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,0.5876997900,2.2279993400,~,~,Mortality,793406,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Louisiana,0.7218565200,2.5375557000,~,~,Mortality,781150,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Louisiana,1.1,1.9,1.5,64,Mortality,3872377,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.4641800600,2.0354925700,~,~,Mortality,777994,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Louisiana,1.0,3.1,1.8,16,Mortality,771230,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Louisiana,0.6303421900,2.3681000100,~,~,Mortality,769887,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Louisiana,1.0,3.0,1.8,16,Mortality,772116,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Louisiana,3.7,7.5,5.4,37,Mortality,712954,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Louisiana,3.8,7.7,5.5,37,Mortality,703098,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Louisiana,5.1,6.9,5.9,204,Mortality,3473943,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,5.2,9.9,7.3,47,Mortality,699987,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Louisiana,5.6,10.1,7.6,53,Mortality,691860,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Louisiana,3.9,7.7,5.5,39,Mortality,689394,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Louisiana,2.5,5.6,3.8,28,Mortality,689604,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Louisiana,2.2,4.0,3.0,48,Mortality,1506360,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,2.3,4.3,3.2,49,Mortality,1484248,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,3.0,3.8,3.4,268,Mortality,7346320,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,2.7,4.8,3.7,56,Mortality,1477981,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,3.4,5.6,4.4,69,Mortality,1463090,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,2.3,4.1,3.1,50,Mortality,1459281,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,1.9,3.7,2.7,44,Mortality,1461720,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0258949100,5.5059561400,~,~,Mortality,116512,Hispanic,Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,2.7221844100,~,~,Mortality,151042,Hispanic,Female,Oral Cavity and Pharynx,2020
+Louisiana,0.0374790600,1.1073812300,~,~,Mortality,788309,Hispanic,Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0238511400,4.6651183200,~,~,Mortality,152178,Hispanic,Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0174568100,3.8682420100,~,~,Mortality,155789,Hispanic,Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,2.4898648800,~,~,Mortality,161025,Hispanic,Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,2.3900908700,~,~,Mortality,168275,Hispanic,Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0439864300,7.8098573900,~,~,Mortality,131353,Hispanic,Male,Oral Cavity and Pharynx,2019
+Louisiana,0.2220768300,7.1682428200,~,~,Mortality,170385,Hispanic,Male,Oral Cavity and Pharynx,2020
+Louisiana,0.7696140500,3.0831389600,~,~,Mortality,885676,Hispanic,Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.5838133000,8.7375613100,~,~,Mortality,170769,Hispanic,Male,Oral Cavity and Pharynx,2021
+Louisiana,0.0224126400,4.4588617800,~,~,Mortality,173973,Hispanic,Male,Oral Cavity and Pharynx,2022
+Louisiana,0.3954209000,5.6744430700,~,~,Mortality,180742,Hispanic,Male,Oral Cavity and Pharynx,2023
+Louisiana,0.0156981500,3.4950417600,~,~,Mortality,189807,Hispanic,Male,Oral Cavity and Pharynx,2024
+Louisiana,0.1414488700,4.1289488000,~,~,Mortality,247865,Hispanic,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,0.1065905500,3.1885678800,~,~,Mortality,321427,Hispanic,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,0.4852716700,1.6632603500,~,~,Mortality,1673985,Hispanic,Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.4932829000,4.6313699100,~,~,Mortality,322947,Hispanic,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0849780400,2.6249645700,~,~,Mortality,329762,Hispanic,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,0.2146839300,3.0118550600,~,~,Mortality,341767,Hispanic,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0080959400,1.7690295400,~,~,Mortality,358082,Hispanic,Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,~,~,~,~,Incidence,145602,Hispanic of any race,Female,Oral Cavity and Pharynx,2019
+Louisiana,2.2,5.3,3.5,22,Incidence,765636,Hispanic of any race,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,151042,Hispanic of any race,Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,152178,Hispanic of any race,Female,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,155789,Hispanic of any race,Female,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,161025,Hispanic of any race,Female,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,165108,Hispanic of any race,Male,Oral Cavity and Pharynx,2019
+Louisiana,5.3,9.8,7.3,48,Incidence,860977,Hispanic of any race,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,170385,Hispanic of any race,Male,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,170769,Hispanic of any race,Male,Oral Cavity and Pharynx,2021
+Louisiana,8.0,21.1,13.4,+,Incidence,173973,Hispanic of any race,Male,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,180742,Hispanic of any race,Male,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,310710,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,4.2,6.9,5.5,70,Incidence,1626613,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,321427,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,322947,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,5.4,12.8,8.5,23,Incidence,329762,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,3.3,9.4,5.8,16,Incidence,341767,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,464.0900958300,~,~,Mortality,950,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,441.5410778400,~,~,Mortality,935,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020
+Louisiana,0.0000000000,87.3728782000,~,~,Mortality,4666,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,471.2386233700,~,~,Mortality,929,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,442.3972510800,~,~,Mortality,934,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,444.8550697900,~,~,Mortality,921,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,427.3557866100,~,~,Mortality,947,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2024
+Louisiana,0.0000000000,669.8728817500,~,~,Mortality,901,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,613.5008123900,~,~,Mortality,830,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020
+Louisiana,0.0000000000,104.7644165000,~,~,Mortality,4158,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,574.6671097700,~,~,Mortality,830,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,509.3669470000,~,~,Mortality,837,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,579.3884858800,~,~,Mortality,825,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,583.3109192300,~,~,Mortality,836,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2024
+Louisiana,0.0000000000,259.3407474400,~,~,Mortality,1851,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,0.0000000000,241.3036003800,~,~,Mortality,1765,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,0.0000000000,46.1726127800,~,~,Mortality,8824,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,0.0000000000,249.9534886700,~,~,Mortality,1759,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,0.0000000000,226.7431953200,~,~,Mortality,1771,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,0.0000000000,239.1754162300,~,~,Mortality,1746,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.0000000000,232.4856847400,~,~,Mortality,1783,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2024
+Louisiana,~,~,~,~,Incidence,16078,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019
+Louisiana,~,~,~,~,Incidence,81027,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,16246,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,16270,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,16235,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,16198,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,15641,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019
+Louisiana,~,~,~,~,Incidence,78438,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,15705,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,15762,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,15648,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,15682,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,31719,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,~,~,~,~,Incidence,159465,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,31951,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,32032,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,31883,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,31880,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,45994,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019
+Louisiana,~,~,~,~,Incidence,236349,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,46432,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,46667,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,47924,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,49332,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,44928,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019
+Louisiana,8.3,18.8,12.8,+,Incidence,228190,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,45317,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,45295,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,45770,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,46880,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2023
+Louisiana,~,~,~,~,Incidence,90922,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,6.0,11.7,8.5,40,Incidence,464539,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,~,~,~,~,Incidence,91749,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,~,~,~,~,Incidence,91962,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,~,~,~,~,Incidence,93694,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,~,~,~,~,Incidence,96212,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,3.3,6.4,4.7,40,Incidence,797543,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019
+Louisiana,4.6,6.1,5.3,230,Incidence,3959007,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,4.9,8.6,6.5,54,Incidence,795902,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2020
+Louisiana,3.0,6.0,4.3,37,Incidence,793144,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2021
+Louisiana,3.3,6.4,4.7,41,Incidence,786702,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2022
+Louisiana,4.8,8.4,6.4,58,Incidence,785716,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2023
+Louisiana,12.6,18.9,15.5,107,Incidence,719954,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019
+Louisiana,14.4,17.2,15.8,553,Incidence,3564236,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,12.7,19.0,15.6,113,Incidence,717583,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2020
+Louisiana,13.8,20.5,16.9,119,Incidence,714846,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2021
+Louisiana,12.4,18.9,15.4,105,Incidence,706976,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2022
+Louisiana,12.4,18.4,15.2,109,Incidence,704877,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2023
+Louisiana,7.9,11.1,9.4,147,Incidence,1517497,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,9.2,10.6,9.9,783,Incidence,7523243,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,9.0,12.4,10.6,167,Incidence,1513485,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,8.2,11.5,9.8,156,Incidence,1507990,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,7.7,10.9,9.2,146,Incidence,1493678,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,8.8,12.1,10.3,167,Incidence,1490593,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,5.6,8.1,6.7,128,Incidence,1372641,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019
+Louisiana,7.2,8.4,7.8,743,Incidence,6761711,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,6.6,9.3,7.8,149,Incidence,1362629,Non-Hispanic White,Female,Oral Cavity and Pharynx,2020
+Louisiana,6.6,9.4,7.9,152,Incidence,1353521,Non-Hispanic White,Female,Oral Cavity and Pharynx,2021
+Louisiana,7.2,10.0,8.5,162,Incidence,1340325,Non-Hispanic White,Female,Oral Cavity and Pharynx,2022
+Louisiana,6.6,9.3,7.8,152,Incidence,1332595,Non-Hispanic White,Female,Oral Cavity and Pharynx,2023
+Louisiana,22.8,27.7,25.2,458,Incidence,1340895,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019
+Louisiana,23.6,25.8,24.7,2208,Incidence,6590843,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019-2023
+Louisiana,19.8,24.4,22.0,397,Incidence,1331060,Non-Hispanic White,Male,Oral Cavity and Pharynx,2020
+Louisiana,22.8,27.7,25.1,444,Incidence,1319519,Non-Hispanic White,Male,Oral Cavity and Pharynx,2021
+Louisiana,24.5,29.6,27.0,477,Incidence,1304345,Non-Hispanic White,Male,Oral Cavity and Pharynx,2022
+Louisiana,21.8,26.7,24.2,432,Incidence,1295024,Non-Hispanic White,Male,Oral Cavity and Pharynx,2023
+Louisiana,14.2,16.9,15.5,586,Incidence,2713536,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,15.3,16.5,15.8,2951,Incidence,13352554,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019-2023
+Louisiana,13.4,16.0,14.7,546,Incidence,2693689,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,14.9,17.6,16.2,596,Incidence,2673040,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,15.9,18.7,17.3,639,Incidence,2644670,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,14.3,17.0,15.6,584,Incidence,2627619,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,0.8,1.9,1.3,27,Mortality,1381510,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Louisiana,1.3,2.6,1.9,37,Mortality,1345005,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Louisiana,1.6,2.2,1.9,184,Mortality,6623847,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,1.0,2.3,1.6,29,Mortality,1335486,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Louisiana,1.8,3.4,2.5,47,Mortality,1321961,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Louisiana,1.2,2.5,1.8,36,Mortality,1313861,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Louisiana,1.2,2.5,1.7,35,Mortality,1307534,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Louisiana,4.2,6.5,5.2,92,Mortality,1336507,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Louisiana,3.5,5.6,4.5,81,Mortality,1314346,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Louisiana,5.0,6.1,5.5,502,Mortality,6450831,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Louisiana,5.2,7.7,6.4,114,Mortality,1302429,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Louisiana,4.9,7.4,6.0,107,Mortality,1286919,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Louisiana,4.1,6.3,5.1,94,Mortality,1277301,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Louisiana,4.6,7.0,5.7,106,Mortality,1269836,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Louisiana,2.5,3.7,3.1,119,Mortality,2718017,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Louisiana,2.5,3.7,3.1,118,Mortality,2659351,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Louisiana,3.3,3.9,3.6,686,Mortality,13074678,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Louisiana,3.2,4.5,3.8,143,Mortality,2637915,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Louisiana,3.5,4.9,4.1,154,Mortality,2608880,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Louisiana,2.8,4.0,3.3,130,Mortality,2591162,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Louisiana,3.0,4.3,3.6,141,Mortality,2577370,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,5.4,7.9,6.6,127,Incidence,1524377,All Races,Female,Oral Cavity and Pharynx,2019
+Mississippi,0.9,2.0,1.3,28,Mortality,1534587,All Races,Female,Oral Cavity and Pharynx,2019
+Mississippi,6.6,7.7,7.1,696,Incidence,7592530,All Races,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,5.8,8.3,6.9,134,Incidence,1520523,All Races,Female,Oral Cavity and Pharynx,2020
+Mississippi,1.2,2.5,1.7,35,Mortality,1520523,All Races,Female,Oral Cavity and Pharynx,2020
+Mississippi,1.5,2.0,1.7,179,Mortality,7586530,All Races,Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,6.2,8.8,7.5,141,Incidence,1516629,All Races,Female,Oral Cavity and Pharynx,2021
+Mississippi,1.0,2.2,1.5,33,Mortality,1516629,All Races,Female,Oral Cavity and Pharynx,2021
+Mississippi,5.5,7.9,6.6,134,Incidence,1514588,All Races,Female,Oral Cavity and Pharynx,2022
+Mississippi,1.7,3.2,2.4,47,Mortality,1514588,All Races,Female,Oral Cavity and Pharynx,2022
+Mississippi,6.8,9.4,8.0,160,Incidence,1516413,All Races,Female,Oral Cavity and Pharynx,2023
+Mississippi,1.3,2.6,1.8,38,Mortality,1516413,All Races,Female,Oral Cavity and Pharynx,2023
+Mississippi,0.8,1.9,1.2,26,Mortality,1518377,All Races,Female,Oral Cavity and Pharynx,2024
+Mississippi,18.1,22.6,20.3,348,Incidence,1444391,All Races,Male,Oral Cavity and Pharynx,2019
+Mississippi,4.2,6.5,5.3,93,Mortality,1443640,All Races,Male,Oral Cavity and Pharynx,2019
+Mississippi,19.7,21.7,20.7,1794,Incidence,7167094,All Races,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,17.7,22.1,19.8,340,Incidence,1438013,All Races,Male,Oral Cavity and Pharynx,2020
+Mississippi,3.6,5.8,4.6,79,Mortality,1438013,All Races,Male,Oral Cavity and Pharynx,2020
+Mississippi,5.3,6.3,5.8,496,Mortality,7147371,All Races,Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,19.3,23.9,21.5,368,Incidence,1430580,All Races,Male,Oral Cavity and Pharynx,2021
+Mississippi,5.9,8.7,7.2,120,Mortality,1430580,All Races,Male,Oral Cavity and Pharynx,2021
+Mississippi,18.0,22.4,20.1,360,Incidence,1427351,All Races,Male,Oral Cavity and Pharynx,2022
+Mississippi,4.0,6.3,5.0,87,Mortality,1427351,All Races,Male,Oral Cavity and Pharynx,2022
+Mississippi,19.4,24.0,21.6,378,Incidence,1426759,All Races,Male,Oral Cavity and Pharynx,2023
+Mississippi,4.3,6.6,5.4,95,Mortality,1426759,All Races,Male,Oral Cavity and Pharynx,2023
+Mississippi,5.5,8.1,6.7,115,Mortality,1424668,All Races,Male,Oral Cavity and Pharynx,2024
+Mississippi,11.8,14.2,13.0,475,Incidence,2968768,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,2.6,3.8,3.2,121,Mortality,2978227,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,12.9,14.0,13.4,2490,Incidence,14759624,All Races,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,11.7,14.1,12.9,474,Incidence,2958536,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,2.5,3.7,3.0,114,Mortality,2958536,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,3.3,3.9,3.6,675,Mortality,14733901,All Races,Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,12.8,15.3,14.0,509,Incidence,2947209,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,3.4,4.8,4.1,153,Mortality,2947209,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,11.8,14.1,12.9,494,Incidence,2941939,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,3.0,4.3,3.6,134,Mortality,2941939,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,13.0,15.6,14.3,538,Incidence,2943172,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,2.9,4.1,3.4,133,Mortality,2943172,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,3.1,4.4,3.7,141,Mortality,2943045,All Races,Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,51.6446735200,~,~,Mortality,7633,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,50.9610576600,~,~,Mortality,7665,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0653315800,14.5346464700,~,~,Mortality,38986,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,49.7267940400,~,~,Mortality,7707,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Mississippi,0.3244981900,72.4916573500,~,~,Mortality,7782,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,48.2073990500,~,~,Mortality,7867,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,47.2570073100,~,~,Mortality,7965,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,57.9850700500,~,~,Mortality,7150,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,56.7483413000,~,~,Mortality,7191,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Mississippi,0.0571085900,14.4796032000,~,~,Mortality,36296,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,55.2423833600,~,~,Mortality,7216,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,54.0806100100,~,~,Mortality,7279,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,53.2723197700,~,~,Mortality,7309,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Mississippi,0.2485614600,67.5858292200,~,~,Mortality,7301,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,27.1705046600,~,~,Mortality,14783,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,26.7314577500,~,~,Mortality,14856,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,0.2893066200,9.4081596700,~,~,Mortality,75282,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,26.0644336100,~,~,Mortality,14923,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,0.1852088700,39.6091328400,~,~,Mortality,15061,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,25.1530272600,~,~,Mortality,15176,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,0.1193231800,32.1118946600,~,~,Mortality,15266,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,24.2273158500,~,~,Mortality,16974,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,23.8550366900,~,~,Mortality,17046,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0000000000,4.4800118400,~,~,Mortality,91345,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,23.4556668900,~,~,Mortality,17272,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,22.0554541500,~,~,Mortality,18344,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,22.2362562600,~,~,Mortality,18973,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,21.6730542700,~,~,Mortality,19710,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2024
+Mississippi,0.1732303500,41.5707036000,~,~,Mortality,15049,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,28.8486503700,~,~,Mortality,15084,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020
+Mississippi,0.0223326800,6.6693866000,~,~,Mortality,80485,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,28.4565238000,~,~,Mortality,15315,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,27.1758912100,~,~,Mortality,16200,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,26.4037119000,~,~,Mortality,16602,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2023
+Mississippi,0.1011525700,30.6280045100,~,~,Mortality,17284,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2024
+Mississippi,0.0775966000,18.4812294400,~,~,Mortality,32023,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,12.8513815100,~,~,Mortality,32130,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0100644700,2.9674233800,~,~,Mortality,171830,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,12.6377703300,~,~,Mortality,32587,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,11.8656369100,~,~,Mortality,34544,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,11.5780024700,~,~,Mortality,35575,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0457471600,13.6955299900,~,~,Mortality,36994,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,0.1513774100,1.5616835900,~,~,Mortality,592001,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Mississippi,0.7714468500,2.7799242000,~,~,Mortality,587949,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Mississippi,1.1,2.0,1.5,51,Mortality,2924578,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.6083996600,2.7026460300,~,~,Mortality,585739,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Mississippi,1.0946984600,3.6512456000,~,~,Mortality,583280,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Mississippi,0.8943452200,3.1825675700,~,~,Mortality,583518,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Mississippi,0.1839644200,1.5102346400,~,~,Mortality,584092,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Mississippi,4.8,10.0,7.1,35,Mortality,524037,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Mississippi,4.2,9.1,6.3,32,Mortality,522596,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Mississippi,5.7,7.9,6.7,177,Mortality,2584751,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,4.6,9.6,6.7,36,Mortality,518798,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Mississippi,4.3,9.2,6.4,33,Mortality,515701,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Mississippi,5.6,11.1,8.0,41,Mortality,514694,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Mississippi,4.3,9.0,6.4,35,Mortality,512962,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Mississippi,2.3,4.6,3.3,39,Mortality,1116038,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,2.6,4.9,3.6,44,Mortality,1110545,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,3.2,4.3,3.7,228,Mortality,5509329,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,2.7,5.0,3.7,45,Mortality,1104537,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,2.9,5.4,4.0,46,Mortality,1098981,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,3.2,5.8,4.4,53,Mortality,1098212,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,2.2,4.3,3.1,40,Mortality,1097054,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,0.1364775400,24.2879374200,~,~,Mortality,44101,Hispanic,Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,10.7306153800,~,~,Mortality,47559,Hispanic,Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0107533100,2.6395410600,~,~,Mortality,256848,Hispanic,Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,10.3264306100,~,~,Mortality,48754,Hispanic,Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,9.7569431900,~,~,Mortality,50983,Hispanic,Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,9.1368306000,~,~,Mortality,53549,Hispanic,Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0488911600,11.8947099900,~,~,Mortality,56003,Hispanic,Female,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,11.3158335100,~,~,Mortality,55391,Hispanic,Male,Oral Cavity and Pharynx,2019
+Mississippi,0.1340255200,23.2801236000,~,~,Mortality,57765,Hispanic,Male,Oral Cavity and Pharynx,2020
+Mississippi,0.1223732700,4.5409739600,~,~,Mortality,304751,Hispanic,Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,9.9417007300,~,~,Mortality,58080,Hispanic,Male,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,9.3989891400,~,~,Mortality,60908,Hispanic,Male,Oral Cavity and Pharynx,2022
+Mississippi,0.0467337700,11.8475595200,~,~,Mortality,63056,Hispanic,Male,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,8.4323862900,~,~,Mortality,64942,Hispanic,Male,Oral Cavity and Pharynx,2024
+Mississippi,0.0749155300,12.8896293000,~,~,Mortality,99492,Hispanic,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0682847300,11.8037313600,~,~,Mortality,105324,Hispanic,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,0.1468167800,2.5483984200,~,~,Mortality,561599,Hispanic,Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,4.9937754100,~,~,Mortality,106834,Hispanic,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,4.7158618300,~,~,Mortality,111891,Hispanic,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0270569400,6.3005345300,~,~,Mortality,116605,Hispanic,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0222446900,5.6292593700,~,~,Mortality,120945,Hispanic,Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,~,~,~,~,Incidence,46421,Hispanic of any race,Female,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,247266,Hispanic of any race,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,47559,Hispanic of any race,Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,48754,Hispanic of any race,Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,50983,Hispanic of any race,Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,53549,Hispanic of any race,Female,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,57511,Hispanic of any race,Male,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,297320,Hispanic of any race,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,57765,Hispanic of any race,Male,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,58080,Hispanic of any race,Male,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,60908,Hispanic of any race,Male,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,63056,Hispanic of any race,Male,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,103932,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,544586,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,105324,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,106834,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,111891,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,116605,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,931.5839971000,~,~,Mortality,545,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,808.1785173800,~,~,Mortality,579,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0000000000,150.5675681100,~,~,Mortality,3163,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,1374.8840098100,~,~,Mortality,587,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,818.3748587500,~,~,Mortality,621,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,879.5369794900,~,~,Mortality,676,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,851.6779514000,~,~,Mortality,700,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,839.7627167300,~,~,Mortality,514,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,804.2834084500,~,~,Mortality,514,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020
+Mississippi,0.0000000000,155.0818099900,~,~,Mortality,2731,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,758.7201115100,~,~,Mortality,534,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,800.2289845600,~,~,Mortality,551,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,828.9631668500,~,~,Mortality,563,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,825.0523607800,~,~,Mortality,569,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2024
+Mississippi,0.0000000000,411.6056233000,~,~,Mortality,1059,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,0.0000000000,379.4148433000,~,~,Mortality,1093,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,0.0000000000,74.5542381300,~,~,Mortality,5894,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,0.0000000000,394.3849923900,~,~,Mortality,1121,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,0.0000000000,374.8543601600,~,~,Mortality,1172,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,0.0000000000,397.9016421300,~,~,Mortality,1239,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,0.0000000000,388.3391180000,~,~,Mortality,1269,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2024
+Mississippi,~,~,~,~,Incidence,7934,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,40413,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,7997,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,8072,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,8156,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,8254,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,7347,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,37306,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,7429,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,7452,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,7523,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,7555,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,15281,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,77719,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,15426,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,15524,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,15679,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,15809,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,18792,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019
+Mississippi,~,~,~,~,Incidence,98948,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,19058,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,19344,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,20490,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,21264,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,16662,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019
+Mississippi,13.7,35.5,22.7,+,Incidence,87330,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,16836,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,17152,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,18095,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,18585,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2023
+Mississippi,~,~,~,~,Incidence,35454,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,7.3,17.5,11.5,23,Incidence,186278,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,~,~,~,~,Incidence,35894,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,~,~,~,~,Incidence,36496,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,~,~,~,~,Incidence,38585,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,~,~,~,~,Incidence,39849,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,3.8,7.6,5.4,38,Incidence,597165,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019
+Mississippi,4.2,5.8,4.9,170,Incidence,2971609,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,2.8,6.2,4.3,29,Incidence,596065,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2020
+Mississippi,3.0,6.6,4.6,29,Incidence,594042,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2021
+Mississippi,3.6,7.3,5.2,36,Incidence,591913,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2022
+Mississippi,3.6,7.2,5.2,38,Incidence,592424,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2023
+Mississippi,12.5,19.8,15.8,85,Incidence,532403,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019
+Mississippi,13.9,17.0,15.4,425,Incidence,2637333,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,10.7,17.1,13.6,79,Incidence,530500,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2020
+Mississippi,12.0,19.1,15.2,84,Incidence,526921,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2021
+Mississippi,11.0,17.7,14.0,80,Incidence,524088,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2022
+Mississippi,14.3,22.0,17.8,97,Incidence,523421,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2023
+Mississippi,8.3,12.1,10.0,123,Incidence,1129568,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,8.8,10.4,9.5,595,Incidence,5608942,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,6.9,10.3,8.4,108,Incidence,1126565,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,7.6,11.3,9.3,113,Incidence,1120963,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,7.5,11.0,9.1,116,Incidence,1116001,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,8.9,12.7,10.6,135,Incidence,1115845,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,5.7,9.0,7.2,87,Incidence,854065,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019
+Mississippi,7.8,9.3,8.5,519,Incidence,4234294,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,7.0,10.7,8.7,105,Incidence,849844,Non-Hispanic White,Female,Oral Cavity and Pharynx,2020
+Mississippi,7.8,11.7,9.6,112,Incidence,846417,Non-Hispanic White,Female,Oral Cavity and Pharynx,2021
+Mississippi,6.0,9.3,7.5,97,Incidence,843046,Non-Hispanic White,Female,Oral Cavity and Pharynx,2022
+Mississippi,7.9,11.6,9.6,118,Incidence,840922,Non-Hispanic White,Female,Oral Cavity and Pharynx,2023
+Mississippi,19.6,25.4,22.3,253,Incidence,830468,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019
+Mississippi,22.1,24.8,23.4,1333,Incidence,4107805,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019-2023
+Mississippi,20.3,26.3,23.1,257,Incidence,825483,Non-Hispanic White,Male,Oral Cavity and Pharynx,2020
+Mississippi,21.0,27.1,23.9,271,Incidence,820975,Non-Hispanic White,Male,Oral Cavity and Pharynx,2021
+Mississippi,20.7,26.7,23.6,275,Incidence,816737,Non-Hispanic White,Male,Oral Cavity and Pharynx,2022
+Mississippi,21.3,27.3,24.2,277,Incidence,814142,Non-Hispanic White,Male,Oral Cavity and Pharynx,2023
+Mississippi,12.9,16.2,14.5,340,Incidence,1684533,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,14.9,16.4,15.6,1852,Incidence,8342099,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019-2023
+Mississippi,13.9,17.3,15.5,362,Incidence,1675327,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,14.7,18.2,16.4,383,Incidence,1667392,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,13.6,16.9,15.2,372,Incidence,1659783,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,14.8,18.3,16.5,395,Incidence,1655064,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,1.0,2.6,1.7,23,Mortality,855021,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Mississippi,1.2,2.9,1.9,23,Mortality,840854,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Mississippi,1.6,2.3,1.9,126,Mortality,4171155,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,1.1,2.7,1.7,24,Mortality,837129,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Mississippi,1.7,3.5,2.4,33,Mortality,833482,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Mississippi,1.2,2.9,1.9,26,Mortality,831127,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Mississippi,0.9,2.6,1.6,20,Mortality,828563,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Mississippi,3.6,6.3,4.8,57,Mortality,823916,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Mississippi,2.9,5.4,4.0,45,Mortality,816921,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Mississippi,4.9,6.2,5.5,312,Mortality,4042839,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Mississippi,6.0,9.5,7.6,83,Mortality,812206,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Mississippi,3.4,6.1,4.6,53,Mortality,807686,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Mississippi,3.3,5.9,4.4,53,Mortality,804746,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Mississippi,5.3,8.6,6.8,78,Mortality,801280,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Mississippi,2.5,3.9,3.1,80,Mortality,1678937,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Mississippi,2.2,3.7,2.9,68,Mortality,1657775,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Mississippi,3.2,3.9,3.6,438,Mortality,8213994,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Mississippi,3.6,5.4,4.4,107,Mortality,1649335,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Mississippi,2.8,4.3,3.5,86,Mortality,1641168,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Mississippi,2.4,3.9,3.1,79,Mortality,1635873,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Mississippi,3.2,4.8,3.9,98,Mortality,1629843,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,5.4,6.9,6.1,276,Incidence,3493176,All Races,Female,Oral Cavity and Pharynx,2019
+Tennessee,1.2,1.9,1.5,73,Mortality,3498429,All Races,Female,Oral Cavity and Pharynx,2019
+Tennessee,6.5,7.2,6.8,1582,Incidence,17808466,All Races,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,6.2,7.8,6.9,315,Incidence,3525560,All Races,Female,Oral Cavity and Pharynx,2020
+Tennessee,1.3,2.0,1.6,74,Mortality,3525560,All Races,Female,Oral Cavity and Pharynx,2020
+Tennessee,1.5,1.8,1.7,396,Mortality,17997292,All Races,Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,7.0,8.7,7.8,359,Incidence,3548871,All Races,Female,Oral Cavity and Pharynx,2021
+Tennessee,1.3,2.1,1.7,78,Mortality,3548871,All Races,Female,Oral Cavity and Pharynx,2021
+Tennessee,5.5,7.0,6.3,300,Incidence,3598358,All Races,Female,Oral Cavity and Pharynx,2022
+Tennessee,1.2,1.9,1.5,71,Mortality,3598358,All Races,Female,Oral Cavity and Pharynx,2022
+Tennessee,6.2,7.8,7.0,332,Incidence,3642501,All Races,Female,Oral Cavity and Pharynx,2023
+Tennessee,1.3,2.1,1.7,82,Mortality,3642501,All Races,Female,Oral Cavity and Pharynx,2023
+Tennessee,1.5,2.2,1.8,91,Mortality,3682002,All Races,Female,Oral Cavity and Pharynx,2024
+Tennessee,19.2,22.1,20.6,830,Incidence,3370089,All Races,Male,Oral Cavity and Pharynx,2019
+Tennessee,4.3,5.7,5.0,197,Mortality,3331896,All Races,Male,Oral Cavity and Pharynx,2019
+Tennessee,19.2,20.5,19.8,4163,Incidence,17158964,All Races,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,18.3,21.1,19.6,813,Incidence,3402344,All Races,Male,Oral Cavity and Pharynx,2020
+Tennessee,4.3,5.8,5.0,200,Mortality,3402344,All Races,Male,Oral Cavity and Pharynx,2020
+Tennessee,4.7,5.3,5.0,1057,Mortality,17334623,All Races,Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,18.8,21.7,20.2,850,Incidence,3416869,All Races,Male,Oral Cavity and Pharynx,2021
+Tennessee,4.3,5.7,5.0,208,Mortality,3416869,All Races,Male,Oral Cavity and Pharynx,2021
+Tennessee,17.8,20.6,19.2,822,Incidence,3463859,All Races,Male,Oral Cavity and Pharynx,2022
+Tennessee,4.4,5.8,5.1,218,Mortality,3463859,All Races,Male,Oral Cavity and Pharynx,2022
+Tennessee,18.3,21.1,19.7,848,Incidence,3505803,All Races,Male,Oral Cavity and Pharynx,2023
+Tennessee,4.2,5.6,4.9,212,Mortality,3505803,All Races,Male,Oral Cavity and Pharynx,2023
+Tennessee,4.4,5.8,5.0,219,Mortality,3545748,All Races,Male,Oral Cavity and Pharynx,2024
+Tennessee,12.1,13.7,12.9,1106,Incidence,6863265,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,2.7,3.5,3.1,270,Mortality,6830325,All Races,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,12.6,13.3,12.9,5745,Incidence,34967430,All Races,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,12.2,13.7,12.9,1128,Incidence,6927904,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,2.8,3.6,3.2,274,Mortality,6927904,All Races,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,3.0,3.4,3.2,1453,Mortality,35331915,All Races,Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,12.8,14.4,13.6,1209,Incidence,6965740,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,2.8,3.6,3.2,286,Mortality,6965740,All Races,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,11.6,13.1,12.4,1122,Incidence,7062217,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,2.8,3.6,3.2,289,Mortality,7062217,All Races,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,12.2,13.8,13.0,1180,Incidence,7148304,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,2.8,3.5,3.1,294,Mortality,7148304,All Races,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,3.0,3.7,3.3,310,Mortality,7227750,All Races,Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,45.6322198200,~,~,Mortality,9376,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,45.2528831200,~,~,Mortality,9537,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,9.4254390900,~,~,Mortality,49025,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,50.5668434200,~,~,Mortality,9553,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,49.1667079600,~,~,Mortality,9793,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,47.2081461400,~,~,Mortality,10002,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,47.5561554000,~,~,Mortality,10140,"American Indian/Alaska Native, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,43.9862382100,~,~,Mortality,9796,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,43.2210308200,~,~,Mortality,9954,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,8.7553027800,~,~,Mortality,51916,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,48.5241108600,~,~,Mortality,10056,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,44.1447279500,~,~,Mortality,10348,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,43.7427967600,~,~,Mortality,10676,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,43.2317984500,~,~,Mortality,10882,"American Indian/Alaska Native, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,22.3189020500,~,~,Mortality,19172,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,22.0295066800,~,~,Mortality,19491,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,4.5330912400,~,~,Mortality,100941,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,24.7062319600,~,~,Mortality,19609,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,23.1729743700,~,~,Mortality,20141,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,22.6904094000,~,~,Mortality,20678,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,22.6030944700,~,~,Mortality,21022,"American Indian/Alaska Native, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0365869100,8.7068768900,~,~,Mortality,68031,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0579754200,11.0505185200,~,~,Mortality,69185,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020
+Tennessee,0.5466903500,3.4386536800,~,~,Mortality,375238,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.2934726100,9.7094542500,~,~,Mortality,70622,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2021
+Tennessee,0.2792125400,9.1753425100,~,~,Mortality,74719,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,5.1686404900,~,~,Mortality,78240,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0271002700,6.6808592500,~,~,Mortality,82472,"Asian, Non Hispanic",Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,7.7319138200,~,~,Mortality,61261,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2019
+Tennessee,1.7037667300,16.9561569600,~,~,Mortality,63224,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020
+Tennessee,2.1728777300,7.0989029100,~,~,Mortality,344498,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.4214811700,12.9683602900,~,~,Mortality,64789,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2021
+Tennessee,0.0350446200,8.8595186700,~,~,Mortality,68605,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,6.1480383200,~,~,Mortality,71862,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2023
+Tennessee,3.3494906000,20.1752096400,~,~,Mortality,76018,"Asian, Non Hispanic",Male,Oral Cavity and Pharynx,2024
+Tennessee,0.0198211400,4.7416651600,~,~,Mortality,129292,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,1.2616677800,9.8517350100,~,~,Mortality,132409,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,1.6,4.2,2.6,19,Mortality,719736,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.7593004800,7.4726473200,~,~,Mortality,135411,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,0.3697454100,5.7252007800,~,~,Mortality,143324,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,2.7764981400,~,~,Mortality,150102,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,1.8030120300,9.4033101600,~,~,Mortality,158490,"Asian, Non Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,0.4300274400,2.3149478700,~,~,Mortality,602951,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0372938600,1.2608233600,~,~,Mortality,602258,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Tennessee,0.8,1.6,1.1,38,Mortality,3024570,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.8860175500,3.1563274000,~,~,Mortality,602117,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Tennessee,0.3924538900,2.1611845200,~,~,Mortality,604267,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Tennessee,0.4263231800,2.3138124300,~,~,Mortality,606517,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Tennessee,0.6338065700,2.5810497100,~,~,Mortality,609411,"Black, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Tennessee,3.1,7.7,5.1,25,Mortality,538464,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Tennessee,3.5,8.3,5.5,27,Mortality,542430,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Tennessee,3.9,5.8,4.8,124,Mortality,2708788,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,2.6,7.0,4.4,21,Mortality,539365,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Tennessee,2.3,6.2,3.9,21,Mortality,541065,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Tennessee,3.1,7.6,5.0,25,Mortality,541632,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Tennessee,3.5,7.7,5.3,30,Mortality,544296,"Black, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Tennessee,1.8,3.9,2.7,32,Mortality,1141415,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,1.6,3.7,2.5,29,Mortality,1144688,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,2.3,3.1,2.7,162,Mortality,5733358,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,1.9,4.1,2.8,33,Mortality,1141482,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,1.4,3.3,2.2,28,Mortality,1145332,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,1.8,3.8,2.7,32,Mortality,1148149,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,2.2,4.3,3.1,40,Mortality,1153707,"Black, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,3.7427737500,~,~,Mortality,186339,Hispanic,Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0342919500,6.1354560000,~,~,Mortality,228919,Hispanic,Female,Oral Cavity and Pharynx,2020
+Tennessee,0.1413897200,1.8413239500,~,~,Mortality,1254380,Hispanic,Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0275099000,5.1792468500,~,~,Mortality,236454,Hispanic,Female,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,2.5666855700,~,~,Mortality,249194,Hispanic,Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0304875200,5.2717748200,~,~,Mortality,262752,Hispanic,Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,2.1591028500,~,~,Mortality,277061,Hispanic,Female,Oral Cavity and Pharynx,2024
+Tennessee,0.2783019500,8.1824627700,~,~,Mortality,205130,Hispanic,Male,Oral Cavity and Pharynx,2019
+Tennessee,0.0141136900,4.1837952000,~,~,Mortality,252077,Hispanic,Male,Oral Cavity and Pharynx,2020
+Tennessee,0.6360916400,2.3426448500,~,~,Mortality,1366736,Hispanic,Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0149382700,4.0621740900,~,~,Mortality,258261,Hispanic,Male,Oral Cavity and Pharynx,2021
+Tennessee,0.2445082700,4.4659563000,~,~,Mortality,270484,Hispanic,Male,Oral Cavity and Pharynx,2022
+Tennessee,0.1505828200,5.3461408000,~,~,Mortality,285072,Hispanic,Male,Oral Cavity and Pharynx,2023
+Tennessee,0.7206791600,5.6525999900,~,~,Mortality,300842,Hispanic,Male,Oral Cavity and Pharynx,2024
+Tennessee,0.1379252800,3.9787692200,~,~,Mortality,391469,Hispanic,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0965815600,3.8879929000,~,~,Mortality,480996,Hispanic,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,0.5486311100,1.7953875500,~,~,Mortality,2621116,Hispanic,Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0916963600,3.0641428900,~,~,Mortality,494715,Hispanic,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,0.1289066000,2.2364478000,~,~,Mortality,519678,Hispanic,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,0.2487035200,3.8319668400,~,~,Mortality,547824,Hispanic,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,0.3843845700,2.9167946700,~,~,Mortality,577903,Hispanic,Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,~,~,~,~,Incidence,218441,Hispanic of any race,Female,Oral Cavity and Pharynx,2019
+Tennessee,2.4,5.6,3.8,27,Incidence,1195760,Hispanic of any race,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,228919,Hispanic of any race,Female,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,236454,Hispanic of any race,Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,249194,Hispanic of any race,Female,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,262752,Hispanic of any race,Female,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,241917,Hispanic of any race,Male,Oral Cavity and Pharynx,2019
+Tennessee,3.3,6.5,4.7,43,Incidence,1307811,Hispanic of any race,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,252077,Hispanic of any race,Male,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,258261,Hispanic of any race,Male,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,270484,Hispanic of any race,Male,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,285072,Hispanic of any race,Male,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,460358,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,3.3,5.6,4.3,70,Incidence,2503571,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,480996,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,494715,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,519678,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,3.2,9.4,5.7,18,Incidence,547824,Hispanic of any race,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,247.7520870200,~,~,Mortality,1869,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,233.8063409300,~,~,Mortality,1913,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,40.3895498500,~,~,Mortality,10404,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,217.0122058500,~,~,Mortality,1979,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,213.3804586200,~,~,Mortality,2076,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,199.1947566800,~,~,Mortality,2141,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,189.5151311600,~,~,Mortality,2295,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Female,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,261.1068005300,~,~,Mortality,1913,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,252.2293056700,~,~,Mortality,1946,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,42.3331007600,~,~,Mortality,10625,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,241.2548550000,~,~,Mortality,2021,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,213.3216274000,~,~,Mortality,2140,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,196.5508697800,~,~,Mortality,2205,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,186.5117935700,~,~,Mortality,2313,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male,Oral Cavity and Pharynx,2024
+Tennessee,0.0000000000,123.9795680000,~,~,Mortality,3782,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,0.0000000000,120.0266707600,~,~,Mortality,3859,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,0.0000000000,20.4080347800,~,~,Mortality,21029,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,0.0000000000,112.7486063700,~,~,Mortality,4000,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,0.0000000000,104.2208563500,~,~,Mortality,4216,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,0.0000000000,97.1642394700,~,~,Mortality,4346,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,0.0000000000,92.0272301200,~,~,Mortality,4608,"Native Hawaiinn or other Pacific Islander, Non- Hispani",Male and Female,Oral Cavity and Pharynx,2024
+Tennessee,~,~,~,~,Incidence,10103,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019
+Tennessee,~,~,~,~,Incidence,52644,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,10388,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,10452,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,10727,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,10974,Non-Hispanic American Indian/Alaska Native,Female,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,10466,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019
+Tennessee,~,~,~,~,Incidence,54927,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,10762,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,10885,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,11199,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,11615,Non-Hispanic American Indian/Alaska Native,Male,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,20569,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,~,~,~,~,Incidence,107571,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,21150,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,21337,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,21926,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,22589,Non-Hispanic American Indian/Alaska Native,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,74742,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019
+Tennessee,3.9,8.9,6.0,26,Incidence,399113,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,76533,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,78298,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,82852,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,86688,Non-Hispanic Asian/Pacific Islander,Female,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,68447,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019
+Tennessee,7.6,15.9,11.2,35,Incidence,368060,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,70420,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2020
+Tennessee,~,~,~,~,Incidence,72327,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,76585,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,80281,Non-Hispanic Asian/Pacific Islander,Male,Oral Cavity and Pharynx,2023
+Tennessee,~,~,~,~,Incidence,143189,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,6.3,10.7,8.3,61,Incidence,767173,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,~,~,~,~,Incidence,146953,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,6.6,19.0,11.6,17,Incidence,150625,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,~,~,~,~,Incidence,159437,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,~,~,~,~,Incidence,166969,Non-Hispanic Asian/Pacific Islander,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,1.3,3.9,2.3,16,Incidence,619821,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019
+Tennessee,3.5,4.9,4.1,138,Incidence,3128185,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,3.5,7.3,5.1,33,Incidence,624295,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2020
+Tennessee,3.3,7.0,4.9,32,Incidence,624930,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2021
+Tennessee,2.7,6.0,4.1,28,Incidence,628005,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2022
+Tennessee,2.8,6.2,4.3,29,Incidence,631134,Non-Hispanic Black,Female,Oral Cavity and Pharynx,2023
+Tennessee,13.2,21.6,17.1,82,Incidence,560613,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019
+Tennessee,12.4,15.5,13.9,370,Incidence,2817965,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,10.9,18.0,14.2,74,Incidence,564304,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2020
+Tennessee,10.0,16.5,12.9,73,Incidence,562133,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2021
+Tennessee,9.8,16.7,13.0,67,Incidence,564763,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2022
+Tennessee,10.1,16.5,13.0,74,Incidence,566152,Non-Hispanic Black,Male,Oral Cavity and Pharynx,2023
+Tennessee,6.8,10.4,8.5,98,Incidence,1180434,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,7.6,9.1,8.3,508,Incidence,5946150,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,7.4,11.1,9.1,107,Incidence,1188599,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,6.8,10.3,8.4,105,Incidence,1187063,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,6.3,9.6,7.8,95,Incidence,1192768,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,6.5,9.9,8.1,103,Incidence,1197286,Non-Hispanic Black,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,5.8,7.6,6.6,244,Incidence,2570069,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019
+Tennessee,6.9,7.7,7.3,1380,Incidence,13032764,Non-Hispanic White,Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,6.4,8.2,7.3,272,Incidence,2585425,Non-Hispanic White,Female,Oral Cavity and Pharynx,2020
+Tennessee,7.4,9.3,8.3,310,Incidence,2598737,Non-Hispanic White,Female,Oral Cavity and Pharynx,2021
+Tennessee,6.0,7.7,6.8,262,Incidence,2627580,Non-Hispanic White,Female,Oral Cavity and Pharynx,2022
+Tennessee,6.7,8.6,7.6,292,Incidence,2650953,Non-Hispanic White,Female,Oral Cavity and Pharynx,2023
+Tennessee,20.2,23.5,21.8,729,Incidence,2488646,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019
+Tennessee,20.7,22.2,21.4,3692,Incidence,12610201,Non-Hispanic White,Male,Oral Cavity and Pharynx,2019-2023
+Tennessee,19.4,22.6,20.9,715,Incidence,2504781,Non-Hispanic White,Male,Oral Cavity and Pharynx,2020
+Tennessee,20.3,23.6,21.9,756,Incidence,2513263,Non-Hispanic White,Male,Oral Cavity and Pharynx,2021
+Tennessee,19.5,22.7,21.0,740,Incidence,2540828,Non-Hispanic White,Male,Oral Cavity and Pharynx,2022
+Tennessee,19.9,23.1,21.4,752,Incidence,2562683,Non-Hispanic White,Male,Oral Cavity and Pharynx,2023
+Tennessee,12.9,14.8,13.8,973,Incidence,5058715,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,13.6,14.4,14.0,5072,Incidence,25642965,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2019-2023
+Tennessee,12.9,14.7,13.8,987,Incidence,5090206,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,13.9,15.7,14.8,1066,Incidence,5112000,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,12.8,14.5,13.6,1002,Incidence,5168408,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,13.3,15.1,14.2,1044,Incidence,5213636,Non-Hispanic White,Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,1.2,2.0,1.6,65,Mortality,2566539,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2019
+Tennessee,1.4,2.3,1.8,70,Mortality,2548267,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020
+Tennessee,1.6,2.0,1.8,348,Mortality,12929926,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,1.3,2.2,1.7,63,Mortality,2560239,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2021
+Tennessee,1.2,2.1,1.6,62,Mortality,2587460,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2022
+Tennessee,1.4,2.4,1.9,74,Mortality,2609355,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2023
+Tennessee,1.5,2.5,2.0,79,Mortality,2624605,"White, Non-Hispanic",Female,Oral Cavity and Pharynx,2024
+Tennessee,4.3,6.0,5.1,168,Mortality,2454374,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2019
+Tennessee,4.3,6.0,5.1,167,Mortality,2469346,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020
+Tennessee,4.9,5.6,5.2,905,Mortality,12508298,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2020-2024
+Tennessee,4.5,6.2,5.3,183,Mortality,2476462,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2021
+Tennessee,4.7,6.3,5.4,192,Mortality,2502433,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2022
+Tennessee,4.4,6.0,5.2,185,Mortality,2522805,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2023
+Tennessee,4.3,5.9,5.0,178,Mortality,2537252,"White, Non-Hispanic",Male,Oral Cavity and Pharynx,2024
+Tennessee,2.8,3.7,3.2,233,Mortality,5020913,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2019
+Tennessee,2.9,3.8,3.3,237,Mortality,5017613,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020
+Tennessee,3.2,3.6,3.4,1253,Mortality,25438224,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2020-2024
+Tennessee,2.9,3.8,3.4,246,Mortality,5036701,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2021
+Tennessee,3.0,3.8,3.4,254,Mortality,5089893,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2022
+Tennessee,3.0,3.9,3.4,259,Mortality,5132160,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2023
+Tennessee,3.0,3.9,3.4,257,Mortality,5161857,"White, Non-Hispanic",Male and Female,Oral Cavity and Pharynx,2024
