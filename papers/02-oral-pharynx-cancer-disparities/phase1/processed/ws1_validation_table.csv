@@ -1,0 +1,22 @@
+item,draft_v3,validated,source,status,note
+"Black NH incidence per 100,000 (2019-2023)",9.5,9.5 (8.8-10.4),SCP live; USCS identical,reproduced,
+"White NH incidence per 100,000 (2019-2023)",15.6,15.6 (14.9-16.4),SCP live; USCS identical,reproduced,
+"Black NH mortality per 100,000 (2020-2024)",3.7,3.7 (3.2-4.2) SCP; 3.7 (3.2-4.3) USCS,SCP live; USCS,reproduced,USCS upper CI 4.3 vs SCP 4.2
+"White NH mortality per 100,000 (2020-2024)",3.5,3.5 (3.2-3.9) SCP; 3.6 (3.2-3.9) USCS,SCP live; USCS,reproduced in SCP; differs in USCS,SCP uses 20 age groups for deaths; USCS uses 19 (see report)
+Black NH cases 2019-2023,about 595,"595 (exact, USCS)",USCS BYAREA.TXT,exact count obtained,draft value is an approximation that rounds to the exact count
+White NH cases 2019-2023,"about 1,850","1852 (exact, USCS)",USCS BYAREA.TXT,exact count obtained,draft value is an approximation that rounds to the exact count
+Black NH deaths 2020-2024,about 230,"228 (exact, USCS)",USCS BYAREA.TXT,exact count obtained,draft value is an approximation that rounds to the exact count
+White NH deaths 2020-2024,about 440,"438 (exact, USCS)",USCS BYAREA.TXT,exact count obtained,draft value is an approximation that rounds to the exact count
+Late-stage cases (Black; White),"about 435 of 595; about 1,200 of 1,850",435; 1200 (SCP x5); exact [PENDING],SCP live,reproduced (approximate); exact count not public in bulk files,
+Incidence RR (Black/White),0.61 (0.55-0.67),0.61 (0.55-0.67) SCP; 0.61 (0.55-0.67) USCS,SCP live; USCS,reproduced,
+Mortality RR (Black/White),1.06 (0.89-1.25),1.06 (0.89-1.25) SCP; 1.03 (0.86-1.23) USCS,SCP live; USCS,reproduced; USCS gives 1.03,
+M:I Black; White,0.39; 0.22,0.39; 0.22 (SCP); 0.39; 0.23 (USCS),SCP live; USCS,reproduced in SCP; White 0.23 in USCS,
+M:I men Black; White,0.44; 0.24,0.44; 0.24,USCS (male rates equal repository SCP values),reproduced,
+Ratio of late-stage shares,1.13 (1.06-1.20),1.13 (1.06-1.20),SCP live counts x5,reproduced,denominator includes unknown stage
+Late-stage share Black; White,73.1%; 64.8%,73.1%; 64.8%,SCP live,reproduced,
+Same-year comparison (2019-2023 single years),n/a (draft uses 2019-2023 incidence vs 2020-2024 mortality),Black M:I 0.33-0.44 vs White 0.19-0.27 by year,USCS single years,new check,
+"Spearman rho, Dentists per 10,000 (AHRF 2023) vs late-stage share",-0.51 (-0.74 to -0.19),"-0.51 (-0.74 to -0.19), n = 34",SCP live late-stage share; repository AHRF/CHR covariates,reproduced,
+"Spearman rho, Primary care physicians per 100,000 (CHR) vs late-stage share",-0.45 (-0.70 to -0.12),"-0.45 (-0.70 to -0.12), n = 34",SCP live late-stage share; repository AHRF/CHR covariates,reproduced,
+Counties with published incidence; late-stage share,54; 34,54; 34,SCP live,reproduced,
+Median county incidence nonmetro vs metro,14.6 vs 13.9,14.6 vs 13.9,SCP live + repository RUCC,reproduced,
+Count-weighted nonmetro difference,1.10 (-0.36 to 2.56),1.10 (-0.36 to 2.56),SCP live + repository RUCC,reproduced,
