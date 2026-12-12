@@ -2,7 +2,7 @@
 
 Prepared 2026-12-12 for Jake Harthcock. **Draft. Nothing has been entered or submitted; no account was created or used.** Jake enters, saves, checks the portal's own character counter and submits himself, by **Wednesday, December 16, 2026, 10:59 PM CT** (11:59 PM ET). Field list follows the independent reviewer's readiness checklist from the official 2027 Call for Science guidelines; exact portal wording and order are unverified until Jake opens the portal. Paste each block as plain text (no bold, no Markdown).
 
-Count for the four sections (measured by `scripts/c03_count_abstract.py` on `reports/abstract-aao-v4.md`): **1,710 characters without headings, 1,755 with headings** (limit 1,800; whether spaces or headings count is not stated publicly). Title: 14 words (limit 15). No em dashes.
+Count for the four sections (revised after the independent reviewer's final check; measured by `scripts/c03_count_abstract.py` on `reports/abstract-aao-v4.md`): **1,650 characters without headings, 1,695 with headings** (limit 1,800; whether spaces or headings count is not stated publicly). Title: 14 words (limit 15). No em dashes.
 
 ## Category and track
 - Education format: **Scientific Poster Presentation**
@@ -16,13 +16,13 @@ Racial Disparity in Oral Cavity and Pharynx Cancer Mortality: Mississippi Versus
 Nationally, Black Americans have lower oral cavity and pharynx cancer mortality than White Americans. We asked whether Mississippi shows the same pattern.
 
 ## Methods
-Ecological study of public aggregate data on Black and White non-Hispanic residents of Mississippi, the US, and 4 bordering states, 2019–2023: age-adjusted mortality (CDC WONDER), incidence, and late-stage (regional or distant) diagnosis (State Cancer Profiles). The primary outcome was the ratio of Black/White mortality rate ratios (RRs), Mississippi vs the US excluding Mississippi; states were secondary (Holm correction). This hierarchy was set after reviewing preliminary results (Bonferroni correction, 20 tests).
+Ecological study of public aggregate data on Black and White non-Hispanic residents of Mississippi, the US, and 4 bordering states, 2019–2023: age-adjusted mortality (CDC WONDER), incidence, and late-stage (regional or distant) diagnosis (State Cancer Profiles). The primary outcome was the ratio of Black/White mortality rate ratios (RRs), Mississippi vs the US excluding Mississippi; states were secondary (Holm correction). This hierarchy was set after preliminary results, which used a 20-test Bonferroni correction (Bonferroni-20).
 
 ## Results
-In Mississippi, incidence was lower in Black than White residents (9.5 vs 15.6 per 100,000; RR, 0.61; 95% CI, 0.55–0.67), but the mortality RR was 1.12 (0.95–1.32). Elsewhere in the US it was 0.83 (0.80–0.85), so the ratio of RRs was 1.35 (1.14–1.60; P<.001; Bonferroni-20 P=.009); 1.34 (1.13–1.59) versus the whole US. The ratio of incidence RRs versus the US was 0.99 (0.90–1.09). A larger share of Black than White cases were late stage (73.1% vs 64.8% of cases, unstaged included), but the late-stage incidence rate was lower (RR, 0.69; 0.62–0.77). Mississippi's mortality RR exceeded Alabama's (0.70; ratio of RRs, 1.60; Holm P<.001) and Tennessee's (0.78; 1.44; Holm P=.009; Bonferroni-20 P=.06); Louisiana (1.12) and Arkansas (1.10) ratios were not significant (Holm P=.64).
+In Mississippi, incidence was lower in Black than White residents (9.5 vs 15.6 per 100,000; RR, 0.61; 95% CI, 0.55–0.67), but the mortality RR was 1.12 (0.95–1.32). Elsewhere in the US it was 0.83 (0.80–0.85), so the ratio of RRs was 1.35 (1.14–1.60; P<.001; Bonferroni-20 P=.009). The ratio of incidence RRs versus the US was 0.99 (0.90–1.09). Late stage made up 73.1% of Black and 64.8% of White cases (unstaged included), but the late-stage incidence RR was 0.69 (0.62–0.77). Mississippi's mortality RR exceeded Alabama's (0.70; ratio of RRs, 1.60; Holm P<.001) and Tennessee's (0.78; 1.44; Holm P=.009; Bonferroni-20 P=.06); Louisiana (1.12) and Arkansas (1.10) ratios were not significant (Holm P=.64).
 
 ## Conclusions
-Mississippi's Black/White mortality RR exceeded the national RR. Causes cannot be inferred; stage, treatment, and access merit study. Limitations: bridged-race incidence vs single-race mortality, 2020 COVID-19 disruption of diagnoses, and approximate CIs.
+Mississippi's Black/White mortality RR exceeded the national RR but did not differ significantly from 1. Causes cannot be inferred. Limitations: bridged-race incidence vs single-race mortality, 2020 COVID-19 disruption of diagnoses, and approximate CIs.
 
 ## Study type and database fields
 - Study type: **Database Study**
@@ -56,4 +56,7 @@ Draft: The study examines a racial disparity in cancer mortality using populatio
 ## Before Submit (Jake)
 - Confirm the work is not published or under journal review. Once submitted, the abstract is embargoed.
 - AI-use disclosure: AI tools helped draft and check this text. Follow any AAO-HNSF or journal policy on disclosing AI assistance, and confirm the portal does not ask. [PENDING: Jake to check policy]
-- Check the portal counter; if headings count, the abstract is still under 1,800 (1,755).
+- Check the portal counter; if headings count, the abstract is still under 1,800 (1,695).
+
+## Identity check
+Each block above (title and four sections) is taken directly from `abstract-aao-v4.md` and checked byte-for-byte by script after generation.

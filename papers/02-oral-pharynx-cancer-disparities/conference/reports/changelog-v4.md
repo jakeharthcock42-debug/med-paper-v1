@@ -46,3 +46,22 @@ O3 (name single race in Methods) was not applied to the AAO-HNSF text for space;
 | `reports/aao-submission-fields-v4.md` (new) | Copy-ready portal fields; author, affiliation, disclosure, track and gap items [PENDING] |
 | `reports/submission-readiness-checklist-v4.md` (new) | Readiness checklist updated with v4 status and §9 results |
 | `../README.md` (paper README) | Next actions only |
+
+## Revisions after the independent reviewer's final check (Jake's typed approval, 3:57 PM CT, December 12, 2026)
+
+Source: `AAO-HNSF_v4_final_check.md` (reviewer; conditional pass; required F1–F5 plus Bonferroni wording). **No number changed.** The backup abstract is unchanged (479 words). Mortality rates 3.8 vs 3.4 stay out of the AAO abstract and stay in the backup, as Jake and the reviewer agreed.
+
+| # | File | Change | Reason |
+|---|---|---|---|
+| F1 | `reports/aao-submission-fields-v4.md` | Regenerated the title and four sections from the final `abstract-aao-v4.md`; counts updated to 1,650 without headings / 1,695 with (were 1,710 / 1,755; Conclusions no longer said "approximate CIs" in the earlier version); added a byte-for-byte identity check | Fields file was stale against the abstract |
+| F2 | `reports/abstract-aao-v4.md` Conclusions | "Mississippi's Black/White mortality RR exceeded the national RR." became "...exceeded the national RR but did not differ significantly from 1." | Gives the negative finding equal weight; avoids a reading of higher Black mortality within Mississippi |
+| F2 | `reports/submission-readiness-checklist-v4.md` | The §9 "Venue instructions followed" row now says the Conclusions state the nonsignificant finding | The earlier claim was not true of v4 before F2 |
+| F3 (E1) | AAO Results | Dropped "; 1.34 (1.13–1.59) versus the whole US" | Margin; sensitivity result stays in the backup |
+| F3 (E2) | AAO Results | "A larger share of Black than White cases were late stage (73.1% vs 64.8% of cases, unstaged included), but the late-stage incidence rate was lower (RR, 0.69; 0.62–0.77)." became "Late stage made up 73.1% of Black and 64.8% of White cases (unstaged included), but the late-stage incidence RR was 0.69 (0.62–0.77)." | Margin; still at case level |
+| F3 (E3) | AAO Conclusions | Dropped "stage, treatment, and access merit study" | Margin; clause stays in the backup and mentor briefing |
+| F3 (E4) | AAO Conclusions | "approximate confidence intervals" became "approximate CIs" ("95% CI" appears in Results) | Margin |
+| Bonferroni | AAO Methods | "This hierarchy was set after reviewing preliminary results (Bonferroni correction, 20 tests)." became "This hierarchy was set after preliminary results, which used a 20-test Bonferroni correction (Bonferroni-20)." | Defines Bonferroni-20 and makes the post-hoc hierarchy clear. The backup keeps its own full Methods wording, which already spells out Bonferroni-20 |
+| F4 | `reports/hro-determination-request-v4.md` | "The information is openly available to anyone without restriction" became "The information is publicly available (CDC WONDER after a click-through acceptance of its data use terms)" | Consistent with the WONDER click-through wording |
+| F5 | `reports/mentor-briefing-v4.md` | "is not below 1" became "is not significantly below 1" | The CI (0.95–1.32) includes values below 1 |
+| - | `reports/final_results_table_v4.md` | Row for 1.34 marked backup only | Matches the AAO text |
+| - | Counts | 1,727 without labels / 1,772 with (266 words) became 1,650 / 1,695 (256 words); title 14 words | Margin: 150 without labels, 105 with labels under 1,800 |

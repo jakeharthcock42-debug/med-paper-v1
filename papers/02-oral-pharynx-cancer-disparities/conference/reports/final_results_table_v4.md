@@ -17,7 +17,7 @@ Data checks: MS + US excl. MS deaths = US deaths (Black 227 + 5,227 = 5,454; Whi
 | US Black/White mortality RR (5,454 / 44,588 deaths) | 0.8357 | 0.812–0.860 | <0.000001 |  |  | not shown | processed/wonder_mortality_2019_2023.csv:19 |
 | **PRIMARY: MS / US excl. MS ratio of RRs** | 1.3544 | 1.143–1.605 | 0.00045 |  | 0.0091 | 1.35 (1.14–1.60); P<.001; Bonferroni-20 P=.009 | processed/wonder_mortality_2019_2023.csv:23 |
 | Check: primary with SEs from WONDER CI widths | 1.3544 | 1.138–1.612 | 0.00063 |  |  | not shown | processed/wonder_mortality_2019_2023.csv:24 |
-| Sensitivity: MS / all-US ratio of RRs | 1.3399 | 1.131–1.587 | 0.00072 |  | 0.0143 | 1.34 (1.13–1.59) | processed/wonder_mortality_2019_2023.csv:25 |
+| Sensitivity: MS / all-US ratio of RRs | 1.3399 | 1.131–1.587 | 0.00072 |  | 0.0143 | 1.34 (1.13–1.59), backup only (dropped from AAO v4 after the final-check trim) | processed/wonder_mortality_2019_2023.csv:25 |
 | AL Black/White mortality RR | 0.6982 | 0.590–0.826 | 2.8e-05 |  |  | 0.70 | processed/wonder_mortality_2019_2023.csv:7 |
 | MS / AL ratio of RRs | 1.6037 | 1.265–2.032 | 9.3e-05 | 0.0004 | 0.0019 | 1.60 (1.27–2.03 backup); Holm P<.001 | processed/wonder_mortality_2019_2023.csv:27 |
 | TN Black/White mortality RR | 0.7757 | 0.651–0.924 | 0.0044 |  |  | 0.78 | processed/wonder_mortality_2019_2023.csv:16 |
