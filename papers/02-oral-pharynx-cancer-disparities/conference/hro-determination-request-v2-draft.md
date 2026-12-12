@@ -1,0 +1,42 @@
+# DRAFT: Request for a Not Human Subjects Research determination
+
+**Status:** draft v2 (2026-12-12) for Jake Harthcock's review. Not sent. v1 (`hro-determination-request-draft.md`) is unchanged. v2 adds CDC WONDER as a mortality source and notes that CDC WONDER asks users to agree to its data use restrictions. Fill every [PENDING] field, check it against the current UMMC Human Research Office (HRO) form and instructions, and have the faculty mentor review it before submission. The HRO may require its own form or system (for example, an online submission portal); this text is meant to be pasted into that form.
+
+**To:** University of Mississippi Medical Center, Human Research Office [PENDING: confirm the current submission route and form]
+**From:** Jake Harthcock, medical student, School of Medicine [PENDING: student ID and contact email]
+**Faculty mentor / responsible investigator:** [PENDING: name, title, department, email]
+**Date:** [PENDING]
+
+## Project title
+Racial Disparity in Oral Cavity and Pharynx Cancer Mortality: Mississippi Versus the United States (ecological analysis of public aggregate data)
+
+## Request
+I request a determination that this project is not human subjects research under 45 CFR 46.102, so that IRB review is not required. [PENDING: confirm whether the HRO also wants a determination for any related manuscript or for the exploratory county analyses, which use the same kind of data.]
+
+## Description
+- **Purpose:** describe Black/White differences in oral cavity and pharynx cancer incidence, stage at diagnosis and mortality in Mississippi, and compare the Mississippi pattern with the US and neighboring states, for a conference abstract and possibly a manuscript.
+- **Design:** ecological (population-level) analysis of published rates and counts. No intervention, no interaction with anyone, and no contact with patients, providers or registries.
+- **Data sources (all publicly downloadable without login, application or data use agreement):**
+  - National Cancer Institute and CDC State Cancer Profiles (statecancerprofiles.cancer.gov): age-adjusted rates and average annual counts by state, county, race and stage group.
+  - CDC/NCI U.S. Cancer Statistics public ASCII data tables (cdc.gov): rates, counts and populations by state, year, race and age group.
+  - CDC WONDER, Underlying Cause of Death (wonder.cdc.gov): age-adjusted mortality rates, death counts and populations by state, race and Hispanic origin. Public aggregate tables. CDC WONDER asks users to agree to its data use restrictions, which include not linking records to identify individuals; the project uses only the aggregate tables. [PENDING: confirm how the mentor wants this described]
+  - HRSA Area Health Resources Files, County Health Rankings, USDA Rural-Urban Continuum Codes and CDC PLACES: county-level aggregate measures (used only in exploratory county analyses).
+  - PubMed (literature search only).
+- **Nature of the data:** aggregate statistics only (rates, counts and populations for groups such as all Black non-Hispanic residents of a state over 5 years). The publishers suppress small cells before release (State Cancer Profiles and U.S. Cancer Statistics: fewer than 16 cases; CDC WONDER: 0–9 deaths). There are no individual records, identifiers, dates of birth or diagnosis, addresses or codes that could be linked to individuals. The project does not use UMMC records, Mississippi Cancer Registry case-level data, or any data obtained through a data use agreement.
+- **Linkage:** the public aggregate tables are merged only by geographic codes (state and county FIPS). No attempt will be made to identify any individual, and no individual-level data are created.
+- **Reporting:** results are reported as aggregate rates, ratios and counts. Any count under 11 would be reported as "<11 (suppressed)" (project rule), although the public sources already suppress counts under 16.
+
+## Why this is not human subjects research (45 CFR 46.102)
+1. **No living individuals are the subject.** 45 CFR 46.102(e)(1) defines a human subject as a living individual about whom an investigator obtains information or biospecimens through intervention or interaction, or obtains, uses, studies, analyzes or generates identifiable private information or identifiable biospecimens. This project does neither: there is no intervention or interaction, and the data are published aggregate statistics about populations, not information about individuals.
+2. **No identifiable private information.** Under 46.102(e)(4)–(5), private information must be individually identifiable to make someone a human subject. The data are de-identified aggregates published for public use, with small-cell suppression applied by the publishers. The identity of any individual cannot be readily ascertained or associated with the data.
+3. **Publicly available data.** The information is openly available to anyone without restriction, and much of the data concerns decedents (mortality), who are not living individuals under the regulation.
+
+Because the project does not involve human subjects as defined at 45 CFR 46.102(e), it does not meet the regulatory definition requiring IRB review, regardless of whether it meets the definition of research at 46.102(l). [PENDING: the faculty mentor should confirm this reasoning matches UMMC HRO policy and any institutional rules for student projects.]
+
+## Attachments [PENDING]
+- Data source list with URLs and retrieval dates (`papers/02-oral-pharynx-cancer-disparities/phase1/README.md`, `conference/README.md`).
+- Draft abstract (if the HRO requests it).
+
+## Signatures [PENDING]
+Student: ____________________  Date: ________
+Faculty mentor: ____________________  Date: ________
