@@ -1,0 +1,45 @@
+EVENT_TYPE,YEAR,SITE,race,COUNT,AGE_ADJUSTED_RATE,AGE_ADJUSTED_CI_LOWER,AGE_ADJUSTED_CI_UPPER
+Mortality,2020-2024,Floor of Mouth,Black NH,53,0.0,0.0,0.0
+Mortality,2020-2024,Gum and Other Mouth,Black NH,659,0.3,0.3,0.3
+Mortality,2020-2024,Hypopharynx,Black NH,348,0.2,0.1,0.2
+Mortality,2020-2024,Lip,Black NH,~,~,~,~
+Mortality,2020-2024,Nasopharynx,Black NH,466,0.2,0.2,0.2
+Mortality,2020-2024,Oral Cavity and Pharynx,Black NH,5493,2.4,2.4,2.5
+Mortality,2020-2024,Oropharynx,Black NH,980,0.4,0.4,0.5
+Mortality,2020-2024,Other Oral Cavity and Pharynx,Black NH,988,0.4,0.4,0.5
+Mortality,2020-2024,Salivary Gland,Black NH,477,0.2,0.2,0.2
+Mortality,2020-2024,Tongue,Black NH,994,0.4,0.4,0.5
+Mortality,2020-2024,Tonsil,Black NH,516,0.2,0.2,0.2
+Incidence,2019-2023,Floor of Mouth,Black NH,816,0.3,0.3,0.4
+Incidence,2019-2023,Gum and Other Mouth,Black NH,2731,1.2,1.2,1.3
+Incidence,2019-2023,Hypopharynx,Black NH,1484,0.6,0.6,0.7
+Incidence,2019-2023,Lip,Black NH,161,0.1,0.1,0.1
+Incidence,2019-2023,Nasopharynx,Black NH,1471,0.6,0.6,0.7
+Incidence,2019-2023,Oral Cavity and Pharynx,Black NH,19663,8.5,8.4,8.6
+Incidence,2019-2023,Oropharynx,Black NH,1862,0.8,0.7,0.8
+Incidence,2019-2023,Other Oral Cavity and Pharynx,Black NH,370,0.2,0.1,0.2
+Incidence,2019-2023,Salivary Gland,Black NH,2763,1.2,1.2,1.3
+Incidence,2019-2023,Tongue,Black NH,4525,1.9,1.9,2.0
+Incidence,2019-2023,Tonsil,Black NH,3480,1.5,1.4,1.5
+Incidence,2019-2023,Floor of Mouth,White NH,7467,0.5,0.5,0.5
+Incidence,2019-2023,Gum and Other Mouth,White NH,27240,1.8,1.8,1.8
+Incidence,2019-2023,Hypopharynx,White NH,8317,0.5,0.5,0.5
+Incidence,2019-2023,Lip,White NH,8020,0.5,0.5,0.5
+Incidence,2019-2023,Nasopharynx,White NH,4837,0.4,0.3,0.4
+Incidence,2019-2023,Oral Cavity and Pharynx,White NH,205521,13.8,13.8,13.9
+Incidence,2019-2023,Oropharynx,White NH,15933,1.1,1.0,1.1
+Incidence,2019-2023,Other Oral Cavity and Pharynx,White NH,2456,0.2,0.2,0.2
+Incidence,2019-2023,Salivary Gland,White NH,18983,1.3,1.3,1.4
+Incidence,2019-2023,Tongue,White NH,70848,4.7,4.7,4.8
+Incidence,2019-2023,Tonsil,White NH,41420,2.8,2.8,2.9
+Mortality,2020-2024,Floor of Mouth,White NH,445,0.0,0.0,0.0
+Mortality,2020-2024,Gum and Other Mouth,White NH,7013,0.5,0.4,0.5
+Mortality,2020-2024,Hypopharynx,White NH,1802,0.1,0.1,0.1
+Mortality,2020-2024,Lip,White NH,377,0.0,0.0,0.0
+Mortality,2020-2024,Nasopharynx,White NH,1863,0.1,0.1,0.1
+Mortality,2020-2024,Oral Cavity and Pharynx,White NH,46151,3.0,2.9,3.0
+Mortality,2020-2024,Oropharynx,White NH,6746,0.4,0.4,0.4
+Mortality,2020-2024,Other Oral Cavity and Pharynx,White NH,5523,0.3,0.3,0.4
+Mortality,2020-2024,Salivary Gland,White NH,4469,0.3,0.3,0.3
+Mortality,2020-2024,Tongue,White NH,12815,0.8,0.8,0.8
+Mortality,2020-2024,Tonsil,White NH,5098,0.3,0.3,0.3
