@@ -13,10 +13,21 @@ All inputs are published aggregates. No count under 11 is reported. Counts below
 
 - Rounding check: moving each published annual count by +/-0.5 changes the difference between 7.3 and 9.2 percentage points.
 
+## 1b. Five-year counts used in the draft-v3 abstract (published average annual count x 5; approximate because SCP rounds annual counts)
+
+- Black NH incidence: average annual count 119; five-year count about 595.
+- White NH incidence: average annual count 370; five-year count about 1850.
+- Black NH mortality: average annual count 46; five-year count about 230.
+- White NH mortality: average annual count 88; five-year count about 440.
+
 ## 2. Spearman correlation, dentists per 10,000 vs oral cavity and pharynx late-stage share (counties with a published late-stage share)
 
 - n = 34 counties; rho = -0.514, p = 0.0019.
 - 95% CI (Fisher z with Bonett-Wright standard error): -0.74 to -0.19. Bootstrap percentile 95% CI (10,000 resamples, seed 20261212): -0.76 to -0.19.
+
+## 2b. Spearman correlation, primary care physicians per 100,000 (CHR) vs oral cavity and pharynx late-stage share
+
+- n = 34 counties; rho = -0.454, p = 0.0070; 95% CI (Fisher z, Bonett-Wright standard error) -0.70 to -0.12.
 
 ## 3. Medicare fee-for-service mammography (women 65-74, CHR 2023), Black vs White, counties with both published
 

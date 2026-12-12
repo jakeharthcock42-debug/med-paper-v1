@@ -33,6 +33,13 @@ for a,b,c,e in itertools.product([-.5,.5],repeat=4):
     xb2=(bl.avg_annual_count+a)*5; nb2=(bi.avg_annual_count+b)*5; xw2=(wl.avg_annual_count+c)*5; nw2=(wi.avg_annual_count+e)*5
     vals.append(100*(xb2/nb2-xw2/nw2))
 P(f"- Rounding check: moving each published annual count by +/-0.5 changes the difference between {min(vals):.1f} and {max(vals):.1f} percentage points.\n")
+# 1b incidence and mortality counts (draft-v3)
+P("## 1b. Five-year counts used in the draft-v3 abstract (published average annual count x 5; approximate because SCP rounds annual counts)\n")
+import pandas as _pd
+_d=_pd.read_csv('data/public/scp_all_long.csv',dtype={'fips':str}); _d=_d[_d.fips=='28000'].set_index('dataset')
+for k,lab in [('oral_inc_blackNH','Black NH incidence'),('oral_inc_whiteNH','White NH incidence'),('oral_mort_blackNH','Black NH mortality'),('oral_mort_whiteNH','White NH mortality')]:
+    c=_d.loc[k,'avg_annual_count']; P(f"- {lab}: average annual count {c:.0f}; five-year count about {5*c:.0f}.")
+P("")
 # 2 dentists rho
 m=pd.read_csv('papers/02-oral-pharynx-cancer-disparities/results/p02b_county_dataset.csv',dtype={'fips':str})
 x=m[['dent_per10k','oral_pct_late']].dropna(); n=len(x); r,p=stats.spearmanr(x.dent_per10k,x.oral_pct_late)
@@ -44,6 +51,11 @@ for _ in range(10000):
     i=rng.integers(0,n,n); bs.append(stats.spearmanr(xv[i,0],xv[i,1])[0])
 P(f"- n = {n} counties; rho = {r:.3f}, p = {p:.4f}.")
 P(f"- 95% CI (Fisher z with Bonett-Wright standard error): {lo:.2f} to {hi:.2f}. Bootstrap percentile 95% CI (10,000 resamples, seed 20261212): {np.nanpercentile(bs,2.5):.2f} to {np.nanpercentile(bs,97.5):.2f}.\n")
+# 2b PCP rho (added for draft-v3)
+x2=m[['pcp_per100k','oral_pct_late']].dropna(); n2=len(x2); r2,p2=stats.spearmanr(x2.pcp_per100k,x2.oral_pct_late)
+z2=np.arctanh(r2); se2=np.sqrt((1+r2*r2/2)/(n2-3)); lo2,hi2=np.tanh(z2-1.959964*se2),np.tanh(z2+1.959964*se2)
+P("## 2b. Spearman correlation, primary care physicians per 100,000 (CHR) vs oral cavity and pharynx late-stage share\n")
+P(f"- n = {n2} counties; rho = {r2:.3f}, p = {p2:.4f}; 95% CI (Fisher z, Bonett-Wright standard error) {lo2:.2f} to {hi2:.2f}.\n")
 # 3 medicare mammography B vs W
 q=pd.read_csv('archive/05-screening-gaps-cancer-stage/results/p05_county_dataset.csv',dtype={'fips':str})
 y=q[['mammo_black','mammo_white']].dropna(); dd=(y.mammo_black-y.mammo_white).values; n=len(dd)
