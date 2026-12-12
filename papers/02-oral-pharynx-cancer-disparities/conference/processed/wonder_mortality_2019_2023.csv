@@ -1,0 +1,30 @@
+id,quantity,value,ci_lo,ci_hi,p,p_holm,p_bonf20,inputs,note
+MS_mort_B,"MS mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 227",3.818678,3.321159,4.379351,,,,raw/wonder/q1_states_precise.txt:50,WONDER age-adjusted rate and published 95% CI
+MS_mort_W,"MS mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 420",3.410592,3.083002,3.773104,,,,raw/wonder/q1_states_precise.txt:51,WONDER age-adjusted rate and published 95% CI
+MS_mort_RR,"MS Black/White mortality RR, 2019-2023",1.119653,0.947499,1.323084,0.184562,,,raw/wonder/q1_states_precise.txt:50; raw/wonder/q1_states_precise.txt:51,"approximate (log-normal, delta method from exported SEs)"
+AL_mort_B,"AL mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 176",2.360782,2.013560,2.756756,,,,raw/wonder/q1_states_precise.txt:2,WONDER age-adjusted rate and published 95% CI
+AL_mort_W,"AL mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 838",3.381322,3.150073,3.630304,,,,raw/wonder/q1_states_precise.txt:3,WONDER age-adjusted rate and published 95% CI
+AL_mort_RR,"AL Black/White mortality RR, 2019-2023",0.698183,0.590203,0.825918,0.000028,,,raw/wonder/q1_states_precise.txt:2; raw/wonder/q1_states_precise.txt:3,"approximate (log-normal, delta method from exported SEs)"
+AR_mort_B,"AR mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 79",3.309039,2.594406,4.182469,,,,raw/wonder/q1_states_precise.txt:8,WONDER age-adjusted rate and published 95% CI
+AR_mort_W,"AR mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 531",3.247790,2.969540,3.552439,,,,raw/wonder/q1_states_precise.txt:9,WONDER age-adjusted rate and published 95% CI
+AR_mort_RR,"AR Black/White mortality RR, 2019-2023",1.018858,0.797195,1.302157,0.881354,,,raw/wonder/q1_states_precise.txt:8; raw/wonder/q1_states_precise.txt:9,"approximate (log-normal, delta method from exported SEs)"
+LA_mort_B,"LA mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 272",3.446905,3.037135,3.902001,,,,raw/wonder/q1_states_precise.txt:38,WONDER age-adjusted rate and published 95% CI
+LA_mort_W,"LA mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 664",3.445497,3.181585,3.730619,,,,raw/wonder/q1_states_precise.txt:39,WONDER age-adjusted rate and published 95% CI
+LA_mort_RR,"LA Black/White mortality RR, 2019-2023",1.000408,0.865036,1.156966,0.995608,,,raw/wonder/q1_states_precise.txt:38; raw/wonder/q1_states_precise.txt:39,"approximate (log-normal, delta method from exported SEs)"
+TN_mort_B,"TN mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 154",2.580457,2.171879,3.054199,,,,raw/wonder/q1_states_precise.txt:86,WONDER age-adjusted rate and published 95% CI
+TN_mort_W,"TN mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 1229",3.326800,3.138205,3.526719,,,,raw/wonder/q1_states_precise.txt:87,WONDER age-adjusted rate and published 95% CI
+TN_mort_RR,"TN Black/White mortality RR, 2019-2023",0.775657,0.651205,0.923895,0.004412,,,raw/wonder/q1_states_precise.txt:86; raw/wonder/q1_states_precise.txt:87,"approximate (log-normal, delta method from exported SEs)"
+US_mort_B,"US mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 5454",2.429231,2.362691,2.497315,,,,raw/wonder/q2_us_precise.txt:2,WONDER age-adjusted rate and published 95% CI
+US_mort_W,"US mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 44588",2.906983,2.879288,2.934967,,,,raw/wonder/q2_us_precise.txt:3,WONDER age-adjusted rate and published 95% CI
+US_mort_RR,"US Black/White mortality RR, 2019-2023",0.835654,0.811617,0.860403,0.000000,,,raw/wonder/q2_us_precise.txt:2; raw/wonder/q2_us_precise.txt:3,"approximate (log-normal, delta method from exported SEs)"
+US_ex_MS_mort_B,"US_ex_MS mortality, Black NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 5227",2.395935,2.329005,2.464449,,,,raw/wonder/q3_us_excl_ms_precise.txt:2,WONDER age-adjusted rate and published 95% CI
+US_ex_MS_mort_W,"US_ex_MS mortality, White NH, age-adjusted per 100,000, 2019-2023 (WONDER); deaths 44168",2.898258,2.870472,2.926336,,,,raw/wonder/q3_us_excl_ms_precise.txt:3,WONDER age-adjusted rate and published 95% CI
+US_ex_MS_mort_RR,"US_ex_MS Black/White mortality RR, 2019-2023",0.826681,0.802468,0.851625,0.000000,,,raw/wonder/q3_us_excl_ms_precise.txt:2; raw/wonder/q3_us_excl_ms_precise.txt:3,"approximate (log-normal, delta method from exported SEs)"
+ROR_US_ex_MS,"PRIMARY: MS/US_ex_MS ratio of Black/White mortality RRs, 2019-2023",1.354394,1.143143,1.604685,0.000454,,0.009090,MS_mort_RR and US_ex_MS_mort_RR rows,approximate CI; independent populations
+ROR_US_ex_MS_ciwidth,Check: same ratio using SEs implied by WONDER CI widths,1.354394,1.138286,1.611532,0.000625,,,same inputs,check only
+ROR_US,"Sensitivity (all US): MS/US ratio of Black/White mortality RRs, 2019-2023",1.339852,1.130975,1.587306,0.000716,,0.014322,MS_mort_RR and US_mort_RR rows,"approximate CI; MS is part of the US, dependence ignored, conservative"
+ROR_US_ciwidth,Check: same ratio using SEs implied by WONDER CI widths,1.339852,1.126169,1.594080,0.000965,,,same inputs,check only
+ROR_AL,"Secondary: MS/AL ratio of Black/White mortality RRs, 2019-2023",1.603666,1.265462,2.032257,0.000093,0.000372,0.001860,MS_mort_RR and AL_mort_RR rows,"approximate CI; Holm across 4 states; Bonferroni-20 = min(1, 20p)"
+ROR_AR,"Secondary: MS/AR ratio of Black/White mortality RRs, 2019-2023",1.098928,0.816754,1.478590,0.533247,0.637562,1.000000,MS_mort_RR and AR_mort_RR rows,"approximate CI; Holm across 4 states; Bonferroni-20 = min(1, 20p)"
+ROR_LA,"Secondary: MS/LA ratio of Black/White mortality RRs, 2019-2023",1.119195,0.896934,1.396534,0.318781,0.637562,1.000000,MS_mort_RR and LA_mort_RR rows,"approximate CI; Holm across 4 states; Bonferroni-20 = min(1, 20p)"
+ROR_TN,"Secondary: MS/TN ratio of Black/White mortality RRs, 2019-2023",1.443489,1.133471,1.838300,0.002924,0.008773,0.058488,MS_mort_RR and TN_mort_RR rows,"approximate CI; Holm across 4 states; Bonferroni-20 = min(1, 20p)"
