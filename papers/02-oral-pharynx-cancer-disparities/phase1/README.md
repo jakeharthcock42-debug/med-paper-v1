@@ -13,6 +13,7 @@ Started 2026-12-12 from Jake's "Paper 02: Phase 1 Research Expansion" plan. All 
 |---|---|---|
 | State Cancer Profiles CSV exports, oral cavity and pharynx (site 003), MS, AL, AR, LA, TN; race 00/07/28; all stages, late stage (211), mortality | statecancerprofiles.cancer.gov (exact URLs in `raw/scp/retrieval_log.json`) | Incidence and stage 2019–2023, mortality 2020–2024; NPCR 2025 submission |
 | CDC/NCI U.S. Cancer Statistics ASCII data tables 1999–2023 (Nov 2025 submission, released June 2026) | https://www.cdc.gov/cancer/uscs/USCS-1999-2023-ASCII.zip (SHA-256 291765c9…6df7) | Rows kept: `raw/uscs/` |
+| PubMed (NCBI E-utilities) | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/ | Queries in `reports/ws6_pubmed_log.md` |
 | Repository county covariates (AHRF 2024–2025, County Health Rankings 2025, USDA RUCC 2023) | `data/public/master_county_ms.csv` at commit b1afd8f | Built by earlier repo scripts |
 
 ## Scripts
@@ -20,3 +21,20 @@ Started 2026-12-12 from Jake's "Paper 02: Phase 1 Research Expansion" plan. All 
 2. `02_extract_uscs.py`: download the USCS zip, check its hash, copy the needed rows to `raw/uscs/`.
 3. `03_parse_scp.py`: parse SCP exports to `processed/scp_state_us_rows.csv` and `processed/scp_county_rows.csv`.
 4. `04_validate_ws1.py`: Workstream 1 validation.
+5. `05_benchmark_ws2.py`: Workstream 2 benchmarking (MS, AL, AR, LA, TN, US).
+6. `06_subsite_ws3.py`: Workstream 3 national subsite table.
+7. `07_county_bias_ws4.py`: Workstream 4 county selection bias.
+8. `08_robustness_ws5.py`: Workstream 5 robustness (bootstrap seed 20261212).
+9. `09_pubmed_ws6.py`: Workstream 6 PubMed search (hit counts change with run date).
+
+`raw/scp/` per-file exports are scratch output of script 01 and are not committed; script 01 bundles them, unchanged, into `raw/scp_exports_bundle.txt`.
+
+## Reports
+- `reports/executive_summary.md`: summary, recommendations, what was not done.
+- `reports/ws1_validation_report.md` (+ `ws1_validation_output.md`): validated results table and discrepancies.
+- `reports/ws2_benchmark_report.md` (+ `ws2_benchmark_output.md`): national and regional comparison.
+- `reports/ws3_subsite_feasibility.md` (+ `ws3_subsite_output.md`).
+- `reports/ws4_county_bias_report.md` (+ `ws4_county_bias_output.md`).
+- `reports/ws5_robustness_report.md` (+ `ws5_robustness_output.md`).
+- `reports/ws6_literature_gap.md` (+ `ws6_pubmed_log.md`).
+- `reports/abstract-phase1-proposed.md`: proposed abstract, change list, numbers and sources table. Proposal only.

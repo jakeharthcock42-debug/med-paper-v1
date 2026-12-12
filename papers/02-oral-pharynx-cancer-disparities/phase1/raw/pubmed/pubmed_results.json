@@ -1,0 +1,1607 @@
+{
+ "run": "2026-12-12T14:20:01-06:00",
+ "searches": [
+  {
+   "id": "M1",
+   "level": "Mississippi",
+   "query": "Mississippi[tiab] AND (\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab])",
+   "count": 10,
+   "translation": "\"Mississippi\"[Title/Abstract] AND (\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "41776941",
+     "year": "2026",
+     "journal": "J Reconstr Microsurg",
+     "title": "Sociodemographic Factors and Delays in Care for Patients Undergoing Treatment for Head and Neck Cancer in a Medically Underserved State."
+    },
+    {
+     "pmid": "41461313",
+     "year": "2026",
+     "journal": "Prev Med",
+     "title": "Geographic clusters of human papillomavirus-associated cancer incidence in the US, 2008-2022."
+    },
+    {
+     "pmid": "41019515",
+     "year": "2025",
+     "journal": "Lancet Reg Health Am",
+     "title": "Two decades of the HPV vaccine: its promise, progress, prospects, projections, and posterity."
+    },
+    {
+     "pmid": "34164764",
+     "year": "2022",
+     "journal": "J Cancer Educ",
+     "title": "The College of American Pathologists Foundation's See, Test & Treat Program\u00ae: an Evaluation of a One-Day Cancer Screening Program Implemented in Mississippi."
+    },
+    {
+     "pmid": "31049242",
+     "year": "2019",
+     "journal": "Case Rep Surg",
+     "title": "Reconstruction for Complex Oromandibular Facial Defects: The Fibula Free Flap and Pectoralis Major Flap Combination."
+    },
+    {
+     "pmid": "29276680",
+     "year": "2018",
+     "journal": "IDCases",
+     "title": "Oropharyngeal histoplasmosis: The diagnosis lies in the biopsy."
+    },
+    {
+     "pmid": "28118455",
+     "year": "2017",
+     "journal": "JAMA",
+     "title": "Trends and Patterns of Disparities in Cancer Mortality Among US Counties, 1980-2014."
+    },
+    {
+     "pmid": "27551850",
+     "year": "2016",
+     "journal": "Ear Nose Throat J",
+     "title": "Blastomycosis of the nose: A case report."
+    },
+    {
+     "pmid": "23297039",
+     "year": "2013",
+     "journal": "J Natl Cancer Inst",
+     "title": "Annual Report to the Nation on the Status of Cancer, 1975-2009, featuring the burden and trends in human papillomavirus(HPV)-associated cancers and HPV vaccination coverage levels."
+    },
+    {
+     "pmid": "9610070",
+     "year": "1998",
+     "journal": "J La State Med Soc",
+     "title": "Cancer incidence in the industrial corridor: an update."
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "level": "Mississippi",
+   "query": "Mississippi[tiab] AND (\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (race[tiab] OR racial[tiab] OR Black[tiab] OR \"African American\"[tiab] OR disparit*[tiab])",
+   "count": 6,
+   "translation": "\"Mississippi\"[Title/Abstract] AND (\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND (\"race\"[Title/Abstract] OR \"racial\"[Title/Abstract] OR \"Black\"[Title/Abstract] OR \"African American\"[Title/Abstract] OR \"disparit*\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "41776941",
+     "year": "2026",
+     "journal": "J Reconstr Microsurg",
+     "title": "Sociodemographic Factors and Delays in Care for Patients Undergoing Treatment for Head and Neck Cancer in a Medically Underserved State."
+    },
+    {
+     "pmid": "41461313",
+     "year": "2026",
+     "journal": "Prev Med",
+     "title": "Geographic clusters of human papillomavirus-associated cancer incidence in the US, 2008-2022."
+    },
+    {
+     "pmid": "34164764",
+     "year": "2022",
+     "journal": "J Cancer Educ",
+     "title": "The College of American Pathologists Foundation's See, Test & Treat Program\u00ae: an Evaluation of a One-Day Cancer Screening Program Implemented in Mississippi."
+    },
+    {
+     "pmid": "28118455",
+     "year": "2017",
+     "journal": "JAMA",
+     "title": "Trends and Patterns of Disparities in Cancer Mortality Among US Counties, 1980-2014."
+    },
+    {
+     "pmid": "23297039",
+     "year": "2013",
+     "journal": "J Natl Cancer Inst",
+     "title": "Annual Report to the Nation on the Status of Cancer, 1975-2009, featuring the burden and trends in human papillomavirus(HPV)-associated cancers and HPV vaccination coverage levels."
+    },
+    {
+     "pmid": "9610070",
+     "year": "1998",
+     "journal": "J La State Med Soc",
+     "title": "Cancer incidence in the industrial corridor: an update."
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "level": "Mississippi",
+   "query": "Mississippi[tiab] AND (dentist*[tiab] OR dental[tiab]) AND (workforce[tiab] OR supply[tiab] OR access[tiab] OR shortage[tiab])",
+   "count": 13,
+   "translation": "\"Mississippi\"[Title/Abstract] AND (\"dentist*\"[Title/Abstract] OR \"dental\"[Title/Abstract]) AND (\"workforce\"[Title/Abstract] OR \"supply\"[Title/Abstract] OR \"access\"[Title/Abstract] OR \"shortage\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "29174081",
+     "year": "2018",
+     "journal": "Am J Prev Med",
+     "title": "Tdap Vaccination Among Healthcare Personnel-21 States, 2013."
+    },
+    {
+     "pmid": "29378801",
+     "year": "2017",
+     "journal": "J Dent Hyg",
+     "title": "Impact of Operator Positioning on Musculoskeletal Disorders and Work Habits Among Mississippi Dental Hygienists."
+    },
+    {
+     "pmid": "23252519",
+     "year": "2013",
+     "journal": "AIDS Care",
+     "title": "Determining unmet, adequately met, and overly met needs for health care and services for persons living with HIV/AIDS in Mississippi."
+    },
+    {
+     "pmid": "21703058",
+     "year": "2011",
+     "journal": "Pediatr Dent",
+     "title": "Characteristics of dental clinics in US children's hospitals."
+    },
+    {
+     "pmid": "18310737",
+     "year": "2008",
+     "journal": "J Am Dent Assoc",
+     "title": "Factors associated with access to dental care for children with special health care needs."
+    },
+    {
+     "pmid": "17483555",
+     "year": "2007",
+     "journal": "J Health Care Poor Underserved",
+     "title": "Dental care as a vital service response for disaster victims."
+    },
+    {
+     "pmid": "17299327",
+     "year": "2007",
+     "journal": "J Public Health Manag Pract",
+     "title": "Impact of increasing Medicaid dental reimbursement and implementing school sealant programs on sealant prevalence."
+    },
+    {
+     "pmid": "16711633",
+     "year": "2006",
+     "journal": "J Public Health Dent",
+     "title": "Oral health status of mississippi delta 3- to 5-year-olds in child care: an exploratory study of dental health status and risk factors for dental disease and treatment needs."
+    },
+    {
+     "pmid": "15966657",
+     "year": "2005",
+     "journal": "J Am Dent Assoc",
+     "title": "Demographics and distribution of dentists in Mississippi: a dental work force study."
+    },
+    {
+     "pmid": "15022525",
+     "year": "2003",
+     "journal": "J Dent Hyg",
+     "title": "Maximizing the dental workforce: implications for a rural state."
+    },
+    {
+     "pmid": "12630639",
+     "year": "2003",
+     "journal": "South Med J",
+     "title": "Access to health care professionals in rural Mississippi."
+    },
+    {
+     "pmid": "1843992",
+     "year": "1991",
+     "journal": "Pediatr Dent",
+     "title": "Prevalence of primary canine hypoplasia of the mandibular teeth."
+    },
+    {
+     "pmid": "3086408",
+     "year": "1986",
+     "journal": "ASDC J Dent Child",
+     "title": "Efficacy of fluoride on dental caries reduction by means of a community water supply."
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "level": "Southern",
+   "query": "(\"Deep South\"[tiab] OR \"southern United States\"[tiab] OR Alabama[tiab] OR Louisiana[tiab] OR Arkansas[tiab] OR Tennessee[tiab] OR Georgia[tiab]) AND (\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (race[tiab] OR racial[tiab] OR Black[tiab] OR \"African American\"[tiab] OR disparit*[tiab])",
+   "count": 29,
+   "translation": "(\"Deep South\"[Title/Abstract] OR \"southern United States\"[Title/Abstract] OR \"Alabama\"[Title/Abstract] OR \"Louisiana\"[Title/Abstract] OR \"Arkansas\"[Title/Abstract] OR \"Tennessee\"[Title/Abstract] OR \"Georgia\"[Title/Abstract]) AND (\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND (\"race\"[Title/Abstract] OR \"racial\"[Title/Abstract] OR \"Black\"[Title/Abstract] OR \"African American\"[Title/Abstract] OR \"disparit*\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "43076213",
+     "year": "2026",
+     "journal": "Head Neck",
+     "title": "Geographic and Socioeconomic Disparities in Stage at Diagnosis and Nodal Burden Among Patients With HPV-Era Oropharyngeal Squamous Cell Carcinoma in Louisiana: A Population-Based Analysis."
+    },
+    {
+     "pmid": "42391786",
+     "year": "2026",
+     "journal": "Neoplasia",
+     "title": "The importance of HPV testing in oropharyngeal cancer in two US populations."
+    },
+    {
+     "pmid": "42552651",
+     "year": "2026",
+     "journal": "Asia Pac J Clin Oncol",
+     "title": "Evolving Trends in Laryngeal Cancer Mortality in the United States, 1999-2024: A Population-Based Analysis With Subgroup Stratified Trends through 2020."
+    },
+    {
+     "pmid": "42466373",
+     "year": "2026",
+     "journal": "Health Sci Rep",
+     "title": "The Evolving Epidemiology of Lip and Oral Cavity Cancers in Central Asia: A Global Burden of Disease Study Analysis (1990-2019) - A Cross-Sectional Study."
+    },
+    {
+     "pmid": "39146493",
+     "year": "2025",
+     "journal": "J Psychosoc Oncol",
+     "title": "Using a community-engaged research process to plan, implement, and evaluate a cancer education program to improve knowledge and screening intentions among African American men."
+    },
+    {
+     "pmid": "39697755",
+     "year": "2024",
+     "journal": "Transl Cancer Res",
+     "title": "Bioinformatics analysis reveals VEGFC's prognostic significance in head and neck squamous cell carcinoma and its association with immune cell infiltration."
+    },
+    {
+     "pmid": "39139341",
+     "year": "2024",
+     "journal": "Cureus",
+     "title": "Comprehensive Analysis Reveals Epithelial Growth Factor Receptor as a Potential Diagnostic Biomarker in Glioblastoma Multiforme."
+    },
+    {
+     "pmid": "35960520",
+     "year": "2022",
+     "journal": "JAMA Netw Open",
+     "title": "Disparities in Survival and Comorbidity Burden Between Asian and Native Hawaiian and Other Pacific Islander Patients With Cancer."
+    },
+    {
+     "pmid": "35212640",
+     "year": "2022",
+     "journal": "JMIR Res Protoc",
+     "title": "Developing a Clinic-Based, Vaccine-Promoting Intervention for African American Youth in Rural Alabama: Protocol for a Pilot Cluster-Randomized Controlled Implementation Science Trial."
+    },
+    {
+     "pmid": "34430717",
+     "year": "2021",
+     "journal": "Clin Transl Radiat Oncol",
+     "title": "Factors associated with complex oral treatment device usage in patients with head and neck cancer."
+    },
+    {
+     "pmid": "31654440",
+     "year": "2020",
+     "journal": "Laryngoscope",
+     "title": "Social Determinants of Health and Oral Cavity Cancer Treatment and Survival: A Competing Risk Analysis."
+    },
+    {
+     "pmid": "32141652",
+     "year": "2020",
+     "journal": "Head Neck",
+     "title": "Insurance status and head and neck radiotherapy interruption disparities in the Mid-Southern United States."
+    },
+    {
+     "pmid": "32219195",
+     "year": "2020",
+     "journal": "Health Equity",
+     "title": "Geographical and Racial Disparities in Head and Neck Cancer Diagnosis in South-Eastern United States: Using Real-World Electronic Medical Records Data."
+    },
+    {
+     "pmid": "29164494",
+     "year": "2019",
+     "journal": "J Cancer Educ",
+     "title": "Betel Quid Use and Oral Cancer in a High-Risk Refugee Community in the USA: The Effectiveness of an Awareness Initiative."
+    },
+    {
+     "pmid": "28391376",
+     "year": "2017",
+     "journal": "Cancer Causes Control",
+     "title": "Evolving disparities in the epidemiology of oral cavity and oropharyngeal cancers."
+    },
+    {
+     "pmid": "28118455",
+     "year": "2017",
+     "journal": "JAMA",
+     "title": "Trends and Patterns of Disparities in Cancer Mortality Among US Counties, 1980-2014."
+    },
+    {
+     "pmid": "23598992",
+     "year": "2013",
+     "journal": "JAMA Otolaryngol Head Neck Surg",
+     "title": "Treatment patterns and survival among low-income medicaid patients with head and neck cancer."
+    },
+    {
+     "pmid": "23297039",
+     "year": "2013",
+     "journal": "J Natl Cancer Inst",
+     "title": "Annual Report to the Nation on the Status of Cancer, 1975-2009, featuring the burden and trends in human papillomavirus(HPV)-associated cancers and HPV vaccination coverage levels."
+    },
+    {
+     "pmid": "22294294",
+     "year": "2012",
+     "journal": "Cancer",
+     "title": "Cancer mortality-to-incidence ratios in Georgia: describing racial cancer disparities and potential geographic determinants."
+    },
+    {
+     "pmid": "16735913",
+     "year": "2006",
+     "journal": "Laryngoscope",
+     "title": "Pretreatment, preoperative swallowing exercises may improve dysphagia quality of life."
+    },
+    {
+     "pmid": "15380803",
+     "year": "2004",
+     "journal": "Ann Epidemiol",
+     "title": "Cancer incidence among refinery and petrochemical employees in Louisiana, 1983-1999."
+    },
+    {
+     "pmid": "11401917",
+     "year": "2001",
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "Expression of the translation initiation factor eIF4E in the polyp-cancer sequence in the colon."
+    },
+    {
+     "pmid": "9610070",
+     "year": "1998",
+     "journal": "J La State Med Soc",
+     "title": "Cancer incidence in the industrial corridor: an update."
+    },
+    {
+     "pmid": "8355224",
+     "year": "1993",
+     "journal": "J Oral Pathol Med",
+     "title": "Comparing flow cytometric analysis and nucleolar organizer region enumeration in archival oral premalignant lesions."
+    },
+    {
+     "pmid": "1613304",
+     "year": "1992",
+     "journal": "J La State Med Soc",
+     "title": "Cancer in south Louisiana. Part 1: Tobacco-related cancers."
+    },
+    {
+     "pmid": "1585943",
+     "year": "1992",
+     "journal": "Am J Ind Med",
+     "title": "A follow-up study of agricultural chemical production workers."
+    },
+    {
+     "pmid": "4003641",
+     "year": "1985",
+     "journal": "Am J Public Health",
+     "title": "Cancer incidence rates among blacks in urban and rural Georgia, 1978-82."
+    },
+    {
+     "pmid": "7226069",
+     "year": "1981",
+     "journal": "Cancer",
+     "title": "Cancer of the skin in blacks: a review of 128 patients with basal-cell carcinoma."
+    },
+    {
+     "pmid": "1203869",
+     "year": "1975",
+     "journal": "Cancer",
+     "title": "Excess occurrence of cancer of the oral cavity, lung, and bladder following cancer of the cervix."
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "level": "Southern",
+   "query": "(\"Deep South\"[tiab] OR Appalachia*[tiab] OR \"southern United States\"[tiab]) AND (\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (rural[tiab] OR geograph*[tiab] OR county[tiab] OR counties[tiab])",
+   "count": 13,
+   "translation": "(\"Deep South\"[Title/Abstract] OR \"appalachia*\"[Title/Abstract] OR \"southern United States\"[Title/Abstract]) AND (\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND (\"rural\"[Title/Abstract] OR \"geograph*\"[Title/Abstract] OR \"county\"[Title/Abstract] OR \"counties\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "41796344",
+     "year": "2026",
+     "journal": "BMC Health Serv Res",
+     "title": "The current landscape of Ohio otolaryngologists and associated conditions: a state-level analysis."
+    },
+    {
+     "pmid": "41461313",
+     "year": "2026",
+     "journal": "Prev Med",
+     "title": "Geographic clusters of human papillomavirus-associated cancer incidence in the US, 2008-2022."
+    },
+    {
+     "pmid": "40279732",
+     "year": "2025",
+     "journal": "Am J Otolaryngol",
+     "title": "Head and neck cancer trends in Ohio: Examining temporal, anatomical, and geospatial patterns across Appalachian and non-Appalachian regions."
+    },
+    {
+     "pmid": "40587129",
+     "year": "2025",
+     "journal": "JAMA Netw Open",
+     "title": "Disparities in Human Papillomavirus-Associated Cancer Incidence by Appalachian Residence."
+    },
+    {
+     "pmid": "39749412",
+     "year": "2025",
+     "journal": "Am Surg",
+     "title": "Disparities in Advanced Stage Colorectal Cancer Outcomes in Appalachia: A Comprehensive Review."
+    },
+    {
+     "pmid": "38779091",
+     "year": "2024",
+     "journal": "Front Oncol",
+     "title": "Human papillomavirus circulating tumor DNA assays as a mechanism for head and neck cancer equity in rural regions of the United States."
+    },
+    {
+     "pmid": "35212640",
+     "year": "2022",
+     "journal": "JMIR Res Protoc",
+     "title": "Developing a Clinic-Based, Vaccine-Promoting Intervention for African American Youth in Rural Alabama: Protocol for a Pilot Cluster-Randomized Controlled Implementation Science Trial."
+    },
+    {
+     "pmid": "32141652",
+     "year": "2020",
+     "journal": "Head Neck",
+     "title": "Insurance status and head and neck radiotherapy interruption disparities in the Mid-Southern United States."
+    },
+    {
+     "pmid": "30370344",
+     "year": "2018",
+     "journal": "Adv Radiat Oncol",
+     "title": "The pervasive crisis of diminishing radiation therapy access for vulnerable populations in the United States-Part 4: Appalachian patients."
+    },
+    {
+     "pmid": "29719033",
+     "year": "2018",
+     "journal": "South Med J",
+     "title": "A Social-Ecological Review of Cancer Disparities in Kentucky."
+    },
+    {
+     "pmid": "26819264",
+     "year": "2016",
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "Cancer Incidence in Appalachia, 2004-2011."
+    },
+    {
+     "pmid": "23143774",
+     "year": "2013",
+     "journal": "Hum Vaccin Immunother",
+     "title": "Assessing the burden of HPV-related cancers in Appalachia."
+    },
+    {
+     "pmid": "18783038",
+     "year": "2008",
+     "journal": "J Ky Med Assoc",
+     "title": "Incidence of oral cavity and pharynx cancer in Kentucky."
+    }
+   ]
+  },
+  {
+   "id": "N1",
+   "level": "National",
+   "query": "(\"oral cavity\"[ti] OR \"oral cancer\"[ti] OR oropharyn*[ti] OR pharyn*[ti] OR \"head and neck\"[ti] OR \"oral and pharyngeal\"[ti]) AND (cancer*[ti] OR carcinoma*[ti]) AND (race[ti] OR racial[ti] OR Black[ti] OR \"African American\"[ti] OR disparit*[ti]) AND (stage[ti] OR mortality[ti] OR incidence[ti])",
+   "count": 54,
+   "translation": "(\"oral cavity\"[Title] OR \"oral cancer\"[Title] OR \"oropharyn*\"[Title] OR \"pharyn*\"[Title] OR \"head and neck\"[Title] OR \"oral and pharyngeal\"[Title]) AND (\"cancer*\"[Title] OR \"carcinoma*\"[Title]) AND (\"race\"[Title] OR \"racial\"[Title] OR \"Black\"[Title] OR \"African American\"[Title] OR \"disparit*\"[Title]) AND (\"stage\"[Title] OR \"mortality\"[Title] OR \"incidence\"[Title])",
+   "records": [
+    {
+     "pmid": "43160219",
+     "year": "2026",
+     "journal": "Cancer Rep (Hoboken)",
+     "title": "Disparities in Survival and Mortality Risk Among Patients With Oral Cavity and Pharynx Cancer in Puerto Rico."
+    },
+    {
+     "pmid": "43117338",
+     "year": "2026",
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "Trends in Incidence-Based Mortality and 3-Year Cause-Specific Survival by Race and Ethnicity in Head and Neck Squamous Cell Carcinoma."
+    },
+    {
+     "pmid": "43076213",
+     "year": "2026",
+     "journal": "Head Neck",
+     "title": "Geographic and Socioeconomic Disparities in Stage at Diagnosis and Nodal Burden Among Patients With HPV-Era Oropharyngeal Squamous Cell Carcinoma in Louisiana: A Population-Based Analysis."
+    },
+    {
+     "pmid": "42944999",
+     "year": "2026",
+     "journal": "Saudi Dent J",
+     "title": "Temporal trends and disparities in oral cavity and oropharyngeal squamous cell carcinoma incidence in Saudi Arabia, 2000-2019: a nationwide population-based study."
+    },
+    {
+     "pmid": "42585754",
+     "year": "2026",
+     "journal": "Oral Oncol",
+     "title": "Rural-Urban disparities in head and neck cancer mortality in the United States: Subsite-Specific Trends, 2010-2024."
+    },
+    {
+     "pmid": "42252206",
+     "year": "2026",
+     "journal": "Cancer Invest",
+     "title": "Quantifying the Mediation Effect of Disease Stage on Racial Disparities in Head and Neck Cancer Survival."
+    },
+    {
+     "pmid": "42202385",
+     "year": "2026",
+     "journal": "Int Dent J",
+     "title": "Global Epidemiological Insights: Temporal Trends and Disparities in Oral Cavity Cancer Mortality in the United States, 1999-2024."
+    },
+    {
+     "pmid": "42384290",
+     "year": "2026",
+     "journal": "Cancer Causes Control",
+     "title": "Social determinants as pathways in disparities in oral cavity cancer stage at diagnosis: a registry-based analysis from 2010-2020."
+    },
+    {
+     "pmid": "41924600",
+     "year": "2026",
+     "journal": "Front Oncol",
+     "title": "National trends and disparities in non-cancer mortality among older adults with oral cancer in the United States, 1999-2020."
+    },
+    {
+     "pmid": "41324418",
+     "year": "2026",
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "Neighborhood-Level Social Vulnerability, Race and Ethnicity, and Stage at Diagnosis: A Population-Based Study of 12,957 Patients with Oral Cavity Cancer."
+    },
+    {
+     "pmid": "41736809",
+     "year": "2026",
+     "journal": "BMJ Public Health",
+     "title": "Nationwide oral cancer screening and rural-urban disparities in oral cancer diagnosis, treatment and mortality: a population-based cohort study in Taiwan."
+    },
+    {
+     "pmid": "41511740",
+     "year": "2026",
+     "journal": "J Racial Ethn Health Disparities",
+     "title": "Disparities in Stage at Diagnosis for Oral Cavity and Pharyngeal Cancer in Florida: the Impact of Demographic and Socioeconomic Factors."
+    },
+    {
+     "pmid": "41432922",
+     "year": "2026",
+     "journal": "CA Cancer J Clin",
+     "title": "Global incidence of lip, oral cavity, and pharyngeal cancers: Disparities, determinants, and opportunities for prevention, early detection, and treatment."
+    },
+    {
+     "pmid": "40976154",
+     "year": "2025",
+     "journal": "Oral Oncol",
+     "title": "Oropharynx cancer in the US: racial disparities in stage at presentation."
+    },
+    {
+     "pmid": "41081109",
+     "year": "2025",
+     "journal": "PeerJ",
+     "title": "Oropharyngeal microbiome dysbiosis in esophageal squamous cell carcinoma: taxonomic shifts, metabolic reprogramming, and geographic disparities in a high-incidence cohort."
+    },
+    {
+     "pmid": "40158041",
+     "year": "2025",
+     "journal": "Cancer Causes Control",
+     "title": "Socioeconomic disparities: a more important risk factor for advanced-stage oral cancer in Florida than smoking?"
+    },
+    {
+     "pmid": "40639277",
+     "year": "2025",
+     "journal": "Oral Oncol",
+     "title": "Disparities in overall survival and stage at presentation in oropharynx cancer across hispanic and latino populations in the United States."
+    },
+    {
+     "pmid": "40809611",
+     "year": "2025",
+     "journal": "Cureus",
+     "title": "Cancer Clusters: Geographic Disparities in Head and Neck Cancer Incidence in Greater Manchester and East Cheshire."
+    },
+    {
+     "pmid": "39821968",
+     "year": "2025",
+     "journal": "Head Neck",
+     "title": "Examining the Impact of Race and Sex on the Incidence of Positive Surgical Margins in Oral Cavity Squamous Cell Carcinoma."
+    },
+    {
+     "pmid": "39877309",
+     "year": "2025",
+     "journal": "Lancet Reg Health Am",
+     "title": "Disparities in stage at diagnosis of head and neck tumours in Brazil: a comprehensive analysis of hospital-based cancer registries."
+    },
+    {
+     "pmid": "39502024",
+     "year": "2025",
+     "journal": "Cancer Prev Res (Phila)",
+     "title": "Black Raspberry Modulates Cecal and Oral Microbiomes at the Early Stage of a Dibenzo[def,p]chrysene-Induced Murine Oral Cancer Model."
+    },
+    {
+     "pmid": "38935385",
+     "year": "2024",
+     "journal": "JAMA Otolaryngol Head Neck Surg",
+     "title": "Geographic Disparities in Head and Neck Cancer Mortality and Place of Death."
+    },
+    {
+     "pmid": "38520565",
+     "year": "2024",
+     "journal": "Cancer Causes Control",
+     "title": "Persistent poverty disparities in incidence and outcomes among oral and pharynx cancer patients."
+    },
+    {
+     "pmid": "38833253",
+     "year": "2024",
+     "journal": "JAMA Netw Open",
+     "title": "Ethnic Disparities for Survival and Mortality in New Zealand Patients With Head and Neck Cancer."
+    },
+    {
+     "pmid": "37956483",
+     "year": "2023",
+     "journal": "Oral Oncol",
+     "title": "Comment on \"Neighborhood socioeconomic status and race are associated with incidence disparities in oral cavity cancers\"."
+    },
+    {
+     "pmid": "37897859",
+     "year": "2023",
+     "journal": "Oral Oncol",
+     "title": "Neighborhood socioeconomic status and race are associated with incidence disparities in oral cavity cancers."
+    },
+    {
+     "pmid": "36200577",
+     "year": "2023",
+     "journal": "Head Neck",
+     "title": "Disparities in head and neck cancer incidence and trends by race/ethnicity and sex."
+    },
+    {
+     "pmid": "35981280",
+     "year": "2022",
+     "journal": "JCO Glob Oncol",
+     "title": "Disparities in Oral Cancer Stage at Presentation in a High HIV Prevalence Setting In Sub-Saharan Africa."
+    },
+    {
+     "pmid": "36378890",
+     "year": "2022",
+     "journal": "J Insur Med",
+     "title": "Cancers of the Oral Cavity and Pharynx: 20-Year Comparative Survival and Mortality Analysis by Age, Sex, Race, Stage, Grade, Cohort Entry Time-Period and Disease Duration: A Systematic Review of 218,066 Cases for Diagnosis Years 1973-2014: (SEER*Stat 8.3.5)."
+    },
+    {
+     "pmid": "35044015",
+     "year": "2022",
+     "journal": "Head Neck",
+     "title": "Socioeconomic status, access to care, risk factor patterns, and stage at diagnosis for head and neck cancer among black and white patients."
+    },
+    {
+     "pmid": "34743058",
+     "year": "2021",
+     "journal": "Cancer Epidemiol",
+     "title": "Heterogeneity in head and neck cancer incidence among black populations from Africa, the Caribbean and the USA: Analysis of cancer registry data by the AC3."
+    },
+    {
+     "pmid": "34629896",
+     "year": "2021",
+     "journal": "Int J Gen Med",
+     "title": "Analysis of Race and Gender Disparities in Mortality Trends from Patients Diagnosed with Nasopharyngeal, Oropharyngeal and Hypopharyngeal Cancer from 2000 to 2017."
+    },
+    {
+     "pmid": "33824825",
+     "year": "2021",
+     "journal": "Cureus",
+     "title": "Factors Affecting Outcomes in Patients With Stage III & IV Squamous Cell Carcinoma of Oropharynx: The Importance of p16 Status, BMI, and Race."
+    },
+    {
+     "pmid": "31840132",
+     "year": "2019",
+     "journal": "OTO Open",
+     "title": "Association of Race/Ethnicity, Stage, and Survival in Oral Cavity Squamous Cell Carcinoma: A SEER Study."
+    },
+    {
+     "pmid": "30732966",
+     "year": "2019",
+     "journal": "Oral Oncol",
+     "title": "Racial and socioeconomic disparities associated with 90-day mortality among patients with head and neck cancer in the United States."
+    },
+    {
+     "pmid": "28762075",
+     "year": "2017",
+     "journal": "Cancer Causes Control",
+     "title": "Incidence and 5-year survival rate for head and neck cancers in Grenada compared to the African American population over the period 1991-2010."
+    },
+    {
+     "pmid": "28179339",
+     "year": "2017",
+     "journal": "Anticancer Res",
+     "title": "Racial Disparities in Oropharyngeal Cancer Stage at Diagnosis."
+    },
+    {
+     "pmid": "27518158",
+     "year": "2016",
+     "journal": "Cancer Epidemiol",
+     "title": "Racial disparities in incidence of human papillomavirus-associated oropharyngeal cancer in an urban population."
+    },
+    {
+     "pmid": "25976107",
+     "year": "2015",
+     "journal": "Cancer Epidemiol",
+     "title": "Oral cavity and oropharyngeal cancer incidence trends and disparities in the United States: 2000-2010."
+    },
+    {
+     "pmid": "24134948",
+     "year": "2014",
+     "journal": "Oral Oncol",
+     "title": "Race and competing mortality in advanced head and neck cancer."
+    },
+    {
+     "pmid": "23633438",
+     "year": "2014",
+     "journal": "Head Neck",
+     "title": "Population-based evaluation of incidence trends in oropharyngeal cancer focusing on socioeconomic status, sex, and race/ethnicity."
+    },
+    {
+     "pmid": "24346559",
+     "year": "2013",
+     "journal": "Rev Saude Publica",
+     "title": "Gender and racial inequalities in trends of oral cancer mortality in Sao Paulo, Brazil."
+    },
+    {
+     "pmid": "22882581",
+     "year": "2013",
+     "journal": "Community Dent Oral Epidemiol",
+     "title": "Racial disparity in oral and pharyngeal cancer in Florida in 1991-2008: mixed trends in stage of diagnosis."
+    },
+    {
+     "pmid": "22521261",
+     "year": "2012",
+     "journal": "Oral Oncol",
+     "title": "Oral cavity, pharyngeal and salivary gland cancer: disparities in ethnicity-specific incidence among the London population."
+    },
+    {
+     "pmid": "22448226",
+     "year": "2012",
+     "journal": "PLoS One",
+     "title": "Examining the incidence of human papillomavirus-associated head and neck cancers by race and ethnicity in the U.S., 1995-2005."
+    },
+    {
+     "pmid": "21380619",
+     "year": "2011",
+     "journal": "Cancer Causes Control",
+     "title": "Oropharyngeal cancer incidence trends: diminishing racial disparities."
+    },
+    {
+     "pmid": "19208429",
+     "year": "2009",
+     "journal": "Cancer",
+     "title": "Race impacts outcome in stage III/IV squamous cell carcinomas of the head and neck after concurrent chemoradiation therapy."
+    },
+    {
+     "pmid": "17518970",
+     "year": "2007",
+     "journal": "Community Dent Oral Epidemiol",
+     "title": "Racial disparity in stage at diagnosis and survival among adults with oral cancer in the US."
+    },
+    {
+     "pmid": "17473666",
+     "year": "2007",
+     "journal": "Laryngoscope",
+     "title": "Racial differences in stage and survival in head and neck squamous cell carcinoma."
+    },
+    {
+     "pmid": "17042417",
+     "year": "2006",
+     "journal": "WMJ",
+     "title": "Disparities in oral and pharyngeal cancer incidence and mortality among Wisconsin residents, 1999-2002."
+    },
+    {
+     "pmid": "16521387",
+     "year": "2006",
+     "journal": "J Am Dent Assoc",
+     "title": "Disparities in oral and pharyngeal cancer incidence, mortality and survival among black and white Americans."
+    },
+    {
+     "pmid": "18181481",
+     "year": "2005",
+     "journal": "Pac Health Dialog",
+     "title": "Oral cancer incidence disparity among ethnic groups on Guam."
+    },
+    {
+     "pmid": "6862937",
+     "year": "1983",
+     "journal": "Head Neck Surg",
+     "title": "Head and neck cancer in a young age group: high incidence in black patients."
+    },
+    {
+     "pmid": "5245962",
+     "year": "1968",
+     "journal": "J Dent Assoc S Afr",
+     "title": "The incidence of oral and oropharyngeal cancer in various racial groups."
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "level": "National",
+   "query": "(\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (dentist*[tiab]) AND (density[tiab] OR supply[tiab] OR workforce[tiab] OR \"per capita\"[tiab] OR shortage[tiab])",
+   "count": 36,
+   "translation": "(\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND \"dentist*\"[Title/Abstract] AND (\"density\"[Title/Abstract] OR \"supply\"[Title/Abstract] OR \"workforce\"[Title/Abstract] OR \"per capita\"[Title/Abstract] OR \"shortage\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "43106104",
+     "year": "2026",
+     "journal": "Med Oral Patol Oral Cir Bucal",
+     "title": "Hospital oral care pathways for medically complex and special care dental patients in Spain: A national mapping of documented workforce and service arrangements."
+    },
+    {
+     "pmid": "43121656",
+     "year": "2026",
+     "journal": "Wellcome Open Res",
+     "title": "Bridging Aspirations and Reality: Challenges in Oral Health Policy Implementation in Karnataka, India."
+    },
+    {
+     "pmid": "41267670",
+     "year": "2026",
+     "journal": "Asia Pac J Clin Oncol",
+     "title": "Voice of Asia: Provision of Patient-Centered Care in Oral Cavity Cancer: A Qualitative Study With Patients, Caregivers, and Healthcare Professionals in Five Asia-Pacific Regions."
+    },
+    {
+     "pmid": "42799721",
+     "year": "2026",
+     "journal": "J Am Dent Assoc",
+     "title": "Barriers to and facilitators of general dentists performing intraoral biopsies."
+    },
+    {
+     "pmid": "42499149",
+     "year": "2026",
+     "journal": "JDR Clin Trans Res",
+     "title": "Oral Potentially Malignant Disorders in Thailand: Regional Variations and Ecological Determinants."
+    },
+    {
+     "pmid": "42187643",
+     "year": "2026",
+     "journal": "Dent J (Basel)",
+     "title": "Oral Health Care in the United States."
+    },
+    {
+     "pmid": "41994637",
+     "year": "2026",
+     "journal": "Front Oncol",
+     "title": "Oropharyngeal cancer mortality in the United States, 1999-2023: a surveillance analysis using CDC WONDER."
+    },
+    {
+     "pmid": "41915928",
+     "year": "2026",
+     "journal": "Neuro Endocrinol Lett",
+     "title": "Periodontitis, Oral Helicobacter pylori Reservoirs, and Gastric Cancer: Implications for Adjunctive Periodontal Therapy."
+    },
+    {
+     "pmid": "42922312",
+     "year": "2026",
+     "journal": "Wiad Lek",
+     "title": "Conceptual approach to improving dental care under new socio-economic conditions."
+    },
+    {
+     "pmid": "41303669",
+     "year": "2025",
+     "journal": "Int J Mol Sci",
+     "title": "Leveraging Dental Biotechnology for Population Oral Health: Innovations in Prevention, Diagnosis, and Treatment."
+    },
+    {
+     "pmid": "40375584",
+     "year": "2025",
+     "journal": "Oral Dis",
+     "title": "Effects of Public Disclosure of a Japanese Celebrity's Oral Cancer: Trends in Oral Cancer Diagnoses."
+    },
+    {
+     "pmid": "40818134",
+     "year": "2025",
+     "journal": "Med Oral Patol Oral Cir Bucal",
+     "title": "Current perspectives on the training of Oral Pathology specialists in Brazil: a cross-sectional study."
+    },
+    {
+     "pmid": "39989602",
+     "year": "2025",
+     "journal": "Front Oral Health",
+     "title": "Resources for oral health in Africa."
+    },
+    {
+     "pmid": "39822481",
+     "year": "2024",
+     "journal": "Cureus",
+     "title": "A Literature Review on Oral Lumenoscopy: A Non-invasive Method for Diagnosing Oral Potentially Malignant Disorders."
+    },
+    {
+     "pmid": "38380784",
+     "year": "2024",
+     "journal": "Oral Dis",
+     "title": "Barriers to early diagnosis and management of oral cancer in Latin America and the Caribbean."
+    },
+    {
+     "pmid": "39154252",
+     "year": "2024",
+     "journal": "Med Oral Patol Oral Cir Bucal",
+     "title": "Estimating the burden of care for oral potentially malignant disorders and oral cancer in Brazilian dental practice."
+    },
+    {
+     "pmid": "38457253",
+     "year": "2024",
+     "journal": "Cancer Med",
+     "title": "Eliminating Medicaid dental benefits and early-stage oral cancer diagnoses."
+    },
+    {
+     "pmid": "36399081",
+     "year": "2023",
+     "journal": "Altern Ther Health Med",
+     "title": "Comparative Study of the Efficacy of Autologous Tooth Bone Powder and Inorganic Bovine Bone Powder on the Repair of Jaw Defects."
+    },
+    {
+     "pmid": "36505148",
+     "year": "2022",
+     "journal": "Cureus",
+     "title": "Immunohistochemical Evaluation of S100, Alpha-Smooth Muscle Actin, Podoplanin, Matrix Metalloproteinase 13, and Human Epidermal Growth Factor Receptor 2neu Markers in Basal Cell Carcinoma Variants."
+    },
+    {
+     "pmid": "36304994",
+     "year": "2022",
+     "journal": "Front Oral Health",
+     "title": "The genetic determinants of oral diseases in Africa: The gaps should be filled."
+    },
+    {
+     "pmid": "33742374",
+     "year": "2022",
+     "journal": "J Cancer Educ",
+     "title": "Dental Education for Prevention of Oral Cancer in Turkey: Needs for Changing the Curriculum."
+    },
+    {
+     "pmid": "35439280",
+     "year": "2022",
+     "journal": "PLoS One",
+     "title": "Assessment of the willingness of dentists in the state of Indiana to administer vaccines."
+    },
+    {
+     "pmid": "35338330",
+     "year": "2022",
+     "journal": "Evid Based Dent",
+     "title": "Does hydrochlorothiazide increase the incidence of skin, lip and oral cancer in a UK population?"
+    },
+    {
+     "pmid": "35040966",
+     "year": "2022",
+     "journal": "JAMA Netw Open",
+     "title": "Feasibility of Training Community Health Workers in the Detection of Oral Cancer."
+    },
+    {
+     "pmid": "33015935",
+     "year": "2021",
+     "journal": "Head Neck",
+     "title": "Role of physician density in predicting stage and survival for head and neck squamous cell carcinoma."
+    },
+    {
+     "pmid": "32435619",
+     "year": "2020",
+     "journal": "Front Oncol",
+     "title": "Follow-Up of Head and Neck Cancer Survivors: Tipping the Balance of Intensity."
+    },
+    {
+     "pmid": "32318444",
+     "year": "2020",
+     "journal": "J Family Med Prim Care",
+     "title": "Feasibility of opportunistic screening for oral cancers in a dental outpatient department of a secondary care hospital in Northern India."
+    },
+    {
+     "pmid": "30747305",
+     "year": "2019",
+     "journal": "Clin Oral Investig",
+     "title": "Both non-surgical dental treatment and extractions increase the risk of medication-related osteonecrosis of the jaw: case-control study."
+    },
+    {
+     "pmid": "30095121",
+     "year": "2018",
+     "journal": "Br Dent J",
+     "title": "Is detecting oral cancer in general dental practices a realistic expectation? A population-based study using population linked data in Scotland."
+    },
+    {
+     "pmid": "30531168",
+     "year": "2018",
+     "journal": "Stomatologija",
+     "title": "Epidemiology of primary oral cancer diagnostics in Kaunas."
+    },
+    {
+     "pmid": "29172327",
+     "year": "2017",
+     "journal": "Dent Update",
+     "title": "Head and Neck Cancer Patients \u2013 Information for the General Dental Practitioner."
+    },
+    {
+     "pmid": "26722595",
+     "year": "2015",
+     "journal": "Int J Clin Exp Pathol",
+     "title": "Higher blood vessel density in comparison to the lymphatic vessels in oral squamous cell carcinoma."
+    },
+    {
+     "pmid": "26741002",
+     "year": "2015",
+     "journal": "",
+     "title": "Dentistry."
+    },
+    {
+     "pmid": "25949967",
+     "year": "2015",
+     "journal": "J Family Med Prim Care",
+     "title": "Addressing inequalities in oral health in India: need for skill mix in the dental workforce."
+    },
+    {
+     "pmid": "14501082",
+     "year": "2003",
+     "journal": "Anal Cell Pathol",
+     "title": "Earliest detection of oral cancer using non-invasive brush biopsy including DNA-image-cytometry: report on four cases."
+    },
+    {
+     "pmid": "12390258",
+     "year": "2002",
+     "journal": "Eur J Dent Educ",
+     "title": "1.4 Research and the dental student."
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "level": "National",
+   "query": "(\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (county[tiab] OR counties[tiab]) AND (stage[tiab]) AND (\"primary care\"[tiab] OR dentist*[tiab] OR \"provider density\"[tiab] OR \"shortage area\"[tiab] OR \"access to care\"[tiab])",
+   "count": 5,
+   "translation": "(\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND (\"county\"[Title/Abstract] OR \"counties\"[Title/Abstract]) AND \"stage\"[Title/Abstract] AND (\"primary care\"[Title/Abstract] OR \"dentist*\"[Title/Abstract] OR \"provider density\"[Title/Abstract] OR \"shortage area\"[Title/Abstract] OR \"access to care\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "42821259",
+     "year": "2026",
+     "journal": "JAMA Netw Open",
+     "title": "Medical Debt and Advanced Cancer Stage at Diagnosis."
+    },
+    {
+     "pmid": "39775484",
+     "year": "2025",
+     "journal": "Cancer Causes Control",
+     "title": "Oral cavity and oropharyngeal cancers in Texas: examining incidence rates in dental health professional shortage areas."
+    },
+    {
+     "pmid": "38457253",
+     "year": "2024",
+     "journal": "Cancer Med",
+     "title": "Eliminating Medicaid dental benefits and early-stage oral cancer diagnoses."
+    },
+    {
+     "pmid": "32629408",
+     "year": "2020",
+     "journal": "Oral Oncol",
+     "title": "State Medicaid expansion status, insurance coverage and stage at diagnosis in head and neck cancer patients."
+    },
+    {
+     "pmid": "25441233",
+     "year": "2015",
+     "journal": "Am J Prev Med",
+     "title": "Primary care physician supply, insurance type, and late-stage cancer diagnosis."
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "level": "National",
+   "query": "(\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR oropharyn*[tiab] OR pharyn*[tiab] OR \"head and neck\"[tiab] OR \"oral and pharyngeal\"[tiab]) AND (cancer*[tiab] OR carcinoma*[tiab] OR neoplasm*[tiab]) AND (\"mortality-to-incidence\"[tiab] OR \"mortality to incidence\"[tiab] OR \"mortality/incidence\"[tiab])",
+   "count": 39,
+   "translation": "(\"oral cavity\"[Title/Abstract] OR \"oral cancer\"[Title/Abstract] OR \"oropharyn*\"[Title/Abstract] OR \"pharyn*\"[Title/Abstract] OR \"head and neck\"[Title/Abstract] OR \"oral and pharyngeal\"[Title/Abstract]) AND (\"cancer*\"[Title/Abstract] OR \"carcinoma*\"[Title/Abstract] OR \"neoplasm*\"[Title/Abstract]) AND (\"mortality-to-incidence\"[Title/Abstract] OR \"mortality-to-incidence\"[Title/Abstract] OR \"mortality/incidence\"[Title/Abstract])",
+   "records": [
+    {
+     "pmid": "43066034",
+     "year": "2026",
+     "journal": "Am J Transl Res",
+     "title": "A cross-database global assessment of lip and oral cavity cancer: global burden, risk factors, and socioeconomic inequalities."
+    },
+    {
+     "pmid": "42714855",
+     "year": "2026",
+     "journal": "Jpn J Clin Oncol",
+     "title": "Age-standardized mortality-to-incidence ratio for lip and oral cavity cancer in the world."
+    },
+    {
+     "pmid": "42700710",
+     "year": "2026",
+     "journal": "Int Dent J",
+     "title": "Trends in Incidence and Mortality of Oral Cancer in Sri Lanka 2005-2022: A Population-Based Temporal Analysis."
+    },
+    {
+     "pmid": "42698255",
+     "year": "2026",
+     "journal": "J Coll Physicians Surg Pak",
+     "title": "A Novel Metric to Guide Cancer Priorities in Pakistan."
+    },
+    {
+     "pmid": "41943212",
+     "year": "2026",
+     "journal": "Laryngoscope",
+     "title": "A Health Systems Analysis of Global Head and Neck Cancer Outcomes."
+    },
+    {
+     "pmid": "42631777",
+     "year": "2026",
+     "journal": "J Egypt Natl Canc Inst",
+     "title": "Head and neck cancer: a comprehensive review of epidemiology, global burden and advances in radiotherapy."
+    },
+    {
+     "pmid": "42432983",
+     "year": "2026",
+     "journal": "Medicine (Baltimore)",
+     "title": "Sex-specific coexisting burden of oral cancer and cardiovascular disease in Malaysia: An analysis based on GBD 2023 and WHO data."
+    },
+    {
+     "pmid": "41631106",
+     "year": "2026",
+     "journal": "Prev Med Rep",
+     "title": "Global quality of care trends for lip and oral cavity cancer: A quality of care index analysis, 1990-2021."
+    },
+    {
+     "pmid": "40762594",
+     "year": "2025",
+     "journal": "J Korean Med Sci",
+     "title": "Global, Regional, and National Burden of Pharyngeal Cancer and Projections to 2050 in 185 Countries: A Population-Based Systematic Analysis of GLOBOCAN 2022."
+    },
+    {
+     "pmid": "40596152",
+     "year": "2025",
+     "journal": "Sci Rep",
+     "title": "A temporal and spatial analysis of incidence and mortality of lip, oral cavity, and pharyngeal cancer in a Northeastern Brazilian state."
+    },
+    {
+     "pmid": "39979564",
+     "year": "2025",
+     "journal": "Community Dent Oral Epidemiol",
+     "title": "Global Epidemiology and Socioeconomic Correlates of Salivary Gland Cancer From 2020 to 2040."
+    },
+    {
+     "pmid": "40032973",
+     "year": "2025",
+     "journal": "Sci Rep",
+     "title": "Lip and oral cavity cancer in Iran from 1990 to 2019 based on the global burden of disease study."
+    },
+    {
+     "pmid": "39778066",
+     "year": "2025",
+     "journal": "Cancer Med",
+     "title": "Disability-Adjusted Life Years (DALYs) due to Breast, Cervical, Colorectal and Oral Cancers in Taiwan Regions."
+    },
+    {
+     "pmid": "39286014",
+     "year": "2024",
+     "journal": "Front Oncol",
+     "title": "Global epidemiology and socioeconomic correlates of hypopharyngeal cancer in 2020 and its projection to 2040: findings from GLOBOCAN 2020."
+    },
+    {
+     "pmid": "38243585",
+     "year": "2024",
+     "journal": "Community Dent Oral Epidemiol",
+     "title": "Oral cancer epidemiology in relation to inter-country disparities in human development in south and Southeast Asia."
+    },
+    {
+     "pmid": "36460548",
+     "year": "2022",
+     "journal": "Arch Med Res",
+     "title": "Socioeconomic Impact of Cancer in Latin America and The Caribbean."
+    },
+    {
+     "pmid": "36228268",
+     "year": "2022",
+     "journal": "Rev Assoc Med Bras (1992)",
+     "title": "Epidemiological study on the lip and oral cavity cancer in Brazil: connecting science and clinical applicability."
+    },
+    {
+     "pmid": "35800221",
+     "year": "2022",
+     "journal": "Biomed Res Int",
+     "title": "Oral Cancer Incidence, Mortality, and Mortality-to-Incidence Ratio Are Associated with Human Development Index in China, 1990-2019."
+    },
+    {
+     "pmid": "35356270",
+     "year": "2022",
+     "journal": "OTO Open",
+     "title": "Density of Health Workforce Correlates to Disease Outcomes: Evidence From Global Data in Otolaryngology."
+    },
+    {
+     "pmid": "35107528",
+     "year": "2022",
+     "journal": "Rev Soc Bras Med Trop",
+     "title": "Trend of the Burden of Larynx Cancer in Brazil, 1990 to 2019."
+    },
+    {
+     "pmid": "35055693",
+     "year": "2022",
+     "journal": "Int J Environ Res Public Health",
+     "title": "Burden of Oral Cancer on the 10 Most Populous Countries from 1990 to 2019: Estimates from the Global Burden of Disease Study 2019."
+    },
+    {
+     "pmid": "34145006",
+     "year": "2021",
+     "journal": "BMJ Open",
+     "title": "Effect of Human Development Index and other socioeconomic factors on mortality-to-incidence ratio of lips and oral cavity cancer in Mexican states: an ecological study."
+    },
+    {
+     "pmid": "34205053",
+     "year": "2021",
+     "journal": "Int J Environ Res Public Health",
+     "title": "Favorable Lip and Oral Cancer Mortality-to-Incidence Ratios in Countries with High Human Development Index and Expenditures on Health."
+    },
+    {
+     "pmid": "31906785",
+     "year": "2020",
+     "journal": "Otolaryngol Head Neck Surg",
+     "title": "Global Burden of Head and Neck Cancer: Economic Consequences, Health, and the Role of Surgery."
+    },
+    {
+     "pmid": "33843162",
+     "year": "2020",
+     "journal": "J Zhejiang Univ Sci B",
+     "title": "Detection of human papillomavirus in oropharyngeal squamous cell carcinoma."
+    },
+    {
+     "pmid": "31590038",
+     "year": "2019",
+     "journal": "Cancer Epidemiol",
+     "title": "Trends in cancer incidence in the Republic of Mauritius, 1991-2015."
+    },
+    {
+     "pmid": "27659029",
+     "year": "2017",
+     "journal": "Laryngoscope",
+     "title": "Readmission following primary surgery for larynx and oropharynx cancer in the elderly."
+    },
+    {
+     "pmid": "26471010",
+     "year": "2015",
+     "journal": "Cancer Med",
+     "title": "Adherence to Mediterranean diet and risk of cancer: an updated systematic review and meta-analysis of observational studies."
+    },
+    {
+     "pmid": "26181261",
+     "year": "2015",
+     "journal": "JAMA Oncol",
+     "title": "The Global Burden of Cancer 2013."
+    },
+    {
+     "pmid": "25657514",
+     "year": "2015",
+     "journal": "Indian J Community Med",
+     "title": "Major sites of cancer occurrence among men and women in gandhinagar district, India."
+    },
+    {
+     "pmid": "22294294",
+     "year": "2012",
+     "journal": "Cancer",
+     "title": "Cancer mortality-to-incidence ratios in Georgia: describing racial cancer disparities and potential geographic determinants."
+    },
+    {
+     "pmid": "22424751",
+     "year": "2012",
+     "journal": "Rev Epidemiol Sante Publique",
+     "title": "[Elements of completeness and results of the first year of registration of the \"Registre g\u00e9n\u00e9ral des cancers de Lille et de sa r\u00e9gion\"]."
+    },
+    {
+     "pmid": "20813895",
+     "year": "2011",
+     "journal": "Eur J Public Health",
+     "title": "The validity of the mortality to incidence ratio as a proxy for site-specific cancer survival."
+    },
+    {
+     "pmid": "20537054",
+     "year": "2010",
+     "journal": "J Oral Pathol Med",
+     "title": "Oral cancer in Western Australia, 1982-2006: a retrospective epidemiological study."
+    },
+    {
+     "pmid": "20553073",
+     "year": "2010",
+     "journal": "Asian Pac J Cancer Prev",
+     "title": "Strategies for cancer control on an organ-site basis."
+    },
+    {
+     "pmid": "12035958",
+     "year": "2002",
+     "journal": "Aust Dent J",
+     "title": "Oral cancer in Australia: 1983-1996."
+    },
+    {
+     "pmid": "10705091",
+     "year": "1999",
+     "journal": "Oral Oncol",
+     "title": "Larynx cancer in Slovakia and the role of anatomical subsites."
+    },
+    {
+     "pmid": "9559148",
+     "year": "1998",
+     "journal": "Bull Soc Pathol Exot",
+     "title": "[Incidence of cancer in Mauritius in 1989-1993]."
+    },
+    {
+     "pmid": "9382424",
+     "year": "1996",
+     "journal": "Ann Ist Super Sanita",
+     "title": "[Incidence and prevalence of digestive system tumors in Italy: estimates from mortality data]."
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "level": "National",
+   "query": "(oropharyn*[ti] OR \"head and neck\"[ti] OR oral[ti]) AND (HPV[ti] OR papillomavirus[ti]) AND (race[ti] OR racial[ti] OR Black[ti] OR \"African American\"[ti] OR disparit*[ti])",
+   "count": 47,
+   "translation": "(\"oropharyn*\"[Title] OR \"head and neck\"[Title] OR \"oral\"[Title]) AND (\"HPV\"[Title] OR \"papillomavirus\"[Title]) AND (\"race\"[Title] OR \"racial\"[Title] OR \"Black\"[Title] OR \"African American\"[Title] OR \"disparit*\"[Title])",
+   "records": [
+    {
+     "pmid": "43076213",
+     "year": "2026",
+     "journal": "Head Neck",
+     "title": "Geographic and Socioeconomic Disparities in Stage at Diagnosis and Nodal Burden Among Patients With HPV-Era Oropharyngeal Squamous Cell Carcinoma in Louisiana: A Population-Based Analysis."
+    },
+    {
+     "pmid": "41346079",
+     "year": "2026",
+     "journal": "Head Neck",
+     "title": "Disparities in Proton Radiation Utilization for HPV-Associated Oropharyngeal Cancer Following TORS."
+    },
+    {
+     "pmid": "41981415",
+     "year": "2026",
+     "journal": "Infect Agent Cancer",
+     "title": "Oral microbiome diversity, community- and taxon-level differences by oral human papillomavirus (HPV) and race/ethnicity."
+    },
+    {
+     "pmid": "40713314",
+     "year": "2025",
+     "journal": "J Natl Med Assoc",
+     "title": "Racial and gender disparities in HPV vaccination: Implications for reducing head and neck cancer."
+    },
+    {
+     "pmid": "40637246",
+     "year": "2025",
+     "journal": "J Rural Health",
+     "title": "Disparities in rural and urban outcomes in populations with human papillomavirus-associated oropharyngeal cancers."
+    },
+    {
+     "pmid": "38893689",
+     "year": "2024",
+     "journal": "Diagnostics (Basel)",
+     "title": "Human Papillomavirus Infection of the Oropharyngeal and Laryngeal Squamous Papilloma: Disparities in Prevalence and Characteristics."
+    },
+    {
+     "pmid": "37760471",
+     "year": "2023",
+     "journal": "Cancers (Basel)",
+     "title": "Screening for High-Risk Oral Human Papillomavirus (HPV31, HPV33, HPV35) in a Multi-Racial Pediatric and Adult Clinic Patient Population."
+    },
+    {
+     "pmid": "36974082",
+     "year": "2023",
+     "journal": "Tech Innov Patient Support Radiat Oncol",
+     "title": "Community socioeconomic status and rural/racial disparities in HPV-/+ head and neck cancer."
+    },
+    {
+     "pmid": "36847063",
+     "year": "2023",
+     "journal": "Cancer Med",
+     "title": "Race and socioeconomic status interact with HPV to influence survival disparities in oropharyngeal squamous cell carcinoma."
+    },
+    {
+     "pmid": "36583477",
+     "year": "2023",
+     "journal": "J Med Virol",
+     "title": "Disparities in survival outcomes among Black patients with HPV-associated oropharyngeal cancer."
+    },
+    {
+     "pmid": "36066461",
+     "year": "2022",
+     "journal": "Cancer",
+     "title": "Image analysis reveals differences in tumor multinucleations in Black and White patients with human papillomavirus-associated oropharyngeal squamous cell carcinoma."
+    },
+    {
+     "pmid": "34253112",
+     "year": "2022",
+     "journal": "Otolaryngol Head Neck Surg",
+     "title": "Impact of Race and Insurance Status on Primary Treatment for HPV-Associated Oropharyngeal Squamous Cell Carcinoma."
+    },
+    {
+     "pmid": "34218280",
+     "year": "2022",
+     "journal": "Clin Infect Dis",
+     "title": "Prevalence of Oral Human Papillomavirus Infection: Impact of Sex, Race/Ethnicity, and Vaccination Status."
+    },
+    {
+     "pmid": "36696662",
+     "year": "2022",
+     "journal": "Ann Fam Med",
+     "title": "More than cervical cancer: Understanding racial/ethnic disparities in oropharyngeal cancer outcomes among males by HPV status."
+    },
+    {
+     "pmid": "34466373",
+     "year": "2021",
+     "journal": "Prev Med Rep",
+     "title": "HPV vaccination disparities and strategies to prevent oropharyngeal cancer in males."
+    },
+    {
+     "pmid": "33851469",
+     "year": "2021",
+     "journal": "Head Neck",
+     "title": "Disparities and guideline adherence for HPV testing among patients with oropharyngeal squamous cell carcinoma, NCDB, and SEER."
+    },
+    {
+     "pmid": "33170518",
+     "year": "2021",
+     "journal": "Laryngoscope",
+     "title": "Socioeconomic Status Drives Racial Disparities in HPV-negative Head and Neck Cancer Outcomes."
+    },
+    {
+     "pmid": "33161259",
+     "year": "2021",
+     "journal": "Am J Otolaryngol",
+     "title": "Race, not socioeconomic disparities, correlates with survival in human papillomavirus-negative oropharyngeal cancer: A retrospective study."
+    },
+    {
+     "pmid": "33152576",
+     "year": "2021",
+     "journal": "Am J Otolaryngol",
+     "title": "Decreased overall survival in black patients with HPV-associated oropharyngeal cancer."
+    },
+    {
+     "pmid": "32660368",
+     "year": "2021",
+     "journal": "Otolaryngol Head Neck Surg",
+     "title": "Socioeconomic and Racial Disparities and Survival of Human Papillomavirus-Associated Oropharyngeal Squamous Cell Carcinoma."
+    },
+    {
+     "pmid": "32632953",
+     "year": "2020",
+     "journal": "Head Neck",
+     "title": "Systematic review and meta-analysis of racial survival disparities among oropharyngeal cancer cases by HPV status."
+    },
+    {
+     "pmid": "32011771",
+     "year": "2020",
+     "journal": "Oral Dis",
+     "title": "Prevalence of oral human papillomavirus infections by race in the United States: An association with sexual behavior."
+    },
+    {
+     "pmid": "32023531",
+     "year": "2020",
+     "journal": "J Natl Compr Canc Netw",
+     "title": "Outcomes of HPV-Associated Squamous Cell Carcinoma of the Head and Neck: Impact of Race and Socioeconomic Status."
+    },
+    {
+     "pmid": "30615137",
+     "year": "2019",
+     "journal": "J Natl Cancer Inst",
+     "title": "Immunometabolic Alterations by HPV Infection: New Dimensions to Head and Neck Cancer Disparity."
+    },
+    {
+     "pmid": "30521092",
+     "year": "2019",
+     "journal": "Cancer",
+     "title": "The prevalence of human papillomavirus in oropharyngeal cancer is increasing regardless of sex or race, and the influence of sex and race on survival is modified by human papillomavirus tumor status."
+    },
+    {
+     "pmid": "30561088",
+     "year": "2019",
+     "journal": "Head Neck",
+     "title": "Racial disparities and human papillomavirus status in oropharyngeal cancer: A systematic review and meta-analysis."
+    },
+    {
+     "pmid": "29756287",
+     "year": "2018",
+     "journal": "Head Neck",
+     "title": "Racial differences in the prevalence of oncogenic oral human papillomavirus infection types in the United States adult population."
+    },
+    {
+     "pmid": "28282541",
+     "year": "2017",
+     "journal": "Cancer Epidemiol",
+     "title": "Measures of economic advantage associated with HPV-positive head and neck cancers among non-Hispanic black and white males identified through the National Cancer Database."
+    },
+    {
+     "pmid": "28241096",
+     "year": "2017",
+     "journal": "Cancer",
+     "title": "The prognostic role of sex, race, and human papillomavirus in oropharyngeal and nonoropharyngeal head and neck squamous cell cancer."
+    },
+    {
+     "pmid": "28241091",
+     "year": "2017",
+     "journal": "Cancer",
+     "title": "The complex relation between race, sex, and human papillomavirus status in head and neck cancer."
+    },
+    {
+     "pmid": "28025390",
+     "year": "2017",
+     "journal": "Carcinogenesis",
+     "title": "Prevalence of HPV Infection in Racial-Ethnic Subgroups of Head and Neck Cancer Patients."
+    },
+    {
+     "pmid": "27930766",
+     "year": "2017",
+     "journal": "JAMA Oncol",
+     "title": "Differences in the Prevalence of Human Papillomavirus (HPV) in Head and Neck Squamous Cell Cancers by Sex, Race, Anatomic Tumor Site, and HPV Detection Method."
+    },
+    {
+     "pmid": "27711922",
+     "year": "2017",
+     "journal": "JAMA Otolaryngol Head Neck Surg",
+     "title": "Sociodemographic Factors Associated With Knowledge and Risk Perception of Human Papillomavirus and Human Papillomavirus-Associated Oropharyngeal Squamous Cell Carcinoma Among a Predominantly Black Population."
+    },
+    {
+     "pmid": "27518158",
+     "year": "2016",
+     "journal": "Cancer Epidemiol",
+     "title": "Racial disparities in incidence of human papillomavirus-associated oropharyngeal cancer in an urban population."
+    },
+    {
+     "pmid": "25962720",
+     "year": "2016",
+     "journal": "Head Neck",
+     "title": "High prevalence of discordant human papillomavirus and p16 oropharyngeal squamous cell carcinomas in an African American cohort."
+    },
+    {
+     "pmid": "25899179",
+     "year": "2016",
+     "journal": "Head Neck",
+     "title": "Human papillomavirus status and gene expression profiles of oropharyngeal and oral cancers from European American and African American patients."
+    },
+    {
+     "pmid": "24209992",
+     "year": "2014",
+     "journal": "Am J Otolaryngol",
+     "title": "Racial disparities in Human Papillomavirus (HPV) associated head and neck cancer."
+    },
+    {
+     "pmid": "24475067",
+     "year": "2014",
+     "journal": "PLoS One",
+     "title": "Differences in oral sexual behaviors by gender, age, and race explain observed differences in prevalence of oral human papillomavirus infection."
+    },
+    {
+     "pmid": "23797844",
+     "year": "2013",
+     "journal": "Head Neck Pathol",
+     "title": "Evidence that alpha-9 human papillomavirus infections are a major etiologic factor for oropharyngeal carcinoma in black South Africans."
+    },
+    {
+     "pmid": "22448226",
+     "year": "2012",
+     "journal": "PLoS One",
+     "title": "Examining the incidence of human papillomavirus-associated head and neck cancers by race and ethnicity in the U.S., 1995-2005."
+    },
+    {
+     "pmid": "20848419",
+     "year": "2011",
+     "journal": "Head Neck",
+     "title": "Case-matching analysis of head and neck squamous cell carcinoma in racial and ethnic minorities in the United States--possible role for human papillomavirus in survival disparities."
+    },
+    {
+     "pmid": "20564751",
+     "year": "2010",
+     "journal": "Laryngoscope",
+     "title": "Human papillomavirus-active head and neck cancer and ethnic health disparities."
+    },
+    {
+     "pmid": "19641042",
+     "year": "2009",
+     "journal": "Cancer Prev Res (Phila)",
+     "title": "Racial survival disparity in head and neck cancer results from low prevalence of human papillomavirus infection in black oropharyngeal cancer patients."
+    },
+    {
+     "pmid": "19641041",
+     "year": "2009",
+     "journal": "Cancer Prev Res (Phila)",
+     "title": "Oropharyngeal cancer, race, and the human papillomavirus."
+    },
+    {
+     "pmid": "17696743",
+     "year": "2007",
+     "journal": "Asian Pac J Cancer Prev",
+     "title": "Influence of regular black tea consumption on tobacco associated DNA damage and HPV prevalence in human oral mucosa."
+    },
+    {
+     "pmid": "17331260",
+     "year": "2007",
+     "journal": "Infect Agent Cancer",
+     "title": "The relationship between anti-HPV-16 IgG seropositivity and cancer of the cervix, anogenital organs, oral cavity and pharynx, oesophagus and prostate in a black South African population."
+    },
+    {
+     "pmid": "8545753",
+     "year": "1995",
+     "journal": "S Afr Med J",
+     "title": "Detection of human papillomavirus DNA with in situ hybridisation in oral squamous carcinoma in a rural black population."
+    }
+   ]
+  }
+ ]
+}
