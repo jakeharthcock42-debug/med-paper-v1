@@ -23,7 +23,7 @@ with zipfile.ZipFile(Z) as z:
                           ('BYSITE.TXT','raw/uscs/bysite_oral_subsites_us.csv',lambda r: r['SITE'] in SUB and r['YEAR'] in YEARS)]:
         with z.open(name) as f, open(out,'w',newline='') as g:
             rd=csv.DictReader(io.TextIOWrapper(f,encoding='latin-1'),delimiter='|')
-            w=csv.DictWriter(g,fieldnames=rd.fieldnames); w.writeheader(); n=0
+            w=csv.DictWriter(g,fieldnames=rd.fieldnames,lineterminator='\n'); w.writeheader(); n=0
             for r in rd:
                 if keep(r): w.writerow(r); n+=1
         print(out,n)
