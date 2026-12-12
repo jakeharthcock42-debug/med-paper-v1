@@ -92,6 +92,11 @@ Per Jake's 2026-11-27 decision, Papers 02–05 use public data only because UMMC
 - [ ] Optional: US Cancer Statistics (https://gis.cdc.gov/Cancer/USCS/) manual query for MS subsite rates; CDC BRFSS Mississippi screening by race (unsmoothed) for Part B.
 
 - [ ] Fill in any [PENDING] sources in the Numbers and sources table (open: the original 2026-11-27 PubMed query strings were never saved; the 2026-12-12 re-run is logged).
+- [x] Conference package v4 built 2026-12-12 on branch `paper02-conference-abstract` (Jake's typed approval, 3:44 PM CT): AAO-HNSF abstract `conference/reports/abstract-aao-v4.md` (1,727 characters without headings, 1,772 with; title "Racial Disparity in Oral Cavity and Pharynx Cancer Mortality: Mississippi Versus the United States"), backup `conference/reports/abstract-backup-mas-v4.md` (479 words), results table, portal fields, mentor briefing and HRO drafts, readiness checklist and changelog. No validated number changed.
+- [ ] Independent reviewer: one final numerical, editorial and submission-compliance check of the v4 package.
+- [ ] Jake: recruit the faculty mentor and senior author (`conference/reports/mentor-briefing-v4.md`, draft) and handle HRO clearance (`conference/reports/hro-determination-request-v4.md`, draft with [PENDING] fields).
+- [ ] Jake: fill the [PENDING] portal items in `conference/reports/aao-submission-fields-v4.md` (authors, affiliations, disclosures, track, promoted gap, account), check AI-use disclosure policy, enter and save in the portal by Tuesday, December 15; submit by Wednesday, December 16, 10:59 PM CT (Jake only).
+- [ ] Do not merge `paper02-conference-abstract` into main without Jake's authorization. Exploratory research is suspended until the conference submission is complete.
 
 ## Files
 - `draft-v3.md` — **current draft** (2026-12-12, the oral cancer paradox): new title and 456-word abstract, Introduction, Methods, Results (Section 3), Discussion, and Part B kept as Section 5 (companion)
