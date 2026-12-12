@@ -147,6 +147,14 @@
 - **State Cancer Profiles**: no oral cavity subsite (oral cavity vs oropharynx) breakdown; US Cancer Statistics subsite queries are interactive and not scripted.
 - **Census API**: key required; not used. **Novelty searches** run with PubMed E-utilities (`scripts/public-data/pubmed.py`), 2026-11-27.
 
+### 4l-2. Paper 02 draft-v2 additions (2026-12-12)
+- **US Census Bureau 2020 State Urban/Rural population file** (`State_Urban_Rural_Pop_2020_2010.xlsx`, https://www2.census.gov/geo/docs/reference/ua/State_Urban_Rural_Pop_2020_2010.xlsx): Mississippi 2020 total 2,961,279; urban 1,370,790 (46.3%); rural 1,590,489 (53.7%). Used in the Paper 02 Introduction only (Reference 19). The Census API still needs a key and was not used; the `PctUrbanRural_State.txt` file is 2010 data and was not used.
+- **CDC BRFSS Prevalence Data (2011 to present)**, Socrata dataset `dttw-5yxu` (https://data.cdc.gov/resource/dttw-5yxu.json; `questionid=_RFSMOK3`, Mississippi, 2023, crude prevalence, response "Yes"): current smokers 15.6% (95% CI 14.1–17.2; n = 574). Used in the Paper 02 Introduction only (Reference 20). Dataset `g4ie-h725` required login and was not used.
+- **State Cancer Profiles live re-check (2026-12-12):** 19 CSV exports re-fetched; 38 Mississippi and US rows compared with `data/public/scp_all_long.csv`; no differences. See `papers/02-oral-pharynx-cancer-disparities/results/p02_scp_live_check.md`. The SCP "state" area type returns an error page; the county export (`areatype=county`, `output=1`) includes the Mississippi and US rows.
+- **PubMed title-search re-run (2026-12-12)**, NCBI E-utilities, six queries: `scripts/public-data/pubmed_log_p02.py`; log in `papers/02-oral-pharynx-cancer-disparities/results/p02_pubmed_search_log.md`. The 2026-11-27 query strings were not saved. Found one uncited related paper (Sarkar 2025, PMID 39857974, Mississippi colorectal incidence by race, ecological).
+- **Derived intervals:** `scripts/public-data/p02_abstract_cis.py` writes `papers/02-oral-pharynx-cancer-disparities/results/p02_abstract_cis.md` (late-stage counts and CIs, dentist rho CI, Medicare mammography Black–White county difference CI) from `data/public/scp_all_long.csv`, `results/p02b_county_dataset.csv`, and the archived Paper 05 county dataset. Run with Python that has scipy and pandas.
+- **Conference pages read 2026-12-12:** NRHA call for presentations, AcademyHealth ARM 2027, AAO-HNSF; details in `papers/conference-targets.md`.
+
 ---
 
 ## Tier 1e — Added 2026-12-03 (Paper 06, public)
@@ -275,3 +283,4 @@ Verified for `papers/01-hearing-loss-disparities/draft-v2.md`. Each peer-reviewe
 - 2026-12-07: Logged CMS ICD-10-CM code files (code reference section above) used to verify H91.9x and H93.1x for the Paper 01 proposed reframe. No data numbers.
 - 2026-12-07: Logged the official UMMC CIA PCE training documents (four PDFs shared by Jake) and updated the date-shifting note (within-patient intervals preserved, per the date-shifting one-pager). No data numbers.
 - 2026-12-08: Paper 01 draft-v4 (abstract) uses the Patient Cohort Explorer counts R-B3 (age at encounter) and R-B5 (race within age band, 12 counts, run 2026-12-08); no new source. Counts and derivations are in `papers/01-hearing-loss-disparities/README.md`.
+- 2026-12-12: Paper 02 draft-v2: logged Census 2020 urban/rural and CDC BRFSS 2023 (Introduction context), the live SCP re-check (no differences), the PubMed re-run, and the interval script (section 4l-2). No change to analysis numbers.
