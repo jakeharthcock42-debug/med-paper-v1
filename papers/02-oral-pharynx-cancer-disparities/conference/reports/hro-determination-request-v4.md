@@ -1,6 +1,6 @@
 # DRAFT: Request for a Not Human Subjects Research determination
 
-**Status:** draft v4 (2026-12-12) for Jake Harthcock's review. Not sent. Jake will handle HRO clearance himself. v1–v3 are unchanged. v4 applies the independent reviewer's required fix R3 (data-access wording and suppression rule). Fill every [PENDING: ...] field (list at the end), check the text against the current UMMC Human Research Office (HRO) form and instructions, and have the faculty mentor review it before submission. The HRO may require its own form or online system; this text is meant to be pasted into it.
+**Status:** draft v4 (2026-12-12; wording revised after the independent reviewer's final check under Jake's typed approval, 3:57 PM CT) for Jake Harthcock's review. Not sent. Jake will handle HRO clearance himself. v1–v3 are unchanged. v4 applies the independent reviewer's required fix R3 (data-access wording and suppression rule). Fill every [PENDING: ...] field (list at the end), check the text against the current UMMC Human Research Office (HRO) form and instructions, and have the faculty mentor review it before submission. The HRO may require its own form or online system; this text is meant to be pasted into it.
 
 **To:** University of Mississippi Medical Center, Human Research Office [PENDING: confirm the current submission route and form]
 **From:** Jake Harthcock, medical student, School of Medicine [PENDING: student ID and contact email]
@@ -31,7 +31,7 @@ I request a determination that this project is not human subjects research under
 ## Why this is not human subjects research (45 CFR 46.102)
 1. **No living individuals are the subject.** 45 CFR 46.102(e)(1) defines a human subject as a living individual about whom an investigator obtains information or biospecimens through intervention or interaction, or obtains, uses, studies, analyzes or generates identifiable private information or identifiable biospecimens. This project does neither: there is no intervention or interaction, and the data are published aggregate statistics about populations, not information about individuals.
 2. **No identifiable private information.** Under 46.102(e)(4)–(5), private information must be individually identifiable to make someone a human subject. The data are de-identified aggregates published for public use, with small-cell suppression applied by the publishers. The identity of any individual cannot be readily ascertained or associated with the data.
-3. **Publicly available data.** The information is openly available to anyone without restriction, and much of the data concerns decedents (mortality), who are not living individuals under the regulation.
+3. **Publicly available data.** The information is publicly available (CDC WONDER after a click-through acceptance of its data use terms), and much of the data concerns decedents (mortality), who are not living individuals under the regulation.
 
 Because the project does not involve human subjects as defined at 45 CFR 46.102(e), it does not meet the regulatory definition requiring IRB review, regardless of whether it meets the definition of research at 46.102(l). [PENDING: the faculty mentor should confirm this reasoning matches UMMC HRO policy and any institutional rules for student projects.]
 

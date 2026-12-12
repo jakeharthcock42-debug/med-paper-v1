@@ -3,7 +3,7 @@
 Updated 2026-12-12 (CT) from the independent reviewer's checklist (official AAO-HNSF sources) with v4 status. Nothing has been submitted; no account was created or used; no one was contacted.
 
 - **Deadline:** Wednesday, December 16, 2026, 11:59 PM ET = **10:59 PM CT**. Internal target: Tuesday, December 15.
-- **Abstract:** `reports/abstract-aao-v4.md`; copy-ready fields `reports/aao-submission-fields-v4.md`. 1,727 characters without headings, 1,772 with (limit 1,800); title 14 words (limit 15).
+- **Abstract:** `reports/abstract-aao-v4.md`; copy-ready fields `reports/aao-submission-fields-v4.md`. 1,650 characters without headings, 1,695 with (limit 1,800), after the final-check fixes; title 14 words (limit 15).
 - **Backup:** `reports/abstract-backup-mas-v4.md` (Mississippi Academy of Sciences, 479 words; limit 250–500).
 - **Not authorized:** submitting, contacting faculty, HRO filing, merging the branch. Jake does these himself.
 
@@ -44,8 +44,9 @@ Updated 2026-12-12 (CT) from the independent reviewer's checklist (official AAO-
 | Due (CT) | Item | Who acts | Status |
 |---|---|---|---|
 | Sat Dec 12 | 2019–2023 mortality analysis and MS-vs-US validation | Med Paper; reviewer validated v3 | **Done** (`reports/final_results_table_v4.md`; reviewer matched every number) |
-| Sat Dec 12 | Required corrections R1–R4 | Med Paper | **Done in v4** (`reports/changelog-v4.md`); reviewer final check pending |
-| Sat Dec 12 | Conference abstract v4 within limits | Med Paper | **Done**, pending the reviewer's final numerical, editorial and compliance check |
+| Sat Dec 12 | Required corrections R1–R4 | Med Paper | **Done in v4** (`reports/changelog-v4.md`) |
+| Sat Dec 12 | Conference abstract v4 within limits | Med Paper | **Done**; reviewer's final check was a conditional pass; fixes F1–F5 and the Bonferroni-20 wording applied 3:57 PM CT (Jake's typed approval) |
+| Sat Dec 12 | AI-use attestation | Jake | Jake must personally review and verify all AI-assisted content (presenter attestation in the guidelines) |
 | Sat Dec 12 | HRO determination request drafted | Med Paper drafts; Jake reviews | **Drafted** (`reports/hro-determination-request-v4.md`); 10 [PENDING] fields listed at its end |
 | Mon Dec 14 | HRO determination | Jake | Open (Jake handles). AAO-HNSF lists no IRB field |
 | Mon Dec 14 | Faculty mentor identified and briefed | Jake | Open (Jake handles). Briefing drafted: `reports/mentor-briefing-v4.md` |
@@ -59,12 +60,12 @@ Updated 2026-12-12 (CT) from the independent reviewer's checklist (official AAO-
 | Tue Dec 15 | Portal entry and save, check the portal counter | Jake | Open |
 | Wed Dec 16, by 10:59 PM CT | Final submit | Jake only | Not authorized |
 
-## 3. Abstract-writing guide §9 checklist, AAO-HNSF v4 (run 2026-12-12)
+## 3. Abstract-writing guide §9 checklist, AAO-HNSF v4 (re-run 2026-12-12 after the final-check fixes)
 
 | §9 item | Result |
 |---|---|
-| Venue instructions followed | Pass: four sections; Introduction 2 sentences; Methods in paragraph form; Results with CIs and P values; Conclusions state the nonsignificant results alongside the significant ones; no venue name in the text |
-| Within limit | Pass: 1,727 / 1,772 characters (limit 1,800), title 14 / 15 words, by `scripts/c03_count_abstract.py` |
+| Venue instructions followed | Pass: four sections; Introduction 2 sentences; Methods in paragraph form; Results with CIs and P values; Conclusions state the nonsignificant finding (Mississippi's own RR did not differ significantly from 1) alongside the significant contrast, and the Results state the nonsignificant Louisiana and Arkansas ratios; no venue name in the text |
+| Within limit | Pass: 1,650 / 1,695 characters (limit 1,800), title 14 / 15 words, by `scripts/c03_count_abstract.py` |
 | Design named (STROBE/RECORD) | Pass: "Ecological study" in Methods |
 | Key STROBE items (setting, population, data source, period, outcome, analysis) | Pass: Mississippi, US and 4 bordering states; Black and White non-Hispanic; CDC WONDER and State Cancer Profiles; 2019–2023; age-adjusted mortality, incidence, late stage; ratio of RRs, Holm, Bonferroni-20 |
 | Gap stated | Partial: the Introduction states the question; the PubMed gap sentence is in the backup only, for space |
@@ -73,7 +74,7 @@ Updated 2026-12-12 (CT) from the independent reviewer's checklist (official AAO-
 | No [PENDING] or unsourced numbers in the abstract | Pass: abstract-number-check 0 failures (`--min-cell 11`), every number in the Numbers and sources table |
 | Association, not causation; ecological caveat | Pass: "Ecological study"; "Causes cannot be inferred" |
 | Numbers consistent across sections | Pass: checked against `reports/final_results_table_v4.md` |
-| Abbreviations defined | Pass: RR and CI defined (CI as "95% CI" with confidence intervals spelled out in Limitations); CDC WONDER, US and COVID-19 are standard names |
+| Abbreviations defined | Pass: RR defined in Methods; CI introduced as "95% CI" in Results; Bonferroni-20 defined in Methods ("20-test Bonferroni correction"); CDC WONDER, US and COVID-19 are standard names. Not defined: Holm correction (statistics term, not a word abbreviation; optional) |
 | Mentor read-aloud; Jake submits | Open: Jake recruits the mentor and submits |
 
 Backup (Mississippi Academy of Sciences) v4: same §9 results, with the gap stated (PubMed, December 2026) and full Methods; 479 words; number check 0 failures.
