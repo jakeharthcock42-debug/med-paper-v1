@@ -3,270 +3,270 @@
   "file": "raw/scp/MS_inc_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=07&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:18"
+  "retrieved": "2026-12-12T14:10:18-06:00"
  },
  {
   "file": "raw/scp/MS_late_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=07&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:19"
+  "retrieved": "2026-12-12T14:10:19-06:00"
  },
  {
   "file": "raw/scp/MS_mort_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=28&areatype=county&cancer=003&race=07&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:20"
+  "retrieved": "2026-12-12T14:10:20-06:00"
  },
  {
   "file": "raw/scp/MS_inc_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:21"
+  "retrieved": "2026-12-12T14:10:21-06:00"
  },
  {
   "file": "raw/scp/MS_late_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=28&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:22"
+  "retrieved": "2026-12-12T14:10:22-06:00"
  },
  {
   "file": "raw/scp/MS_mort_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=28&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:23"
+  "retrieved": "2026-12-12T14:10:23-06:00"
  },
  {
   "file": "raw/scp/MS_inc_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=00&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:24"
+  "retrieved": "2026-12-12T14:10:24-06:00"
  },
  {
   "file": "raw/scp/MS_late_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=00&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:26"
+  "retrieved": "2026-12-12T14:10:26-06:00"
  },
  {
   "file": "raw/scp/MS_mort_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=28&areatype=county&cancer=003&race=00&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:27"
+  "retrieved": "2026-12-12T14:10:27-06:00"
  },
  {
   "file": "raw/scp/AL_inc_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=07&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:28"
+  "retrieved": "2026-12-12T14:10:28-06:00"
  },
  {
   "file": "raw/scp/AL_late_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=07&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:29"
+  "retrieved": "2026-12-12T14:10:29-06:00"
  },
  {
   "file": "raw/scp/AL_mort_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=01&areatype=county&cancer=003&race=07&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:30"
+  "retrieved": "2026-12-12T14:10:30-06:00"
  },
  {
   "file": "raw/scp/AL_inc_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:31"
+  "retrieved": "2026-12-12T14:10:31-06:00"
  },
  {
   "file": "raw/scp/AL_late_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=28&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:33"
+  "retrieved": "2026-12-12T14:10:33-06:00"
  },
  {
   "file": "raw/scp/AL_mort_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=01&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:34"
+  "retrieved": "2026-12-12T14:10:34-06:00"
  },
  {
   "file": "raw/scp/AL_inc_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=00&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:35"
+  "retrieved": "2026-12-12T14:10:35-06:00"
  },
  {
   "file": "raw/scp/AL_late_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=01&areatype=county&cancer=003&race=00&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:36"
+  "retrieved": "2026-12-12T14:10:36-06:00"
  },
  {
   "file": "raw/scp/AL_mort_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=01&areatype=county&cancer=003&race=00&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:37"
+  "retrieved": "2026-12-12T14:10:37-06:00"
  },
  {
   "file": "raw/scp/AR_inc_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=07&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:38"
+  "retrieved": "2026-12-12T14:10:38-06:00"
  },
  {
   "file": "raw/scp/AR_late_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=07&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:40"
+  "retrieved": "2026-12-12T14:10:40-06:00"
  },
  {
   "file": "raw/scp/AR_mort_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=05&areatype=county&cancer=003&race=07&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:41"
+  "retrieved": "2026-12-12T14:10:41-06:00"
  },
  {
   "file": "raw/scp/AR_inc_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:42"
+  "retrieved": "2026-12-12T14:10:42-06:00"
  },
  {
   "file": "raw/scp/AR_late_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=28&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:43"
+  "retrieved": "2026-12-12T14:10:43-06:00"
  },
  {
   "file": "raw/scp/AR_mort_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=05&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:44"
+  "retrieved": "2026-12-12T14:10:44-06:00"
  },
  {
   "file": "raw/scp/AR_inc_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=00&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:46"
+  "retrieved": "2026-12-12T14:10:46-06:00"
  },
  {
   "file": "raw/scp/AR_late_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=05&areatype=county&cancer=003&race=00&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:47"
+  "retrieved": "2026-12-12T14:10:47-06:00"
  },
  {
   "file": "raw/scp/AR_mort_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=05&areatype=county&cancer=003&race=00&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:48"
+  "retrieved": "2026-12-12T14:10:48-06:00"
  },
  {
   "file": "raw/scp/LA_inc_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=07&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:49"
+  "retrieved": "2026-12-12T14:10:49-06:00"
  },
  {
   "file": "raw/scp/LA_late_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=07&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:50"
+  "retrieved": "2026-12-12T14:10:50-06:00"
  },
  {
   "file": "raw/scp/LA_mort_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=22&areatype=county&cancer=003&race=07&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:51"
+  "retrieved": "2026-12-12T14:10:51-06:00"
  },
  {
   "file": "raw/scp/LA_inc_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:52"
+  "retrieved": "2026-12-12T14:10:52-06:00"
  },
  {
   "file": "raw/scp/LA_late_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=28&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:54"
+  "retrieved": "2026-12-12T14:10:54-06:00"
  },
  {
   "file": "raw/scp/LA_mort_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=22&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:55"
+  "retrieved": "2026-12-12T14:10:55-06:00"
  },
  {
   "file": "raw/scp/LA_inc_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=00&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:56"
+  "retrieved": "2026-12-12T14:10:56-06:00"
  },
  {
   "file": "raw/scp/LA_late_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=22&areatype=county&cancer=003&race=00&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:57"
+  "retrieved": "2026-12-12T14:10:57-06:00"
  },
  {
   "file": "raw/scp/LA_mort_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=22&areatype=county&cancer=003&race=00&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:58"
+  "retrieved": "2026-12-12T14:10:58-06:00"
  },
  {
   "file": "raw/scp/TN_inc_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=07&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:10:59"
+  "retrieved": "2026-12-12T14:10:59-06:00"
  },
  {
   "file": "raw/scp/TN_late_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=07&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:01"
+  "retrieved": "2026-12-12T14:11:01-06:00"
  },
  {
   "file": "raw/scp/TN_mort_07.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=47&areatype=county&cancer=003&race=07&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:02"
+  "retrieved": "2026-12-12T14:11:02-06:00"
  },
  {
   "file": "raw/scp/TN_inc_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:03"
+  "retrieved": "2026-12-12T14:11:03-06:00"
  },
  {
   "file": "raw/scp/TN_late_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=28&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:04"
+  "retrieved": "2026-12-12T14:11:04-06:00"
  },
  {
   "file": "raw/scp/TN_mort_28.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=47&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:05"
+  "retrieved": "2026-12-12T14:11:05-06:00"
  },
  {
   "file": "raw/scp/TN_inc_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=00&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:07"
+  "retrieved": "2026-12-12T14:11:07-06:00"
  },
  {
   "file": "raw/scp/TN_late_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=47&areatype=county&cancer=003&race=00&sex=0&age=001&stage=211&year=0&type=incd&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:08"
+  "retrieved": "2026-12-12T14:11:08-06:00"
  },
  {
   "file": "raw/scp/TN_mort_00.csv",
   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=47&areatype=county&cancer=003&race=00&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default&output=1",
   "http": "200",
-  "retrieved": "2026-12-12T14:11:09"
+  "retrieved": "2026-12-12T14:11:09-06:00"
  }
 ]
