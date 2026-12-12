@@ -1,0 +1,170 @@
+{
+ "run": "2026-12-12T15:14:40-06:00",
+ "forms": {
+  "scp_incidence_form": {
+   "url": "https://statecancerprofiles.cancer.gov/incidencerates/index.php?stateFIPS=28&areatype=county&cancer=003&race=28&sex=0&age=001&stage=999&year=0&type=incd&sortVariableName=rate&sortOrder=default",
+   "options": {
+    "stage": [
+     [
+      "*",
+      "--- choose stage ---"
+     ],
+     [
+      "999",
+      "All Stages"
+     ],
+     [
+      "211",
+      "Late Stage (Regional & Distant)"
+     ]
+    ],
+    "year": [
+     [
+      "*",
+      "--- choose year ---"
+     ],
+     [
+      "0",
+      "Latest 5-year average"
+     ],
+     [
+      "1",
+      "Latest single year (US by state)"
+     ]
+    ]
+   }
+  },
+  "scp_death_form": {
+   "url": "https://statecancerprofiles.cancer.gov/deathrates/index.php?stateFIPS=28&areatype=county&cancer=003&race=28&sex=0&age=001&year=0&type=death&sortVariableName=rate&sortOrder=default",
+   "options": {
+    "stage": null,
+    "year": [
+     [
+      "*",
+      "--- choose year ---"
+     ],
+     [
+      "0",
+      "Latest 5-year average"
+     ],
+     [
+      "1",
+      "Latest single year (US by state)"
+     ]
+    ]
+   }
+  }
+ },
+ "uscs_columns": {
+  "BRAINBYSITE.TXT": [
+   "AGE",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "BEHAVIOR",
+   "COUNT",
+   "POPULATION",
+   "SEX",
+   "SITE",
+   "YEAR"
+  ],
+  "BYAGE.TXT": [
+   "AGE",
+   "CI_LOWER",
+   "CI_UPPER",
+   "COUNT",
+   "EVENT_TYPE",
+   "POPULATION",
+   "RACE",
+   "RATE",
+   "SEX",
+   "SITE",
+   "YEAR"
+  ],
+  "BYAREA.TXT": [
+   "AREA",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "EVENT_TYPE",
+   "POPULATION",
+   "RACE",
+   "SEX",
+   "SITE",
+   "YEAR"
+  ],
+  "BYAREA_COUNTY.TXT": [
+   "STATE",
+   "AREA",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "EVENT_TYPE",
+   "POPULATION",
+   "RACE",
+   "SEX",
+   "SITE",
+   "YEAR"
+  ],
+  "BYSITE.TXT": [
+   "YEAR",
+   "RACE",
+   "SEX",
+   "SITE",
+   "EVENT_TYPE",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "POPULATION"
+  ],
+  "CHILDBYAGE_ADJ.TXT": [
+   "AGE",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "EVENT_TYPE",
+   "POPULATION",
+   "SITE",
+   "YEAR"
+  ],
+  "CHILDBYSITE.TXT": [
+   "AGE",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "EVENT_TYPE",
+   "POPULATION",
+   "RACE",
+   "SEX",
+   "SITE",
+   "YEAR"
+  ],
+  "ICCCBYAGE_ADJ.TXT": [
+   "AGE",
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "ICCC_GROUP",
+   "POPULATION",
+   "YEAR"
+  ],
+  "ICCCBYSITE.TXT": [
+   "AGE_ADJUSTED_CI_LOWER",
+   "AGE_ADJUSTED_CI_UPPER",
+   "AGE_ADJUSTED_RATE",
+   "COUNT",
+   "ICCC_GROUP",
+   "POPULATION",
+   "AGE",
+   "RACE",
+   "SEX",
+   "YEAR"
+  ]
+ }
+}

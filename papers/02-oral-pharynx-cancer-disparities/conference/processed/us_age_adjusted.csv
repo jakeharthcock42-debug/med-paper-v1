@@ -1,0 +1,13 @@
+event,race,period,suppressed_cells_set_to,rate,ci_lo,ci_hi,n_suppressed_cells,deaths_in_unsuppressed_cells
+Mortality,Black NH,2020-2024,0,2.4137,2.3481,2.4809,7,5464
+Mortality,Black NH,2020-2024,15,2.4647,2.3983,2.5327,7,5464
+Mortality,Black NH,2019-2023,0,2.3959,2.3299,2.4635,46,5340
+Mortality,Black NH,2019-2023,15,2.734,2.6633,2.8063,46,5340
+Mortality,White NH,2020-2024,0,2.9679,2.94,2.9961,5,46145
+Mortality,White NH,2020-2024,15,2.9789,2.951,3.0072,5,46145
+Mortality,White NH,2019-2023,0,2.8832,2.8557,2.911,35,44508
+Mortality,White NH,2019-2023,15,2.9545,2.9263,2.983,35,44508
+Incidence,Black NH,2019-2023,0,8.4706,8.3489,8.5938,2,19649
+Incidence,Black NH,2019-2023,15,8.4845,8.3628,8.6078,2,19649
+Incidence,White NH,2019-2023,0,13.8429,13.7804,13.9058,1,205515
+Incidence,White NH,2019-2023,15,13.8452,13.7826,13.9081,1,205515
