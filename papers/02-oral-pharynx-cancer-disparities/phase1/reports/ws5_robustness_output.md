@@ -40,7 +40,7 @@ Exploratory (secondary objective). Ecological, county level, n = 34 counties wit
 - pct_late vs child_poverty: rho -0.04 (p = 0.812)
 - pct_late vs nonmetro: rho 0.11 (p = 0.543)
 
-## Pre-specified adjusted model (exploratory)
+## Adjusted model (exploratory; chosen from the plan covariate list before fitting, not pre-registered)
 
 WLS, outcome = late-stage share (%), weights = all-race average annual case count, HC3 standard errors. Three predictors for 34 counties (about 11 counties per predictor): low precision expected.
 
@@ -50,3 +50,18 @@ WLS, outcome = late-stage share (%), weights = all-race average annual case coun
 | dent_per10k, unadjusted | -1.08 (-2.18 to 0.01) | 0.053 | | | 34 |
 | pcp_per100k | -0.07 (-0.17 to 0.03) | 0.159 | 0.01 (-0.44 to 0.47) | -0.77 (-7.13 to 5.59) | 34 |
 | pcp_per100k, unadjusted | -0.07 (-0.15 to 0.01) | 0.089 | | | 34 |
+
+## Specification sensitivity: dentists per 10,000 coefficient (percentage points of late-stage share per 1 dentist per 10,000), n = 34
+
+All models: HC3 SEs. Weighted = weights are all-race average annual case count. The first row is the earlier p02b specification (`results/p02b_results.md`, section D), which also contains primary care physicians per 100,000.
+
+| Specification | Weights | Other covariates | Dentist coefficient (95% CI) | p |
+|---|---|---|---|---|
+| p02b model | none | pcp_per100k, nonmetro, pl_csmoking | -1.11 (-3.12 to 0.90) | 0.280 |
+| p02b covariates, weighted | case count | pcp_per100k, nonmetro, pl_csmoking | -0.23 (-2.28 to 1.81) | 0.822 |
+| Child poverty + nonmetro, unweighted | none | child_poverty, nonmetro | -1.73 (-3.16 to -0.30) | 0.018 |
+| Child poverty + nonmetro, weighted (the adjusted model above) | case count | child_poverty, nonmetro | -1.24 (-2.75 to 0.27) | 0.107 |
+| No covariates, weighted | case count | none | -1.08 (-2.18 to 0.01) | 0.053 |
+| No covariates, unweighted | none | none | -1.53 (-2.71 to -0.35) | 0.011 |
+
+Dentists and primary care physicians are correlated (Spearman rho = 0.74, n = 34), so models containing both give each a wide, unstable coefficient. Across the 6 specifications the dentist point estimate ranged from -1.73 to -0.23; it was negative in every row, and the 95% CI excluded 0 in 2 of 6 rows.
