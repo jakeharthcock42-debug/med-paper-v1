@@ -19,7 +19,7 @@ for ab,st in STATES.items():
         for meas,kind,stage in [('inc','inc','999'),('late','inc','211'),('mort','death','999')]:
             u=url(kind,st,race,stage); fn=f'raw/scp/{ab}_{meas}_{race}.csv'
             code=subprocess.run(['curl','-s','-A',UA,'-w','%{http_code}',u,'-o',fn],capture_output=True,text=True).stdout
-            log.append({'file':fn,'url':u,'http':code,'retrieved':datetime.datetime.now().isoformat(timespec='seconds')})
+            log.append({'file':fn,'url':u,'http':code,'retrieved':datetime.datetime.now().astimezone().isoformat(timespec='seconds')})
             print(fn,code,flush=True); time.sleep(1)
 json.dump(log,open('raw/scp/retrieval_log.json','w'),indent=1)
 # Bundle the exports, unchanged, into one text file (one commit-friendly file). Each export follows a line '=== FILE: <name> ==='.

@@ -14,7 +14,16 @@ Started 2026-12-12 from Jake's "Paper 02: Phase 1 Research Expansion" plan. All 
 | State Cancer Profiles CSV exports, oral cavity and pharynx (site 003), MS, AL, AR, LA, TN; race 00/07/28; all stages, late stage (211), mortality | statecancerprofiles.cancer.gov (exact URLs in `raw/scp/retrieval_log.json`) | Incidence and stage 2019–2023, mortality 2020–2024; NPCR 2025 submission |
 | CDC/NCI U.S. Cancer Statistics ASCII data tables 1999–2023 (Nov 2025 submission, released June 2026) | https://www.cdc.gov/cancer/uscs/USCS-1999-2023-ASCII.zip (SHA-256 291765c9…6df7) | Rows kept: `raw/uscs/` |
 | PubMed (NCBI E-utilities) | https://eutils.ncbi.nlm.nih.gov/entrez/eutils/ | Queries in `reports/ws6_pubmed_log.md` |
-| Repository county covariates (AHRF 2024–2025, County Health Rankings 2025, USDA RUCC 2023) | `data/public/master_county_ms.csv` at commit b1afd8f | Built by earlier repo scripts |
+| Repository county covariates | `data/public/master_county_ms.csv` at commit b1afd8f | Built by earlier repo scripts. **Not re-downloaded in Phase 1.** |
+| AHRF 2024–2025 (dentists per 10,000 from `ahrf_dent_*`, population) | https://data.hrsa.gov/data/download?data=AHRF (`AHRF_2024-2025_CSV.zip`, released Dec 2025) | Retrieval date not recorded in the repo's `data-sources.md` [PENDING]; build script `scripts/public-data/build_ahrf.py` |
+| County Health Rankings 2025 (primary care physicians, poverty, uninsured, rurality, race) | https://www.countyhealthrankings.org/health-data/mississippi/data-and-resources | Pulled 2026-11-26 per `data-sources.md` |
+| USDA ERS Rural-Urban Continuum Codes 2023 (nonmetro = codes 4–9) | https://www.ers.usda.gov/data-products/rural-urban-continuum-codes | Retrieval date not recorded [PENDING] |
+| CDC PLACES 2025 release (current smoking, used only in the sensitivity table) | https://data.cdc.gov/resource/swc5-untb.csv | Release rows updated 2025-12-04; the smoking pull date is not recorded [PENDING] |
+
+## Environment
+Python 3 with the packages in `requirements.txt` (versions used on 2026-12-12). `tabulate` is needed only to re-run the earlier repository scripts that write markdown tables with pandas.
+
+The `retrieved` times in `raw/scp/retrieval_log.json` are America/Chicago (-06:00). The first run wrote them without an offset; the offset was added afterward, and script 01 now writes it.
 
 ## Scripts
 1. `01_fetch_scp.py`: download SCP exports to `raw/scp/`.
